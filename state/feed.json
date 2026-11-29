@@ -1,23 +1,22 @@
 {
-  "generated_at": "2026-11-28T19:58:25.005994+00:00",
-  "open_count": 1561,
+  "generated_at": "2026-11-29T01:15:40.009205+00:00",
+  "open_count": 1567,
   "new_count": 1,
   "tier": "full",
   "jobs": [
     {
-      "id": "879222cd6557fd8f",
+      "id": "7b33002d9110625d",
       "source": "workday",
-      "company": "TD Bank",
-      "title": "Software Engineer I",
-      "location": "Toronto, Ontario",
-      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Software-Engineer-I_R_1519716-1",
+      "company": "Ciena",
+      "title": "Software Engineering - New Grad",
+      "location": "Ottawa",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Software-Engineering---New-Grad_R032171",
       "posted_at": null,
       "term": null,
       "level": "newgrad",
       "countries": [
         "ca"
-      ],
-      "first_seen": "2026-11-28T19:58:25.002834+00:00"
+      ]
     },
     {
       "id": "4e4d97d6205fcdaa",
@@ -127,6 +126,21 @@
       ]
     },
     {
+      "id": "3f8334d7465ec352",
+      "source": "ashby",
+      "company": "Super.com",
+      "title": "Data Engineering Intern",
+      "location": "Canada",
+      "url": "https://jobs.ashbyhq.com/super.com/5251792e-093d-42c6-ae9e-08c656e90807",
+      "posted_at": "2026-11-24T22:40:52.289+00:00",
+      "term": null,
+      "description": "At Super.com http://Super.com, we\u2019re on a mission to help people save more, earn more, and get more out of life. That goes for both our customers and our team.\n\nWe are more than a fast-paced, high-growth tech company; we care about our people and take career progression seriously. This is your career and our aim is to supercharge it through the people, the work, and the programs that fuel who we are.\n\nAt Super.com http://Super.com, we celebrate and reward our high performers. Follow this link to learn more about our Internship Scholarship Program https://uploads-ssl.webflow.com/6279e0c2471406638223ba2d/63b6f82f8a44f001ff16ce7b_Super%20-%20Intern%20Scholarship%20Program.pdf and how you can further benefit from a work engagement with us. We have successfully hosted over 100 engineering internships, and always have our interns working alongside our full-time developers on core projects.\n\n\nTerm: This internship is for the Winter Term: January 4 - April 30, 2027\n\n\n\n\nWHAT\u2019S IT LIKE TO INTERN AT SUPER.COM http://Super.com?\n\nInterning at Super.com http://Super.com is an exciting chance to dive into the world of tech and startups, work on real projects, and learn a ton along the way. From day one, interns are fully part of the team - contributing to work that actually ships and gets used. It\u2019s a fast-moving yet super supportive environment where you\u2019re encouraged to ask questions, try new things, and grow through hands-on experience. Many interns say it\u2019s the most they\u2019ve learned in such a short time! Even though we\u2019re remote, the culture is fun, collaborative, and well-connected- you\u2019ll be included in team meetings, Slack chats, and social events, so you\u2019ll never feel like you\u2019re doing this alone.\n\n\n\n\nABOUT THIS ROLE\n\nWe are looking for a Data Engineer Intern to join our growing team for the Winter 2026 Term. In this role, you will have the opportunity to build scalable and highly available data pipelines using modern tech and tools on one of Canada\u2019s fastest-growing startups. As a Data Engineer, you\u2019ll build highly reliable and scalable ELT pipelines for large datasets (we do over 10 million searches/day). You\u2019ll work on data-intensive applications, ensuring high data quality and uptime, and work directly with analysts on a full-stack data team. You\u2019ll have lots of autonomy to create impact while tackling intricate technical problems.\n\n\n\n\nWHAT YOU\u2019LL BE WORKING ON:\n\n - Maintaining and improving warehouse governance.\n\n - Implement improvements in our platform operations.\n\n - Building and maintaining pipelines that ingest large amounts of data from various sources.\n\n - Write various styles of automated tests to ensure operational reliability and data integrity.\n\n - From time to time create data models for analytical and marketing purposes.\n\n\n\n\nOUR TECH\n\n - We use a SOA architecture powered by many micro-services, including the bot platform, the NLP engine and the pricing/recommendation engines.\n\n - We use a modern data stack of Airflow, Fivetran, Snowflake, dbt, Looker, Hightouch, and more.\n\n - We built a proprietary event logging platform which processes terabytes of data weekly.\n\n - We have a distributed ELT infrastructure hosted using Kubernetes and AWS.\n\n\n\n\nWHAT WE\u2019RE LOOKING FOR:\n\n - You have at least 6-18 months of Data Engineering or Software Engineering work experience, preferably with exposure to a dynamic, startup environment.\n\n - You learn quickly, regardless of the languages and technologies used.\n\n - You have experience building scalable data pipelines and powerful reporting tools.\n\n - You have experience with building backend applications, primarily working with APIs and databases.\n\n - You thrive on decoding complex problems with logical, well-reasoned solutions.\n\n\n\n\nWHAT WE OFFER:\n\n - Home Office Setup Allowance: $300 one-time\n\n - Friday UberEats Allowance: $25/week\n\n - Learning & Development Allowance: $300/ per term\n\n - Fitness/Wellness Allowance: $120/per term\n\n\n\nCandidates can be based anywhere in Canada, provided they maintain a minimum 6-hour overlap with the Eastern Time Zone and are available to work a 40-hour work week.\n\nWe\u2019re a remote-first company, but you\u2019re always welcome to join us at our head office on 260 Queen Street West in Toronto. We also host virtual and in-person socials where interns can connect, play games, and meet others - including company - wide game nights and events. While optional, these are great ways to build connections and make the most of your Super.com http://Super.com experience.\n\nAt Super.com http://Super.com, we are proud to leverage cutting-edge artificial intelligence (AI) technology to make our hiring process smarter, faster, and more inclusive. By integrating AI tools into our recruitment, we enhance our ability to identify top talent efficiently while promoting fairness and consistency for every applicant.\n\nSuper.com http://Super.com is an equal opportunity employer. We do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status.\n\nAccommodations are available on request for candidates taking part in all aspects of the selection process. If needed, please notify your Talent Acquisition Partner.",
+      "level": "intern",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
       "id": "a1e36f11eb51852e",
       "source": "greenhouse",
       "company": "TribalScale",
@@ -136,6 +150,52 @@
       "posted_at": "2026-06-09T15:36:42-04:00",
       "term": null,
       "description": "Shape the Future with TribalScale TribalScale is a digital innovation firm that helps organizations adapt and thrive in a rapidly changing world. We partner with clients to build transformative digital products, modernize technology platforms, and apply emerging technologies\u2014including artificial intelligence\u2014to meaningful business challenges. Our teams work closely with clients from strategy through execution. We value curiosity, ownership, practical innovation, and people who are comfortable turning ambiguity into action. Our Digital Expertise Transformation Experts: We transform traditional business models into agile, AI-powered ecosystems. Strategic Visionaries: We navigate the uncharted waters of technological evolution. Product Virtuosos: We orchestrate the creation of world-class digital solutions. Code Optimizers: We leverage AI to refine and perfect digital systems. Our Technological Toolkit Mobile &amp; Web Development: (iOS, Android, React Native, React, Node.js) Voice-Activated Platforms: (Amazon Alexa, Google Home) Connected Ecosystems: (Cars and Homes) Streaming Platforms: (Roku, Fire TV, Android TV, tvOS) The TribalScale Professional You thrive in challenging environments where innovation is key. Your passion for technology is matched only by your drive to redefine its limits. You seek more than a job; you seek a calling\u2014a chance to make a lasting impact on the digital landscape. Your Responsibilities Build full-stack applications using modern technologies (frontend, backend, APIs) Work on real client projects across a variety of industries Collaborate with engineers through pair programming and AI-assisted development Use AI tools (Copilot, Claude, etc.) to: Generate and refine code Debug and iterate faster Explore alternative technical approaches Design and build agentic workflows where AI systems: Execute multi-step tasks Interact with APIs and external tools Support product functionality and internal workflows Integrate LLM-powered features such as: Intelligent assistants Automated workflows Context-aware user experiences Contribute to the design of scalable, maintainable systems that combine traditional software engineering with AI-driven logic and orchestration Participate in Agile ceremonies including standups, sprint planning, and retrospectives What You Will Do Work on real client products from your first day instead of internal training projects Gain hands-on experience building software in an AI-native, agent-driven environment Learn how modern engineering teams use AI to accelerate development and problem-solving Work alongside experienced engineers, product leaders, and founders Develop practical skills in AI agents, automation, and LLM-powered applications Gain exposure to how leading companies are adopting AI and agentic systems in production Join a high-performance, collaborative team with strong mentorship opportunities Build skills that are shaping the future of software development Ideal for students who enjoy side projects, hackathons, and learning new technologies quickly Opportunity to accelerate technical growth faster than a traditional co-op placement Learn how to design systems where AI can reason, act, and automate tasks, not just generate content Work on meaningful projects that impact real users and businesses Strong fit for candidates who are curious, proactive, and excited about the future of AI-powered engineering Why Choose TribalScale At TribalScale, collaboration is at the heart of our innovative approach. We don't simply work for clients; we form partnerships, building transformative solutions that redefine what's possible. Our team, once at the forefront of the mobile revolution, now leads the charge in AI-driven innovation. We empower each team member to be a catalyst for change, adhering to our principles of meritocracy, empowerment, and transparency. Diversity isn't just celebrated\u2014it's fundamental to our strength. Our mission to \"Right the Future\" is a call to action to make a significant impact in the world of innovation. &nbsp; Diversity: Our Collective Strength TribalScale proudly stands as a beacon of equal opportunity in employment and workplace culture. We are steadfastly committed to equal employment opportunity, transcending the boundaries of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, able-bodiedness, or gender identity. We not only welcome but actively encourage applications from individuals of all abilities, ages, citizenships, marital statuses, and gender identities. Your unique perspective is the key to our collective innovation. Should you require any accommodations, we implore you to inform us. Our commitment to inclusivity knows no bounds, and we stand ready to adapt our processes to ensure your comfort and success. &nbsp;",
+      "level": "intern",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
+      "id": "566e155720b1ff72",
+      "source": "ashby",
+      "company": "Georgian",
+      "title": "AI/ML Engineer Intern (2027)",
+      "location": "Toronto Headquarters",
+      "url": "https://jobs.ashbyhq.com/georgian/2ae71a4b-dd9d-4068-8ef2-81351ee74cab",
+      "posted_at": "2026-07-14T19:37:42.124+00:00",
+      "term": null,
+      "description": "ABOUT GEORGIAN\n\n\n\nGeorgian is a Toronto-based venture capital firm that partners with high-growth technology companies across cybersecurity, AI software, robotics, defense. We manage about $6B in assets and we have invested in more than 80 companies that we support with capital and technical capability.\n\n\n\nOur in-house AI lab works directly with portfolio companies to provide a differentiated experience across the investment lifecycle, and drives the adoption of AI for our internal operations.\n\n\u00a0\n\n\nABOUT THE ROLE\n\n\n\nAre you an aspiring AI Engineer eager to gain real-world impact and learn how to push AI's boundaries? Imagine diving into diverse, cutting-edge AI problems across multiple high-growth companies with the support of a leading VC firm. That's Georgian.\n\n\n\nWe're not your typical VC. Georgian's unique R&D team partners directly with our portfolio companies, providing the technical horsepower and strategic guidance to help accelerate their AI initiatives. We also play a critical role in our investment process, conducting deep technical diligence to identify promising AI-driven businesses.\n\n\n\nThink of it as working in a dynamic startup environment, but without the inherent risks of a single venture. You'll tackle fascinating challenges, meet and potentially work with brilliant founders and CTOs, and try to help unearth the next generation of industry leaders. It's a fun, engaging, and highly impactful way to build your career.\n\n\n\n\nWHY THIS ROLE EXISTS\n\n\n\nGeorgian's mission is to empower the world's leading B2B software companies with an unfair advantage, accelerating their participation in the digital economy. As an AI Engineer Intern on our R&D team, you'll support this mission by contributing to cutting-edge machine learning projects. You'll assist in bringing machine learning expertise directly to our portfolio companies' most pressing challenges, helping them build and scale potentially transformative AI products. You'll also contribute to our investment process technical diligence, helping us identify innovative and technically sound companies.\n\n\n\n\nWHAT YOU'LL OWN & DELIVER\n\n\n\n - Support AI system development. Assist in building LLM agents, Retrieval\u2011Augmented Generation (RAG) pipelines and fine\u2011tuned domain\u2011specific models under guidance; help implement workflows with frameworks like LangChain/LlamaIndex/PydanticAI.\n\n - Contribute to portfolio projects. Support Georgian \"strike teams\" embedded in portfolio companies; assist with code implementation, testing, and documentation.\n\n - Technical analysis & documentation. Help convert technical concepts into clear documentation; support preparation of demos and presentations for stakeholders.\n\n - Hands\u2011on R&D support. Assist in rapid prototyping, run experiments and ablation studies, contribute to internal tech notes and documentation.\n\n - Support AI roadmap development. Help gather requirements in discovery workshops, assist in documenting technical specifications and implementation plans.\n\n - Contribute to safety & governance. Assist in implementing evaluation pipelines and testing frameworks to keep models reliable and compliant.\n\n\n\n\nWHAT WE'RE LOOKING FOR\n\n\n\n\nIDEAL ATTRIBUTES\n\n - Education & Experience: Currently pursuing or recently completed a Master's or PhD degree in Computer Science, Electrical Engineering, Statistics, or a related quantitative discipline with a focus on machine learning, optimization theory, or related areas.\n\n - Hands-On Foundation: Familiarity with deep learning toolkits such as Scikit-learn, TensorFlow, or PyTorch. Understanding of GenAI, LLM tooling and Context Engineering fundamentals.\n\n - Software Development: Proficiency in Python and foundational software development skills, enabling you to write clean, efficient code.\n\n - Problem Formulation & Communication: The ability to understand applied research problems, assist in designing experiments, implement solutions, and clearly document findings for diverse audiences with varying technical backgrounds.\n\n - Collaboration: Demonstrated ability to work on team projects, collaborate effectively with technical groups, and communicate progress to mentors and stakeholders.\n\n\n\n\nNICE-TO-HAVES\n\n - Experience contributing to open-source AI/ML-related projects or research papers.\n\n - Familiarity with cloud platforms (AWS, GCP, Azure) for MLOps and model deployment.\n\n - Exposure to specific industry verticals relevant to Georgian's portfolio (e.g., vertical SaaS, cybersecurity, healthcare tech, fintech).\n\n\n\n\nCULTURAL ATTRIBUTES WE LOVE\n\n\n\n - High ambition & agency: You're allergic to incrementalism and thrive in low\u2011structure, high\u2011ownership settings.\n\n - Insatiable curiosity: You debug the root cause and ask why until everyone else gets annoyed\u2014in a good way.\n\n - Team over ego: You amplify colleagues and founders alike, seeing leverage in elevating the collective.\n\n - Commercial storytelling: You speak with brevity and distill complexity so a time\u2011starved CEO instantly sees value.\n\n\n\n\nHIRING PROCESS\n\n\n\nWe don't hire like a MAG7 or scale up \u2014 in fact we rarely hire compared to them.\n\n\n\nYou shouldn't expect a cookie-cutter high-volume hiring process with us \u2014 but a more boutique one that allows you to see a lot of the organization before joining us.\n\n\n\nWe build a thesis in what an individual brings to our very small team, versus simply matching qualifications:\n\n 1. 30\u2011min intro (values & motivations)\n\n 2. 60\u2011min technical interview (ML fundamentals & problem\u2011solving)\n\n 3. Project discussion with team members\n\n\n\n\nPOSITION STATUS\n\n\u00a0\n\nThis posting represents an active, future internship vacancy on our team. We are currently interviewing for this role.\n\n\u00a0\n\n\nOUR COMMITMENT TO ACCESSIBILITY\n\n\n\nGeorgian is dedicated to building an inclusive environment where everyone can thrive. We provide reasonable accommodations throughout our recruitment process to ensure every candidate has the opportunity to perform at their best. If you require any specific accommodations at any stage, please reach out to us at peopleteam [at]  georgian.io.\n\n\n\n\nUSE OF AI\n\n\n\nInnovation is at our core and we use artificial intelligence (AI) to support parts of our hiring process, such as screening and evaluating applications. These tools are designed to assist - not replace - human decision making and all final hiring decisions are made by our team.  We regularly review our AI tools to help promote fairness and reduce the risk of unintended bias. If you have any questions about how we use AI in our process or would like more information, please contact us at careers [at] georgian.io.",
+      "level": "intern",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
+      "id": "d793b499a0297bf4",
+      "source": "ashby",
+      "company": "Georgian",
+      "title": "Physical AI & Robotics Intern (2027)",
+      "location": "Toronto Headquarters",
+      "url": "https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228",
+      "posted_at": "2026-11-19T15:51:17.058+00:00",
+      "term": null,
+      "description": "ABOUT GEORGIAN\n\n\n\nGeorgian is a Toronto-based venture capital firm that partners with high-growth technology companies across cybersecurity, AI software, robotics, defense. We manage about $6B in assets and we have invested in more than 80 companies that we support with capital and technical capability.\n\n\n\nOur in-house AI lab works directly with portfolio companies to provide a differentiated experience across the investment lifecycle, and drives the adoption of AI for our internal operations.\n\n\u00a0\n\n\nABOUT THE ROLE\n\n\u00a0\n\nAs an intern in Georgian\u2019s AI Lab, you\u2019ll work on the brain of the robot: the models it thinks with, the data it learns from, the simulators it practices in and the systems that get all of that onto real machines. You\u2019ll work alongside our scientists and engineers on research, portfolio projects and technical diligence, and you\u2019ll own a scoped project of your own. This is a software role. You won\u2019t design hardware, but you\u2019ll learn enough about the body to understand what it will and won\u2019t let the brain do.\n\n\n\n\u00a0\n\n\nWHY THIS ROLE EXISTS\n\n\u00a0\n\nPhysical AI is a core investment thesis area for us. Our portfolio includes Bedrock Robotics, Path Robotics, Vention, and other frontier robotics companies. We think most of what separates these companies is the brain, not the body: how they collect and use data, the models that see and act, the world models and simulators they train against and the tools that get a new behavior from the lab onto a fleet of machines. That\u2019s the part of the stack you\u2019ll work on as an intern. You\u2019ll help the AI Lab follow the latest in robot learning, run experiments and build tools, and support our work with portfolio companies and on technical diligence. You\u2019ll know how a learned policy behaves on a real robot and what a working sim-to-real pipeline looks like. And you\u2019ll be able to tell a system that\u2019s really deployed from a good demo.\n\n\n\n\u00a0\n\n\nWHAT YOU'LL OWN & DELIVER\n\n\u00a0\n\n - Support robot learning research. Help the team keep up with what\u2019s new in VLAs, world models, sim-to-real and evaluation. Reproduce results from recent papers, run experiments and ablation studies, and contribute to internal tech notes and write-ups.\n\n - Hands-on R&D. Train and evaluate policies in simulation under guidance, using imitation learning or reinforcement learning. Assist in building data pipelines, evaluation setups and small tools that make experiments faster and easier to repeat.\n\n - Contribute to portfolio projects. Support AI Lab team members working with portfolio companies on robot-learning software. Assist with code implementation, testing and documentation, and help track results the companies care about, like task success rate and how often a person has to step in.\n\n - Support technical diligence. Help the investment team assess physical AI companies by researching the technical landscape and preparing technical question lists. Document what we find, including whether a company\u2019s autonomy is learned or scripted and how it holds up beyond the demo.\n\n - Own a scoped project. Take one focused project from idea to result, such as a sim-to-real benchmark, a policy training pipeline or an evaluation of a new model, and present it to the AI Lab and the wider Georgian team.\n\n - Communicate technical work. Turn what you learn into clear documentation, demos and short presentations for audiences with different technical backgrounds.\n\n\u00a0\n\u00a0\n\n\nWHAT WE'RE LOOKING FOR\n\n\u00a0\n\n\nIDEAL ATTRIBUTES\n\n - Currently pursuing or recently completed a Master\u2019s or PhD in computer science, robotics, electrical engineering or a related field, with a focus on machine learning, reinforcement learning or robotics.\n\n - Hands-on experience training deep learning models in a modern framework (PyTorch, JAX or similar), with strong Python and clean, reproducible code.\n\n - Working knowledge of robot learning: imitation learning, reinforcement learning, and the basics of VLAs, world models and sim-to-real transfer.\n\n - Some exposure to robotics systems through coursework, research, a lab or a competition team, even if you haven\u2019t deployed outside a lab\n\n - Comfortable with ambiguity and with asking good questions when you\u2019re stuck; a clear writer and speaker\n\n\n\n\nNICE-TO-HAVES\n\n - Experience with simulators (MuJoCo, Isaac Sim, ManiSkill or similar) or LeRobot\n\n - Time on real robot hardware, including research, hobby or competition projects\n\n - Basic C++ and ROS 2, enough to read an on-robot stack\n\n - Classical robotics background: motion planning, state estimation or control\n\n - Published work or open-source contributions in robot learning (CoRL, RSS, ICRA, LeRobot or similar)\n\n - Interest in industries like manufacturing, industrial automation or construction\n\n\n\n\nCULTURAL ATTRIBUTES WE LOVE\n\n\u00a0\n\n - Ambition and agency: You want to do big things and don\u2019t wait to be told; you\u2019re at your best with little structure and a lot of ownership\n\n - Curiosity: You chase problems to the root cause and keep asking \u201cwhy,\u201d even when the answer turns out to be a loose cable rather than the model\n\n - Team over ego: You make the people around you better, colleagues and founders alike\n\n - Plain talk: You can explain a hard technical thing briefly enough that a busy CEO gets it the first time\n\n - Builder: You\u2019d rather ship a rough policy to a test cell today than a perfect one next quarter, and you know the difference between a demo and a deployment\n\n\u00a0\n\u00a0\n\n\nHIRING PROCESS\n\n\u00a0\n\nWe don't hire like a MAG7 or scale up \u2014 in fact we rarely hire compared to them.\n\n\u00a0\n\nYou shouldn't expect a cookie-cutter high-volume hiring process with us \u2014 but a more boutique one that allows you to see a lot of the organization before joining us.\n\n\u00a0\n\nWe build a thesis in what an individual brings to our very small team, versus simply matching qualifications:\n\n 1. 30\u2011min intro (values & motivations)\n\n 2. 60\u2011min technical interview (ML fundamentals & problem\u2011solving)\n\n 3. Project discussion with team members\n\n\n\n\u00a0\n\n\nPOSITION STATUS\n\n\u00a0\n\nThis posting represents an active, future internship vacancy on our team. We are currently interviewing for this role.\n\n\n\n\nOUR COMMITMENT TO ACCESSIBILITY\n\n\n\nGeorgian is dedicated to building an inclusive environment where everyone can thrive. We provide reasonable accommodations throughout our recruitment process to ensure every candidate has the opportunity to perform at their best. If you require any specific accommodations at any stage, please reach out to us at peopleteam [at]  georgian.io.\n\n\n\n\nUSE OF AI\n\n\n\nInnovation is at our core and we use artificial intelligence (AI) to support parts of our hiring process, such as screening and evaluating applications. These tools are designed to assist - not replace - human decision making and all final hiring decisions are made by our team.  We regularly review our AI tools to help promote fairness and reduce the risk of unintended bias. If you have any questions about how we use AI in our process or would like more information, please contact us at careers [at] georgian.io.",
+      "level": "intern",
+      "countries": [
+        "ca"
+      ],
+      "first_seen": "2026-11-19T18:38:02.707087+00:00"
+    },
+    {
+      "id": "a05cb5d10721a30b",
+      "source": "lever",
+      "company": "Kepler Communications",
+      "title": "Software Engineering Intern (January 2027)",
+      "location": "Toronto, Ontario",
+      "url": "https://jobs.lever.co/kepler/5514238a-8301-49f1-8116-26d38ea0900c",
+      "posted_at": "2026-10-16T15:15:29.033000+00:00",
+      "term": null,
+      "description": "At Kepler Communications, we're not just imagining the future of on-demand space connectivity - we're leading it!\n\u00a0\nOur mission is to provide real-time on-orbit connectivity for critical missions, enabling a new era of data-driven intelligence and innovation. With 33 satellites launched to date, Kepler operates the first commercial optical data relay constellation, enabling real-time, continuous space communications while supporting advanced on-orbit compute and hosted payload capabilities.\u00a0\n\u00a0\nIndustry-leading technology is only part of the story. What sets Kepler apart is our team: bold thinkers, skilled builders, and passionate problem-solvers who thrive on pushing the boundaries of\u00a0what\u2019s\u00a0possible in space. We believe great ideas come from diverse perspectives, and\u00a0we\u2019re\u00a0committed to creating an environment where you can grow, lead, and make a global impact.\u00a0\n\u00a0\nIf\u00a0you\u2019re\u00a0ready to reach higher, move faster, and do work that shapes the future space economy - this is your launchpad. Come build the future with Kepler!\u00a0\n\u00a0\n\u00a0\n\u00a0\nWhat We Offer: \n- Build and operate real satellites!\u00a0\n- Get hands-on with cutting-edge space technology and real-world engineering challenges.\u00a0\n- Dedicated mentorship to support your learning and growth.\u00a0\n- Fun and collaborative work environment where you'll learn quickly and feel supported.\u00a0\n- Team-building events and opportunities to connect across the company.\u00a0\n- Fully stocked Toronto office kitchen with snacks, drinks, games, and top-notch kitchen appliances.\u00a0\n- Frequent in-office and company-wide events to stay connected and engaged.\u00a0\n- Make a direct impact on Kepler's growth and success.\u00a0\n- We\u2019re a certified Great Place to Work\u00ae seven years in a row.\u00a0\n\n\nWe\u2019re on the hunt for a top-tier\u00a0Software Engineering Intern\u00a0who will assist in developing and maintaining high-performance backend services and infrastructure. You will work closely with cross-functional teams such as satellite operations, ground stations and software development to build scalable applications that support the development, testing, and operation of our satellites and mission control software.\u00a0You will be trusted from day-one to get hands on with the breadth of our software stack.\n",
       "level": "intern",
       "countries": [
         "ca"
@@ -167,36 +227,6 @@
       "posted_at": "2026-11-06T14:21:56-05:00",
       "term": null,
       "description": "Software Development Interns - Waterloo University Remote - Winter Session About Brave Brave is on a mission to protect the human right to privacy online. We\u2019ve built a free web browser that blocks creepy ads and trackers by default, a private search engine with a truly independent index, private AI assistant, latest privacy and security features, and a private ad network (opt-in!) that directly rewards you for your attention. Already over 120 million people regularly use Brave for a faster, more private web. Millions more switch every month. The internet is a sea of ads, hackers, and echo chambers. Big Tech makes huge profits off our data, and tells us what\u2019s true and what\u2019s not. Brave is fighting back. Join us! Brave is hiring 2 Software Engineer interns this fall from Waterloo University to assist adding AI, security and privacy features to our products.&nbsp; Software Developer Co-op - Internship Role One Contribute to the design, development, and maintenance of data-intensive systems and AI-powered services.&nbsp; Key responsibilities include: Build and maintain ETL pipelines for ingesting, transforming, and loading structured and unstructured data across internal systems Develop backend services and tooling in Python and TypeScript to support data processing workflows and API integrations Integrate and optimize LLM inference pipelines, including prompt engineering, model serving, and evaluation of large language model outputs Deploy and manage containerized workloads on Kubernetes, including writing manifests, configuring autoscaling, and troubleshooting cluster issues Collaborate with cross-functional teams to improve data quality, pipeline reliability, and system observability Software Developer (Privacy) Co-op - Internship Role 2 Contribute to the design, development, and shipping of privacy and security features in the Brave browser (based on Chromium). Key responsibilities include: Prototype, implement, and ship privacy-enhancing features end-to-end in C++ or Rust for the Brave browser Build browser-native privacy protections privacy-enhancing permissions and anti-fingerprinting defenses Navigate and contribute to an extremely large, complex codebase, applying knowledge of the Web security model and Chromium's architecture Work with Web technologies (HTML, CSS, JavaScript) to develop and validate browser features Collaborate async with a geographically-distributed, open source team using Git and GitHub Working at Brave - What we offer Ability to work remotely at an exciting and well-funded international startup headquartered in San Francisco Cutting-edge technology, allowing you to work with state-of-the-art tools and software solutions Competitive compensation of $6000.00 per month for 4 months. Great international exposure and team atmosphere If you are currently a student at Waterloo University, we would love to hear from you.&nbsp; We offer flexible schedules to accommodate your studies.&nbsp;&nbsp;",
-      "level": "intern",
-      "countries": [
-        "ca"
-      ]
-    },
-    {
-      "id": "3f8334d7465ec352",
-      "source": "ashby",
-      "company": "Super.com",
-      "title": "Data Engineering Intern",
-      "location": "Canada",
-      "url": "https://jobs.ashbyhq.com/super.com/5251792e-093d-42c6-ae9e-08c656e90807",
-      "posted_at": "2026-11-24T22:40:52.289+00:00",
-      "term": null,
-      "description": "At Super.com http://Super.com, we\u2019re on a mission to help people save more, earn more, and get more out of life. That goes for both our customers and our team.\n\nWe are more than a fast-paced, high-growth tech company; we care about our people and take career progression seriously. This is your career and our aim is to supercharge it through the people, the work, and the programs that fuel who we are.\n\nAt Super.com http://Super.com, we celebrate and reward our high performers. Follow this link to learn more about our Internship Scholarship Program https://uploads-ssl.webflow.com/6279e0c2471406638223ba2d/63b6f82f8a44f001ff16ce7b_Super%20-%20Intern%20Scholarship%20Program.pdf and how you can further benefit from a work engagement with us. We have successfully hosted over 100 engineering internships, and always have our interns working alongside our full-time developers on core projects.\n\n\nTerm: This internship is for the Winter Term: January 4 - April 30, 2027\n\n\n\n\nWHAT\u2019S IT LIKE TO INTERN AT SUPER.COM http://Super.com?\n\nInterning at Super.com http://Super.com is an exciting chance to dive into the world of tech and startups, work on real projects, and learn a ton along the way. From day one, interns are fully part of the team - contributing to work that actually ships and gets used. It\u2019s a fast-moving yet super supportive environment where you\u2019re encouraged to ask questions, try new things, and grow through hands-on experience. Many interns say it\u2019s the most they\u2019ve learned in such a short time! Even though we\u2019re remote, the culture is fun, collaborative, and well-connected- you\u2019ll be included in team meetings, Slack chats, and social events, so you\u2019ll never feel like you\u2019re doing this alone.\n\n\n\n\nABOUT THIS ROLE\n\nWe are looking for a Data Engineer Intern to join our growing team for the Winter 2026 Term. In this role, you will have the opportunity to build scalable and highly available data pipelines using modern tech and tools on one of Canada\u2019s fastest-growing startups. As a Data Engineer, you\u2019ll build highly reliable and scalable ELT pipelines for large datasets (we do over 10 million searches/day). You\u2019ll work on data-intensive applications, ensuring high data quality and uptime, and work directly with analysts on a full-stack data team. You\u2019ll have lots of autonomy to create impact while tackling intricate technical problems.\n\n\n\n\nWHAT YOU\u2019LL BE WORKING ON:\n\n - Maintaining and improving warehouse governance.\n\n - Implement improvements in our platform operations.\n\n - Building and maintaining pipelines that ingest large amounts of data from various sources.\n\n - Write various styles of automated tests to ensure operational reliability and data integrity.\n\n - From time to time create data models for analytical and marketing purposes.\n\n\n\n\nOUR TECH\n\n - We use a SOA architecture powered by many micro-services, including the bot platform, the NLP engine and the pricing/recommendation engines.\n\n - We use a modern data stack of Airflow, Fivetran, Snowflake, dbt, Looker, Hightouch, and more.\n\n - We built a proprietary event logging platform which processes terabytes of data weekly.\n\n - We have a distributed ELT infrastructure hosted using Kubernetes and AWS.\n\n\n\n\nWHAT WE\u2019RE LOOKING FOR:\n\n - You have at least 6-18 months of Data Engineering or Software Engineering work experience, preferably with exposure to a dynamic, startup environment.\n\n - You learn quickly, regardless of the languages and technologies used.\n\n - You have experience building scalable data pipelines and powerful reporting tools.\n\n - You have experience with building backend applications, primarily working with APIs and databases.\n\n - You thrive on decoding complex problems with logical, well-reasoned solutions.\n\n\n\n\nWHAT WE OFFER:\n\n - Home Office Setup Allowance: $300 one-time\n\n - Friday UberEats Allowance: $25/week\n\n - Learning & Development Allowance: $300/ per term\n\n - Fitness/Wellness Allowance: $120/per term\n\n\n\nCandidates can be based anywhere in Canada, provided they maintain a minimum 6-hour overlap with the Eastern Time Zone and are available to work a 40-hour work week.\n\nWe\u2019re a remote-first company, but you\u2019re always welcome to join us at our head office on 260 Queen Street West in Toronto. We also host virtual and in-person socials where interns can connect, play games, and meet others - including company - wide game nights and events. While optional, these are great ways to build connections and make the most of your Super.com http://Super.com experience.\n\nAt Super.com http://Super.com, we are proud to leverage cutting-edge artificial intelligence (AI) technology to make our hiring process smarter, faster, and more inclusive. By integrating AI tools into our recruitment, we enhance our ability to identify top talent efficiently while promoting fairness and consistency for every applicant.\n\nSuper.com http://Super.com is an equal opportunity employer. We do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status.\n\nAccommodations are available on request for candidates taking part in all aspects of the selection process. If needed, please notify your Talent Acquisition Partner.",
-      "level": "intern",
-      "countries": [
-        "ca"
-      ]
-    },
-    {
-      "id": "a05cb5d10721a30b",
-      "source": "lever",
-      "company": "Kepler Communications",
-      "title": "Software Engineering Intern (January 2027)",
-      "location": "Toronto, Ontario",
-      "url": "https://jobs.lever.co/kepler/5514238a-8301-49f1-8116-26d38ea0900c",
-      "posted_at": "2026-10-16T15:15:29.033000+00:00",
-      "term": null,
-      "description": "At Kepler Communications, we're not just imagining the future of on-demand space connectivity - we're leading it!\n\u00a0\nOur mission is to provide real-time on-orbit connectivity for critical missions, enabling a new era of data-driven intelligence and innovation. With 33 satellites launched to date, Kepler operates the first commercial optical data relay constellation, enabling real-time, continuous space communications while supporting advanced on-orbit compute and hosted payload capabilities.\u00a0\n\u00a0\nIndustry-leading technology is only part of the story. What sets Kepler apart is our team: bold thinkers, skilled builders, and passionate problem-solvers who thrive on pushing the boundaries of\u00a0what\u2019s\u00a0possible in space. We believe great ideas come from diverse perspectives, and\u00a0we\u2019re\u00a0committed to creating an environment where you can grow, lead, and make a global impact.\u00a0\n\u00a0\nIf\u00a0you\u2019re\u00a0ready to reach higher, move faster, and do work that shapes the future space economy - this is your launchpad. Come build the future with Kepler!\u00a0\n\u00a0\n\u00a0\n\u00a0\nWhat We Offer: \n- Build and operate real satellites!\u00a0\n- Get hands-on with cutting-edge space technology and real-world engineering challenges.\u00a0\n- Dedicated mentorship to support your learning and growth.\u00a0\n- Fun and collaborative work environment where you'll learn quickly and feel supported.\u00a0\n- Team-building events and opportunities to connect across the company.\u00a0\n- Fully stocked Toronto office kitchen with snacks, drinks, games, and top-notch kitchen appliances.\u00a0\n- Frequent in-office and company-wide events to stay connected and engaged.\u00a0\n- Make a direct impact on Kepler's growth and success.\u00a0\n- We\u2019re a certified Great Place to Work\u00ae seven years in a row.\u00a0\n\n\nWe\u2019re on the hunt for a top-tier\u00a0Software Engineering Intern\u00a0who will assist in developing and maintaining high-performance backend services and infrastructure. You will work closely with cross-functional teams such as satellite operations, ground stations and software development to build scalable applications that support the development, testing, and operation of our satellites and mission control software.\u00a0You will be trusted from day-one to get hands on with the breadth of our software stack.\n",
       "level": "intern",
       "countries": [
         "ca"
@@ -248,37 +278,6 @@
       ]
     },
     {
-      "id": "566e155720b1ff72",
-      "source": "ashby",
-      "company": "Georgian",
-      "title": "AI/ML Engineer Intern (2027)",
-      "location": "Toronto Headquarters",
-      "url": "https://jobs.ashbyhq.com/georgian/2ae71a4b-dd9d-4068-8ef2-81351ee74cab",
-      "posted_at": "2026-07-14T19:37:42.124+00:00",
-      "term": null,
-      "description": "ABOUT GEORGIAN\n\n\n\nGeorgian is a Toronto-based venture capital firm that partners with high-growth technology companies across cybersecurity, AI software, robotics, defense. We manage about $6B in assets and we have invested in more than 80 companies that we support with capital and technical capability.\n\n\n\nOur in-house AI lab works directly with portfolio companies to provide a differentiated experience across the investment lifecycle, and drives the adoption of AI for our internal operations.\n\n\u00a0\n\n\nABOUT THE ROLE\n\n\n\nAre you an aspiring AI Engineer eager to gain real-world impact and learn how to push AI's boundaries? Imagine diving into diverse, cutting-edge AI problems across multiple high-growth companies with the support of a leading VC firm. That's Georgian.\n\n\n\nWe're not your typical VC. Georgian's unique R&D team partners directly with our portfolio companies, providing the technical horsepower and strategic guidance to help accelerate their AI initiatives. We also play a critical role in our investment process, conducting deep technical diligence to identify promising AI-driven businesses.\n\n\n\nThink of it as working in a dynamic startup environment, but without the inherent risks of a single venture. You'll tackle fascinating challenges, meet and potentially work with brilliant founders and CTOs, and try to help unearth the next generation of industry leaders. It's a fun, engaging, and highly impactful way to build your career.\n\n\n\n\nWHY THIS ROLE EXISTS\n\n\n\nGeorgian's mission is to empower the world's leading B2B software companies with an unfair advantage, accelerating their participation in the digital economy. As an AI Engineer Intern on our R&D team, you'll support this mission by contributing to cutting-edge machine learning projects. You'll assist in bringing machine learning expertise directly to our portfolio companies' most pressing challenges, helping them build and scale potentially transformative AI products. You'll also contribute to our investment process technical diligence, helping us identify innovative and technically sound companies.\n\n\n\n\nWHAT YOU'LL OWN & DELIVER\n\n\n\n - Support AI system development. Assist in building LLM agents, Retrieval\u2011Augmented Generation (RAG) pipelines and fine\u2011tuned domain\u2011specific models under guidance; help implement workflows with frameworks like LangChain/LlamaIndex/PydanticAI.\n\n - Contribute to portfolio projects. Support Georgian \"strike teams\" embedded in portfolio companies; assist with code implementation, testing, and documentation.\n\n - Technical analysis & documentation. Help convert technical concepts into clear documentation; support preparation of demos and presentations for stakeholders.\n\n - Hands\u2011on R&D support. Assist in rapid prototyping, run experiments and ablation studies, contribute to internal tech notes and documentation.\n\n - Support AI roadmap development. Help gather requirements in discovery workshops, assist in documenting technical specifications and implementation plans.\n\n - Contribute to safety & governance. Assist in implementing evaluation pipelines and testing frameworks to keep models reliable and compliant.\n\n\n\n\nWHAT WE'RE LOOKING FOR\n\n\n\n\nIDEAL ATTRIBUTES\n\n - Education & Experience: Currently pursuing or recently completed a Master's or PhD degree in Computer Science, Electrical Engineering, Statistics, or a related quantitative discipline with a focus on machine learning, optimization theory, or related areas.\n\n - Hands-On Foundation: Familiarity with deep learning toolkits such as Scikit-learn, TensorFlow, or PyTorch. Understanding of GenAI, LLM tooling and Context Engineering fundamentals.\n\n - Software Development: Proficiency in Python and foundational software development skills, enabling you to write clean, efficient code.\n\n - Problem Formulation & Communication: The ability to understand applied research problems, assist in designing experiments, implement solutions, and clearly document findings for diverse audiences with varying technical backgrounds.\n\n - Collaboration: Demonstrated ability to work on team projects, collaborate effectively with technical groups, and communicate progress to mentors and stakeholders.\n\n\n\n\nNICE-TO-HAVES\n\n - Experience contributing to open-source AI/ML-related projects or research papers.\n\n - Familiarity with cloud platforms (AWS, GCP, Azure) for MLOps and model deployment.\n\n - Exposure to specific industry verticals relevant to Georgian's portfolio (e.g., vertical SaaS, cybersecurity, healthcare tech, fintech).\n\n\n\n\nCULTURAL ATTRIBUTES WE LOVE\n\n\n\n - High ambition & agency: You're allergic to incrementalism and thrive in low\u2011structure, high\u2011ownership settings.\n\n - Insatiable curiosity: You debug the root cause and ask why until everyone else gets annoyed\u2014in a good way.\n\n - Team over ego: You amplify colleagues and founders alike, seeing leverage in elevating the collective.\n\n - Commercial storytelling: You speak with brevity and distill complexity so a time\u2011starved CEO instantly sees value.\n\n\n\n\nHIRING PROCESS\n\n\n\nWe don't hire like a MAG7 or scale up \u2014 in fact we rarely hire compared to them.\n\n\n\nYou shouldn't expect a cookie-cutter high-volume hiring process with us \u2014 but a more boutique one that allows you to see a lot of the organization before joining us.\n\n\n\nWe build a thesis in what an individual brings to our very small team, versus simply matching qualifications:\n\n 1. 30\u2011min intro (values & motivations)\n\n 2. 60\u2011min technical interview (ML fundamentals & problem\u2011solving)\n\n 3. Project discussion with team members\n\n\n\n\nPOSITION STATUS\n\n\u00a0\n\nThis posting represents an active, future internship vacancy on our team. We are currently interviewing for this role.\n\n\u00a0\n\n\nOUR COMMITMENT TO ACCESSIBILITY\n\n\n\nGeorgian is dedicated to building an inclusive environment where everyone can thrive. We provide reasonable accommodations throughout our recruitment process to ensure every candidate has the opportunity to perform at their best. If you require any specific accommodations at any stage, please reach out to us at peopleteam [at]  georgian.io.\n\n\n\n\nUSE OF AI\n\n\n\nInnovation is at our core and we use artificial intelligence (AI) to support parts of our hiring process, such as screening and evaluating applications. These tools are designed to assist - not replace - human decision making and all final hiring decisions are made by our team.  We regularly review our AI tools to help promote fairness and reduce the risk of unintended bias. If you have any questions about how we use AI in our process or would like more information, please contact us at careers [at] georgian.io.",
-      "level": "intern",
-      "countries": [
-        "ca"
-      ]
-    },
-    {
-      "id": "d793b499a0297bf4",
-      "source": "ashby",
-      "company": "Georgian",
-      "title": "Physical AI & Robotics Intern (2027)",
-      "location": "Toronto Headquarters",
-      "url": "https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228",
-      "posted_at": "2026-11-19T15:51:17.058+00:00",
-      "term": null,
-      "description": "ABOUT GEORGIAN\n\n\n\nGeorgian is a Toronto-based venture capital firm that partners with high-growth technology companies across cybersecurity, AI software, robotics, defense. We manage about $6B in assets and we have invested in more than 80 companies that we support with capital and technical capability.\n\n\n\nOur in-house AI lab works directly with portfolio companies to provide a differentiated experience across the investment lifecycle, and drives the adoption of AI for our internal operations.\n\n\u00a0\n\n\nABOUT THE ROLE\n\n\u00a0\n\nAs an intern in Georgian\u2019s AI Lab, you\u2019ll work on the brain of the robot: the models it thinks with, the data it learns from, the simulators it practices in and the systems that get all of that onto real machines. You\u2019ll work alongside our scientists and engineers on research, portfolio projects and technical diligence, and you\u2019ll own a scoped project of your own. This is a software role. You won\u2019t design hardware, but you\u2019ll learn enough about the body to understand what it will and won\u2019t let the brain do.\n\n\n\n\u00a0\n\n\nWHY THIS ROLE EXISTS\n\n\u00a0\n\nPhysical AI is a core investment thesis area for us. Our portfolio includes Bedrock Robotics, Path Robotics, Vention, and other frontier robotics companies. We think most of what separates these companies is the brain, not the body: how they collect and use data, the models that see and act, the world models and simulators they train against and the tools that get a new behavior from the lab onto a fleet of machines. That\u2019s the part of the stack you\u2019ll work on as an intern. You\u2019ll help the AI Lab follow the latest in robot learning, run experiments and build tools, and support our work with portfolio companies and on technical diligence. You\u2019ll know how a learned policy behaves on a real robot and what a working sim-to-real pipeline looks like. And you\u2019ll be able to tell a system that\u2019s really deployed from a good demo.\n\n\n\n\u00a0\n\n\nWHAT YOU'LL OWN & DELIVER\n\n\u00a0\n\n - Support robot learning research. Help the team keep up with what\u2019s new in VLAs, world models, sim-to-real and evaluation. Reproduce results from recent papers, run experiments and ablation studies, and contribute to internal tech notes and write-ups.\n\n - Hands-on R&D. Train and evaluate policies in simulation under guidance, using imitation learning or reinforcement learning. Assist in building data pipelines, evaluation setups and small tools that make experiments faster and easier to repeat.\n\n - Contribute to portfolio projects. Support AI Lab team members working with portfolio companies on robot-learning software. Assist with code implementation, testing and documentation, and help track results the companies care about, like task success rate and how often a person has to step in.\n\n - Support technical diligence. Help the investment team assess physical AI companies by researching the technical landscape and preparing technical question lists. Document what we find, including whether a company\u2019s autonomy is learned or scripted and how it holds up beyond the demo.\n\n - Own a scoped project. Take one focused project from idea to result, such as a sim-to-real benchmark, a policy training pipeline or an evaluation of a new model, and present it to the AI Lab and the wider Georgian team.\n\n - Communicate technical work. Turn what you learn into clear documentation, demos and short presentations for audiences with different technical backgrounds.\n\n\u00a0\n\u00a0\n\n\nWHAT WE'RE LOOKING FOR\n\n\u00a0\n\n\nIDEAL ATTRIBUTES\n\n - Currently pursuing or recently completed a Master\u2019s or PhD in computer science, robotics, electrical engineering or a related field, with a focus on machine learning, reinforcement learning or robotics.\n\n - Hands-on experience training deep learning models in a modern framework (PyTorch, JAX or similar), with strong Python and clean, reproducible code.\n\n - Working knowledge of robot learning: imitation learning, reinforcement learning, and the basics of VLAs, world models and sim-to-real transfer.\n\n - Some exposure to robotics systems through coursework, research, a lab or a competition team, even if you haven\u2019t deployed outside a lab\n\n - Comfortable with ambiguity and with asking good questions when you\u2019re stuck; a clear writer and speaker\n\n\n\n\nNICE-TO-HAVES\n\n - Experience with simulators (MuJoCo, Isaac Sim, ManiSkill or similar) or LeRobot\n\n - Time on real robot hardware, including research, hobby or competition projects\n\n - Basic C++ and ROS 2, enough to read an on-robot stack\n\n - Classical robotics background: motion planning, state estimation or control\n\n - Published work or open-source contributions in robot learning (CoRL, RSS, ICRA, LeRobot or similar)\n\n - Interest in industries like manufacturing, industrial automation or construction\n\n\n\n\nCULTURAL ATTRIBUTES WE LOVE\n\n\u00a0\n\n - Ambition and agency: You want to do big things and don\u2019t wait to be told; you\u2019re at your best with little structure and a lot of ownership\n\n - Curiosity: You chase problems to the root cause and keep asking \u201cwhy,\u201d even when the answer turns out to be a loose cable rather than the model\n\n - Team over ego: You make the people around you better, colleagues and founders alike\n\n - Plain talk: You can explain a hard technical thing briefly enough that a busy CEO gets it the first time\n\n - Builder: You\u2019d rather ship a rough policy to a test cell today than a perfect one next quarter, and you know the difference between a demo and a deployment\n\n\u00a0\n\u00a0\n\n\nHIRING PROCESS\n\n\u00a0\n\nWe don't hire like a MAG7 or scale up \u2014 in fact we rarely hire compared to them.\n\n\u00a0\n\nYou shouldn't expect a cookie-cutter high-volume hiring process with us \u2014 but a more boutique one that allows you to see a lot of the organization before joining us.\n\n\u00a0\n\nWe build a thesis in what an individual brings to our very small team, versus simply matching qualifications:\n\n 1. 30\u2011min intro (values & motivations)\n\n 2. 60\u2011min technical interview (ML fundamentals & problem\u2011solving)\n\n 3. Project discussion with team members\n\n\n\n\u00a0\n\n\nPOSITION STATUS\n\n\u00a0\n\nThis posting represents an active, future internship vacancy on our team. We are currently interviewing for this role.\n\n\n\n\nOUR COMMITMENT TO ACCESSIBILITY\n\n\n\nGeorgian is dedicated to building an inclusive environment where everyone can thrive. We provide reasonable accommodations throughout our recruitment process to ensure every candidate has the opportunity to perform at their best. If you require any specific accommodations at any stage, please reach out to us at peopleteam [at]  georgian.io.\n\n\n\n\nUSE OF AI\n\n\n\nInnovation is at our core and we use artificial intelligence (AI) to support parts of our hiring process, such as screening and evaluating applications. These tools are designed to assist - not replace - human decision making and all final hiring decisions are made by our team.  We regularly review our AI tools to help promote fairness and reduce the risk of unintended bias. If you have any questions about how we use AI in our process or would like more information, please contact us at careers [at] georgian.io.",
-      "level": "intern",
-      "countries": [
-        "ca"
-      ],
-      "first_seen": "2026-11-19T18:38:02.707087+00:00"
-    },
-    {
       "id": "85085bd7043a3bc4",
       "source": "lever",
       "company": "ShyftLabs",
@@ -294,12 +293,82 @@
       ]
     },
     {
-      "id": "a2e6e09e506d6ff2",
+      "id": "49edc2b07a9f1990",
       "source": "workday",
-      "company": "Marvell",
-      "title": "Software/Firmware Engineer - Early Career",
+      "company": "Marvell (Careers 2)",
+      "title": "Applied AI/ML Research Scientist Intern",
       "location": "Santa Clara, CA",
-      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933",
+      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Applied-AI-ML-Research-Scientist-Intern_2603847",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "e713b09efd3af2c6",
+      "source": "workday",
+      "company": "Marvell (Careers 2)",
+      "title": "AI Infrastructure Engineer Intern, MS - Summer 2027",
+      "location": "Santa Clara, CA",
+      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "c3c59f9c0885efe3",
+      "source": "workday",
+      "company": "Marvell (Careers 2)",
+      "title": "Firmware Engineer Intern, MS - Summer 2027",
+      "location": "Santa Clara, CA",
+      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Firmware-Engineer-Intern--MS---Summer-2027_2604513-1",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "50ff69b418b180f0",
+      "source": "workday",
+      "company": "NVIDIA",
+      "title": "NVIDIA 2027 Internships: Autonomous Vehicles and Robotics",
+      "location": "US, CA, Santa Clara",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Autonomous-Vehicles-and-Robotics_JR2023496",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "61c80bb63db8f10c",
+      "source": "workday",
+      "company": "NVIDIA",
+      "title": "NVIDIA 2027 Internships: Deep Learning",
+      "location": "US, CA, Santa Clara",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning_JR2023497-1",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "3879bcfffac62f69",
+      "source": "workday",
+      "company": "General Motors",
+      "title": "Entry-Level \u2013 AI/Machine Learning Researcher",
+      "location": "Mountain View, California, United States of America",
+      "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Mountain-View-California-United-States-of-America/Entry-Level---AI-Machine-Learning-Researcher_JR-202621753",
       "posted_at": null,
       "term": null,
       "level": "newgrad",
@@ -308,129 +377,17 @@
       ]
     },
     {
-      "id": "a5ff6cac9c961da8",
+      "id": "077d292b4d2ac14b",
       "source": "workday",
-      "company": "Marvell",
-      "title": "Applied AI/ML Research Scientist Intern",
-      "location": "Santa Clara, CA",
-      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Applied-AI-ML-Research-Scientist-Intern_2603847-1",
-      "posted_at": null,
-      "term": null,
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
-      "id": "2a391b00f481c25a",
-      "source": "workday",
-      "company": "Manulife (Admin)",
-      "title": "Summer Intern 2027 - Software Engineering",
-      "location": "Waterloo, Ontario",
-      "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_adminJobs/job/Waterloo-Ontario/Summer-Intern-2027---Software-Engineering_JR26081686-1",
+      "company": "Altera",
+      "title": "FPGA Software Engineer Intern",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/FPGA-Software-Engineer-Intern_R03445",
       "posted_at": null,
       "term": null,
       "level": "intern",
       "countries": [
         "ca"
-      ]
-    },
-    {
-      "id": "0dbbb92160f40f3b",
-      "source": "workday",
-      "company": "Manulife (Admin)",
-      "title": "Winter Co-op 2027 - Software Engineering",
-      "location": "Toronto, Ontario",
-      "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_adminJobs/job/Toronto-Ontario/Winter-Co-op-2027---Software-Engineering_JR26081663-1",
-      "posted_at": null,
-      "term": null,
-      "level": "intern",
-      "countries": [
-        "ca"
-      ]
-    },
-    {
-      "id": "cbb668ed58bd7992",
-      "source": "workday",
-      "company": "Manulife (Admin)",
-      "title": "Winter Co-op 2027 - Software Engineering (8 Months)",
-      "location": "Toronto, Ontario",
-      "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_adminJobs/job/Toronto-Ontario/Winter-Co-op-2027---Software-Engineering--8-Months-_JR26081664-1",
-      "posted_at": null,
-      "term": null,
-      "level": "intern",
-      "countries": [
-        "ca"
-      ]
-    },
-    {
-      "id": "398bf227892816b3",
-      "source": "workday",
-      "company": "Manulife (Admin)",
-      "title": "Summer Intern 2027 - Software Engineering (12 Months)",
-      "location": "Waterloo, Ontario",
-      "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_adminJobs/job/Waterloo-Ontario/Summer-Intern-2027---Software-Engineering--12-Months-_JR26091053-1",
-      "posted_at": null,
-      "term": null,
-      "level": "intern",
-      "countries": [
-        "ca"
-      ]
-    },
-    {
-      "id": "c6171461e43bdbb7",
-      "source": "workday",
-      "company": "General Motors",
-      "title": "2027 Summer Intern - Cybersecurity Education & Awareness Program Intern",
-      "location": "Warren, Michigan, United States of America",
-      "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Cybersecurity-Education---Awareness-Program-Intern_JR-202624606",
-      "posted_at": null,
-      "term": null,
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
-      "id": "147b0fe32ceb5f73",
-      "source": "workday",
-      "company": "General Motors",
-      "title": "2027 Summer Intern \u2013 Machine Learning Intern, Autonomous Vehicles: Software Validation (PhD)",
-      "location": "Sunnyvale, California, United States of America",
-      "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Intern--Autonomous-Vehicles--Software-Validation--PhD-_JR-202621649",
-      "posted_at": null,
-      "term": null,
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
-      "id": "7746398088b2417e",
-      "source": "workday",
-      "company": "General Motors",
-      "title": "2027 Summer Intern \u2013 Machine Learning Intern, Autonomous Vehicles: Software Validation (Master's)",
-      "location": "Sunnyvale, California, United States of America",
-      "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Intern--Autonomous-Vehicles--Software-Validation--Master-s-_JR-202621655",
-      "posted_at": null,
-      "term": null,
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
-      "id": "6989ecfb551b6c15",
-      "source": "workday",
-      "company": "NVIDIA",
-      "title": "PhD Research Intern, Generative AI - 2026",
-      "location": "US, CA, Santa Clara",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Generative-AI---2026_JR2016035",
-      "posted_at": null,
-      "term": null,
-      "level": "intern",
-      "countries": [
-        "us"
       ]
     },
     {
@@ -459,6 +416,34 @@
       "term": null,
       "description": "Cerebras Systems builds the world's largest AI chip, 56 times larger than GPUs. This architecture allows Cerebras to deliver industry-leading training and inference speeds; over 10 times faster than GPU-based hyperscale cloud inference services. \n\nThis order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation.\n\nCerebras works with the leading model labs, global enterprises, and cutting-edge AI-native startups. OpenAI recently announced a multi-year partnership https://openai.com/index/cerebras-partnership/ with Cerebras, to deploy 750 megawatts of scale, transforming key workloads with ultra high-speed inference.\n\n\nABOUT THE ROLE\n\nAs a New Graduate Software Engineer, you will collaborate with world-class engineers to solve real-world challenges across the software stack. You will contribute to software systems that directly impact performance, scalability, reliability, and usability of next-generation AI infrastructure.\n\nYou will gain hands-on experience working across multiple layers of a fully integrated AI-accelerated system, including advanced hardware interfaces, low-level infrastructure, distributed systems, compilers, and ML frameworks.\n\n\nRESPONSIBILITIES\n\nYou will develop and\u00a0maintain\u00a0the infrastructure\u00a0required\u00a0to build, test,\u00a0operate, simulate, and evaluate the\u00a0Cerebras\u00a0software stack. As a DevOps engineer, you will\u00a0be responsible for\u00a0designing efficient, scalable workflows for automating processes in the cloud and in our datacenter. You will work closely with the development and product management teams to\u00a0monitor\u00a0the quality and performance of the software that runs on the Wafer Scale Engine (WSE), the world\u2019s largest and fastest AI computer.\u202f\u00a0\n\nRequired Qualifications\u00a0\n\n - Enrolled in\u00a0a University\u00a0program with a degree in Computer Science, Computer Engineering, or other related disciplines.\u00a0\n\n - Experience in software development environments.\u00a0\n\n - Proficient in Python, shell scripting,\u00a0Makefiles.\u00a0\n\n - Strong end-to-end triage, debug, and troubleshooting skills.\u00a0\n\n - Experience with Jenkins and other CI/CD platforms.\u00a0\n\n - Experience with Docker,\u00a0Kubernetes\u00a0and container technology in general.\u00a0\n\n - Experience building services on top of AWS or other cloud platforms at scale.\u00a0\n\n - UI experience highly desirable.\u00a0\n\nWhy Join Cerebras\n\nPeople who are serious about software make their own hardware. At Cerebras, we have built a breakthrough architecture that is unlocking new opportunities for the AI industry. With dozens of model releases and rapid growth, we\u2019ve reached an inflection point in our business. Members of our team tell us there are five main reasons they joined Cerebras:\n\n 1. Build a breakthrough AI platform beyond the constraints of the GPU.\n\n 2. Publish and open source their cutting-edge AI research.\n\n 3. Work on one of the fastest AI supercomputers in the world.\n\n 4. Enjoy job stability with startup vitality.\n\n 5. Our simple, non-corporate work culture that respects individual beliefs.\n\nFind out more about what it's like to work at Cerebras here https://www.cerebras.ai/join-us! \n\nApply today and become part of the forefront of groundbreaking advancements in AI!\n\nCerebras Systems is committed to creating an equal and diverse environment and is proud to be an equal opportunity employer. We celebrate different backgrounds, perspectives, and skills. We believe inclusive teams build better products and companies. We try every day to build a work environment that empowers people to do their best work through continuous learning, growth and support of those around them.\n\nThis website or its third-party tools process personal data. For more details, click here https://www.cerebras.net/privacy/ to review our CCPA disclosure notice.",
       "level": "newgrad",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
+      "id": "edbae0fbe144d759",
+      "source": "workday",
+      "company": "CAE",
+      "title": "Stagiaire - D\u00e9veloppeur Full Stack",
+      "location": "Montreal (St. Laurent)",
+      "url": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/Stagiaire---Dveloppeur-Full-Stack_123907-1",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
+      "id": "58f6060c7501d311",
+      "source": "workday",
+      "company": "CAE",
+      "title": "Stagiaire - Sp\u00e9cialiste de donn\u00e9es",
+      "location": "Montreal (St. Laurent)",
+      "url": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/Stagiaire---Spcialiste-de-donnes_123901",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
       "countries": [
         "ca"
       ]
@@ -496,22 +481,6 @@
       "first_seen": "2026-11-09T09:44:16.443136+00:00"
     },
     {
-      "id": "8d6adc729dd07337",
-      "source": "ashby",
-      "company": "Solink",
-      "title": "QA Engineer III (Internal Systems)",
-      "location": "Canada",
-      "url": "https://jobs.ashbyhq.com/solink/53c73aac-304c-4a2e-b714-57741cdcff7e",
-      "posted_at": "2026-11-25T15:00:12.654+00:00",
-      "term": null,
-      "description": "QA ENGINEER III (INTERNAL SYSTEMS)\n\nLevel: P3 | QA Engineer III (Senior)\nLocation: Remote | Canada\nReports To: Tyler Chandler de Faye | Associate Manager, Operations & Efficiency https://www.linkedin.com/in/tyler-chandler-de-faye/\nType: Permanent | Full-Time\n\n\n\n\nABOUT SOLINK\n\nAt Solink, our mission is to safeguard what matters most. We provide businesses with the tools to know sooner and act faster by transforming video security into real-time operational insights.\n\nOur cloud-based platform integrates seamlessly with your existing cameras and systems, turning them into intelligent sensors that detect and interpret key moments. This empowers teams to make data-driven decisions, enhance security, and improve operational efficiency.\n\nTrusted by over 36,000 locations across 60+ countries - including brands like McDonald\u2019s and JYSK - Solink delivers clarity when it counts. Our solutions help businesses reduce shrink, optimize performance, and respond proactively to potential threats.\n\nWe're growing rapidly, earning industry recognition, and scaling with purpose. We\u2019ve been recognized by Deloitte\u2019s Fast 50\u2122 and Fast 500\u2122, Business Intelligence Group, and as one of Ottawa\u2019s Best Places to Work. And we\u2019re just getting started!\n\n\n\n\nTHE ROLE\n\nAs a QA Engineer III (Internal Systems), you\u2019ll play a hands-on role in solving meaningful problems, driving outcomes, and contributing directly to Solink\u2019s growth. You'll collaborate across teams and be trusted to take ownership - because we believe great ideas come from everywhere.\n\nYou\u2019ll own quality for Solink\u2019s internal tools, starting with our Salesforce platform and the systems connected to it and growing to the other tools and automations our teams rely on: you\u2019ll set the test strategy, build the test automation, and decide when a release is ready.\n\nThis is an opportunity for someone who\u2019s energized by challenge, fast learning, and making a real impact.\n\n\n\n\nWHAT YOU\u2019LL DO\n\n - Own test strategy for Salesforce and, over time, our other internal tools: coverage goals, the mix of test types, our regression approach, and which tests to automate now, automate once a feature is stable, or keep manual by design.\n\n - Choose and build our test automation framework, starting with Salesforce and designed to extend to other internal tools, including tooling, test data model and reporting, and add automated quality gates to our deploy pipeline.\n\n - Build and maintain an automated regression suite for our highest-risk processes (quote configurator, Opportunity close to Work Order, Work Order lines to billing, and access by persona), and add a test whenever a bug reaches production or a process changes.\n\n - Design and run test cases for Salesforce changes (flows, validation rules, Apex, Lightning pages, permissions and the quote configurator), each with a persona, test data, steps and an expected result, covering edge cases, negative paths and boundary conditions, prioritized by risk.\n\n - Test as the real user, not as an admin, and run regression checks before anything reaches production so we know what a change should do and what it must not touch.\n\n - Check every change for downstream impact on connected systems (NetSuite, Solink Manage/CallHome, Ironclad, HubSpot): know which fields each integration reads and writes, test as the integration user, and confirm the first sync after release.\n\n - Extend test coverage beyond Salesforce to our other internal tools and automations, such as n8n workflows, Google Apps Script tools, Slack integrations and AI agents, as they take on business-critical work.\n\n - Run regression testing for Salesforce's three seasonal releases (Spring, Summer, Winter): review the release notes and upcoming release updates for anything that affects the org, run the regression suite in a preview sandbox before the Prod upgrade, and log issues in SPI ahead of the upgrade date.\n\n - Make the release-readiness call for production deploys based on test evidence and customer impact, and lead defect triage when a high-risk release goes wrong.\n\n - Support SPI (Salesforce Platform & Integrations) intake: review new issues, check each against the live org (permissions first, then regression or other causes), group issues with the same root cause, and co-author acceptance criteria so issues are ready for development with reproduction steps and the right approver tagged.\n\n - Own bug handling: reproduce, document and route bugs in SPI, retest fixes, record the result on the ticket, and close the test gap behind repeat failures.\n\n - Plan and run UAT with business testers: seed their test records, record Pass, Fail or Blocked with evidence, and turn feedback into clear findings.\n\n - Raise the bar for the developers who ship changes to Salesforce and our internal tools: review their Apex tests and acceptance criteria, and help build quality in from design rather than after implementation.\n\n - Use AI tools to speed up test design, test data setup and investigation, and verify AI-generated tests and diagnoses rather than taking them at face value.\n\n\n\n\nWHAT YOU BRING\n\nMust-Have:\n\n - 5+ years in QA, including designing and building a test automation framework, not only adding tests to an existing one.\n\n - Deep expertise in at least one automation language or framework, and experience testing across UI, API and integration layers.\n\n - Experience running automated tests as quality gates in a CI/CD pipeline.\n\n - Hands-on Salesforce experience (objects, fields, record pages, flows, validation rules, profiles and permission sets) and the ability to tell a permission problem from a logic problem.\n\n - Comfortable picking up a new internal tool quickly and working out how to test it, including tools with no existing tests or documentation.\n\n - Strong investigation habits and clear writing: you reproduce first, verify root causes yourself, document what you see, and can explain a failure to a salesperson, an ops lead and a developer.\n\n - Working knowledge of Jira: writing tickets, linking related issues, keeping statuses and comments accurate.\n\nNice-to-Have:\n\n - Salesforce test automation tools such as Provar, Copado Robotic Testing, or Playwright or Selenium against Lightning.\n\n - Experience with Apex test classes, Flow tests, SOQL or the Salesforce CLI.\n\n - Experience testing integrations between Salesforce and ERP, marketing or contract systems, or testing REST APIs directly.\n\n - Experience testing workflow automation or low-code tools such as n8n, Zapier or Google Apps Script, or testing AI-driven automations.\n\n - Experience running UAT with non-technical testers.\n\n - Salesforce Administrator certification, or willingness to earn it in your first year.\n\n\n\n\nCAREER ARCHETYPE ROLE EXPECTATIONS\n\nCareer archetypes represent the foundational behaviours and performance standards expected of every employee, regardless of role or level.\n\nAt Solink, career archetypes define the baseline for how we show up and create impact. They are not aspirational traits or optional strengths, they are the minimum standards required to operate successfully within our environment. These expectations ensure consistency in how we think, collaborate, execute, and raise the performance bar. If someone consistently does not meet these standards, they are not aligned with what it takes to thrive at Solink.\n\nThis is a P3 level role. At Solink, individuals at this level are drivers who own initiatives end-to-end with very little direction, propose and launch initiatives, and clearly articulate the root cause of a problem along with a thought-through solution.\n\nIn this role, you'll be expected to:\n\n - Own quality for Salesforce and our other internal tools end-to-end, escalating early when something is unclear or risky.\n\n - Make quality gate decisions from test evidence and customer impact, not schedule pressure, and say plainly what was and was not tested.\n\n - Handle access and data with care: use sandboxes, never touch production data without sign-off, and clean up after testing.\n\n - Keep every ticket self-contained so someone who was not there can follow what happened and why.\n\n - Raise the bar for the team by turning repeat defects into automated tests, clearer \"ready for development\" standards and better guardrails.\n\n - Treat the regression suite as a living asset: every escaped bug becomes a test case, and nothing reaches production without the relevant tests being run.\n\n - Share testing practice with developers and business testers through reviews, pairing and informal mentoring.\n   \n   \n\n\nSECURITY REQUIREMENTS\n\n - Candidates must undergo a criminal records check upon hire;\n\n - Be a Canadian Citizen (dual citizens included), or eligible to work in Canada;\n\n - Be willing to comply with Solink\u2019s own security policies and standards.\n   \n   \n\n\nCOMPENSATION\n\nThe salary range for this role is $86,203 - $102,366 CAD. We determine compensation based on the experience, skills, and impact you bring to the role. For this position, we are hiring within the P3 range. Candidates in this range will demonstrate end-to-end ownership of quality, hands-on experience building test automation, clear root-cause analysis, and the judgment to make release decisions from test evidence.\n\n\n\n\nOUR VALUES\n\nWe do things the Solink way:\n\n - Act with URGENCY \u2013 Our customers move fast, so we do too.\n\n - Deliver with QUALITY \u2013 We sweat the details and hold a high bar.\n\n - Win with TEAM \u2013 No egos. Just outcomes, built together.\n\n - Lead with TRUST \u2013 We earn it through clarity, consistency, and care.\n\nThese aren\u2019t just words\u2014they shape how we hire, lead, and grow.\n\n\n\n\nWHY SOLINK?\n\nWe\u2019re not just building tech - we\u2019re building a place where great people do great work.\n\n - Clarity and trust: Where the role allows, we support flexibility in how and where work gets done - and we\u2019re upfront about what\u2019s required.\n\n - Meaningful equity: Every full-time, permanent employee has a stake in our growth.\n\n - Comprehensive benefits: Fully paid health & dental (no waiting period) + $500 health spending account.\n\n - Wellness support: Monthly reimbursement for fitness, wellness, or mental health programs.\n\n - Growth through merit: Advancement is based on contribution, initiative, and the ability to raise the bar - together.\n\n - Candid culture: Clear expectations, honest feedback, and no politics.\n\n - Social connection: From So-learns to Solink-o and So-lunches, we stay connected in ways that actually feel fun.\n   \n   \n\n\nWHAT TO EXPECT FROM THE HIRING PROCESS\n\nWe respect your time and value transparency. Here\u2019s a general idea of what to expect:\n\n 1. Intro call with our Talent Team\n\n 2. Interview with the Hiring Manager\n\n 3. Role-relevant task or case (if applicable)\n\n 4. Final interviews with cross-functional team members\n\n 5. Reference Checks\n\n 6. Offer & onboarding \ud83c\udf89\n\n\nPLEASE NOTE: THIS IS SUBJECT TO CHANGE AT ANY POINT IN THE RECRUITMENT PROCESS BASED ON THE NEEDS OF THE BUSINESS.\n\n\n\n\nHOW TO APPLY\n\nSubmit your resume and a short cover letter via our Careers Page https://solink.com/careers/. Let us know what excites you about this role, and how you\u2019d help move Solink forward.\n\n\n\n\nNOTICE: SOLINK USES ARTIFICIAL INTELLIGENCE (AI) TO SCREEN, ASSESS, AND/OR SELECT CANDIDATES FOR THIS POSITION.\n\n\n\n\nSOLINK IS AN EQUAL OPPORTUNITY EMPLOYER. WE\u2019RE COMMITTED TO BUILDING A DIVERSE AND INCLUSIVE WORKPLACE. IF YOU REQUIRE ACCOMMODATION DURING THE SELECTION PROCESS, PLEASE LET US KNOW.",
-      "level": "intern",
-      "countries": [
-        "ca"
-      ],
-      "first_seen": "2026-11-25T15:38:12.090334+00:00"
-    },
-    {
       "id": "cfe508dacfe076bb",
       "source": "lever",
       "company": "EQ Bank",
@@ -528,19 +497,20 @@
       "first_seen": "2026-11-09T09:44:16.443136+00:00"
     },
     {
-      "id": "5e8b0cb4b702cf60",
-      "source": "greenhouse",
-      "company": "Diligent",
-      "title": "Software Engineer II",
-      "location": "Vancouver, British Columbia, Canada",
-      "url": "https://job-boards.greenhouse.io/diligentcorporation/jobs/6020954004",
-      "posted_at": "2026-07-06T00:12:15-04:00",
+      "id": "8d6adc729dd07337",
+      "source": "ashby",
+      "company": "Solink",
+      "title": "QA Engineer III (Internal Systems)",
+      "location": "Canada",
+      "url": "https://jobs.ashbyhq.com/solink/53c73aac-304c-4a2e-b714-57741cdcff7e",
+      "posted_at": "2026-11-25T15:00:12.654+00:00",
       "term": null,
-      "description": "Platform administration isn't the part of the product anyone screenshots for a demo. Nobody's writing a blog post about your identity provisioning flow. But it's the thing every other team at Diligent quietly depends on more than any other dev team in the company and when it breaks, everyone notices immediately. If that kind of quiet, high-stakes ownership sounds appealing rather than thankless, keep reading. This role is for someone who wants real skin in the game: you build it, you ship it, you support it. We're a high-initiative team that improves things we see first and asks permission later, building secure, event-driven microservices in TypeScript on AWS, and treating infrastructure as code the same way we treat application code: with rigor, not as an afterthought. Here's a breakdown of what you'll do (not all of it, just the important stuff) Design and build secure, scalable full-stack services using AWS serverless tech (Lambda, SQS, API Gateway) \u2014 with real attention to event-driven patterns and observability, not just \"does it work on my machine.\" Own your services in production. That means building good observability, keeping an eye on alerts, and responding to them before they become bigger problems. Build infrastructure as code with AWS CDK and push for CI/CD that ships safely and often \u2014 not \"big bang\" releases you have to pray over. Design RESTful APIs other teams will actually want to consume: clear contracts, sane versioning, no surprises. Write tests \u2014 unit, integration, end-to-end \u2014 as part of how you build, not a chore you do after. Show up to architecture discussions with opinions and documentation, not just vibes. Use AI tools to move faster on coding, debugging, testing, and research \u2014 but you're still the one who validates the output. These are the essentials you'll need to get an interview 2-3 years of professional software engineering experience in an agile, full-stack-focused environment. Solid full-stack fundamentals: request lifecycles, data persistence, error handling, and code other humans can read. Comfortable in Node.js/TypeScript and SQL. Real REST experience \u2014 you know what makes an API well-designed, not just what makes it \"work.\" A testing mindset: you understand why unit, integration, and end-to-end tests each earn their keep. Cloud awareness (AWS preferred) \u2014 you get managed services, scalability, and what it means to actually own infrastructure. CI/CD fundamentals \u2014 you've shipped to production frequently and lived to tell about it. Familiarity with infrastructure-as-code concepts; hands-on with Terraform, AWS CDK, or similar is a bonus, not a gate. An AI-native work style \u2014 you use these tools to move faster and know how to judge what they hand you. An ownership mindset \u2014 you follow through from code to deployment to \"is this still working right.\" It would be great if you had these too, but we'll support you if you don't Hands-on experience with AWS serverless services (Lambda, S3, SQS, DynamoDB). Practical experience with Terraform, AWS CDK, or similar. Familiarity with event-driven architecture and platform patterns \u2014 event buses, pub/sub, EventBridge or similar. Experience with identity or entitlement systems (OAuth 2.0, SCIM, OIDC). Familiarity with MCP (Model Context Protocol) or AI-integrated full-stack services. Prior work in multi-tenant SaaS platforms. Pay Range $90,000 &mdash; $107,000 CAD About Us Diligent is the AI leader in governance, risk and compliance (GRC) SaaS solutions, helping more than 1 million users and 700,000 board members to clarify risk and elevate governance. The Diligent One Platform gives practitioners, the C-Suite and the board a consolidated view of their entire GRC practice so they can more effectively manage risk, build greater resilience and make better decisions, faster.&nbsp; At Diligent, we're building the future with people who think boldly and move fast. &nbsp;Whether you're designing systems that leverage large language models or part of a team reimaging workflows with AI, you'll help us unlock entirely new ways of working and thinking. &nbsp;Curiosity is in our DNA, we look for individuals willing to ask the big questions and experiment fearlessly - those who embrace change not as a challenge, but as an opportunity. &nbsp;The future belongs to those who keep learning, and we are building it together. &nbsp;At Diligent, you\u2019re not just building the future - you\u2019re an agent of positive change, joining a global community on a mission to make an impact. Learn more at&nbsp;diligent.com or follow us on&nbsp; LinkedIn &nbsp;and&nbsp; Facebook &nbsp; What Diligent Offers You &nbsp; Creativity is ingrained in our culture. We are innovative collaborators by nature. We thrive in exploring how things can be differently both in our internal processes and to help our clients We care about our people.&nbsp; Diligent offers a flexible work environment, global days of service, comprehensive health benefits, meeting free days, generous time off policy and wellness programs&nbsp;to name a few We have teams all over the world . We may be headquartered in New York City, but we have office hubs in Washington D.C., Vancouver, London, Galway, Budapest, Munich, Bengaluru, Singapore, and Sydney. Diversity is important to us. Growing, maintaining and promoting a diverse team is a top priority for us. We foster and encourage diversity through our Employee Resource Groups and provide access to resources and education to support the education of our team, facilitate dialogue, and foster understanding. Diligent created the modern governance movement. Our world-changing idea is to empower leaders with the technology, insights and connections they need to drive greater impact and accountability \u2013 to lead with purpose. Our employees are passionate, smart, and creative people who not only want to help build the software company of the future, but who want to make the world a more sustainable, equitable and better place.&nbsp; Headquartered ",
+      "description": "QA ENGINEER III (INTERNAL SYSTEMS)\n\nLevel: P3 | QA Engineer III (Senior)\nLocation: Remote | Canada\nReports To: Tyler Chandler de Faye | Associate Manager, Operations & Efficiency https://www.linkedin.com/in/tyler-chandler-de-faye/\nType: Permanent | Full-Time\n\n\n\n\nABOUT SOLINK\n\nAt Solink, our mission is to safeguard what matters most. We provide businesses with the tools to know sooner and act faster by transforming video security into real-time operational insights.\n\nOur cloud-based platform integrates seamlessly with your existing cameras and systems, turning them into intelligent sensors that detect and interpret key moments. This empowers teams to make data-driven decisions, enhance security, and improve operational efficiency.\n\nTrusted by over 36,000 locations across 60+ countries - including brands like McDonald\u2019s and JYSK - Solink delivers clarity when it counts. Our solutions help businesses reduce shrink, optimize performance, and respond proactively to potential threats.\n\nWe're growing rapidly, earning industry recognition, and scaling with purpose. We\u2019ve been recognized by Deloitte\u2019s Fast 50\u2122 and Fast 500\u2122, Business Intelligence Group, and as one of Ottawa\u2019s Best Places to Work. And we\u2019re just getting started!\n\n\n\n\nTHE ROLE\n\nAs a QA Engineer III (Internal Systems), you\u2019ll play a hands-on role in solving meaningful problems, driving outcomes, and contributing directly to Solink\u2019s growth. You'll collaborate across teams and be trusted to take ownership - because we believe great ideas come from everywhere.\n\nYou\u2019ll own quality for Solink\u2019s internal tools, starting with our Salesforce platform and the systems connected to it and growing to the other tools and automations our teams rely on: you\u2019ll set the test strategy, build the test automation, and decide when a release is ready.\n\nThis is an opportunity for someone who\u2019s energized by challenge, fast learning, and making a real impact.\n\n\n\n\nWHAT YOU\u2019LL DO\n\n - Own test strategy for Salesforce and, over time, our other internal tools: coverage goals, the mix of test types, our regression approach, and which tests to automate now, automate once a feature is stable, or keep manual by design.\n\n - Choose and build our test automation framework, starting with Salesforce and designed to extend to other internal tools, including tooling, test data model and reporting, and add automated quality gates to our deploy pipeline.\n\n - Build and maintain an automated regression suite for our highest-risk processes (quote configurator, Opportunity close to Work Order, Work Order lines to billing, and access by persona), and add a test whenever a bug reaches production or a process changes.\n\n - Design and run test cases for Salesforce changes (flows, validation rules, Apex, Lightning pages, permissions and the quote configurator), each with a persona, test data, steps and an expected result, covering edge cases, negative paths and boundary conditions, prioritized by risk.\n\n - Test as the real user, not as an admin, and run regression checks before anything reaches production so we know what a change should do and what it must not touch.\n\n - Check every change for downstream impact on connected systems (NetSuite, Solink Manage/CallHome, Ironclad, HubSpot): know which fields each integration reads and writes, test as the integration user, and confirm the first sync after release.\n\n - Extend test coverage beyond Salesforce to our other internal tools and automations, such as n8n workflows, Google Apps Script tools, Slack integrations and AI agents, as they take on business-critical work.\n\n - Run regression testing for Salesforce's three seasonal releases (Spring, Summer, Winter): review the release notes and upcoming release updates for anything that affects the org, run the regression suite in a preview sandbox before the Prod upgrade, and log issues in SPI ahead of the upgrade date.\n\n - Make the release-readiness call for production deploys based on test evidence and customer impact, and lead defect triage when a high-risk release goes wrong.\n\n - Support SPI (Salesforce Platform & Integrations) intake: review new issues, check each against the live org (permissions first, then regression or other causes), group issues with the same root cause, and co-author acceptance criteria so issues are ready for development with reproduction steps and the right approver tagged.\n\n - Own bug handling: reproduce, document and route bugs in SPI, retest fixes, record the result on the ticket, and close the test gap behind repeat failures.\n\n - Plan and run UAT with business testers: seed their test records, record Pass, Fail or Blocked with evidence, and turn feedback into clear findings.\n\n - Raise the bar for the developers who ship changes to Salesforce and our internal tools: review their Apex tests and acceptance criteria, and help build quality in from design rather than after implementation.\n\n - Use AI tools to speed up test design, test data setup and investigation, and verify AI-generated tests and diagnoses rather than taking them at face value.\n\n\n\n\nWHAT YOU BRING\n\nMust-Have:\n\n - 5+ years in QA, including designing and building a test automation framework, not only adding tests to an existing one.\n\n - Deep expertise in at least one automation language or framework, and experience testing across UI, API and integration layers.\n\n - Experience running automated tests as quality gates in a CI/CD pipeline.\n\n - Hands-on Salesforce experience (objects, fields, record pages, flows, validation rules, profiles and permission sets) and the ability to tell a permission problem from a logic problem.\n\n - Comfortable picking up a new internal tool quickly and working out how to test it, including tools with no existing tests or documentation.\n\n - Strong investigation habits and clear writing: you reproduce first, verify root causes yourself, document what you see, and can explain a failure to a salesperson, an ops lead and a developer.\n\n - Working knowledge of Jira: writing tickets, linking related issues, keeping statuses and comments accurate.\n\nNice-to-Have:\n\n - Salesforce test automation tools such as Provar, Copado Robotic Testing, or Playwright or Selenium against Lightning.\n\n - Experience with Apex test classes, Flow tests, SOQL or the Salesforce CLI.\n\n - Experience testing integrations between Salesforce and ERP, marketing or contract systems, or testing REST APIs directly.\n\n - Experience testing workflow automation or low-code tools such as n8n, Zapier or Google Apps Script, or testing AI-driven automations.\n\n - Experience running UAT with non-technical testers.\n\n - Salesforce Administrator certification, or willingness to earn it in your first year.\n\n\n\n\nCAREER ARCHETYPE ROLE EXPECTATIONS\n\nCareer archetypes represent the foundational behaviours and performance standards expected of every employee, regardless of role or level.\n\nAt Solink, career archetypes define the baseline for how we show up and create impact. They are not aspirational traits or optional strengths, they are the minimum standards required to operate successfully within our environment. These expectations ensure consistency in how we think, collaborate, execute, and raise the performance bar. If someone consistently does not meet these standards, they are not aligned with what it takes to thrive at Solink.\n\nThis is a P3 level role. At Solink, individuals at this level are drivers who own initiatives end-to-end with very little direction, propose and launch initiatives, and clearly articulate the root cause of a problem along with a thought-through solution.\n\nIn this role, you'll be expected to:\n\n - Own quality for Salesforce and our other internal tools end-to-end, escalating early when something is unclear or risky.\n\n - Make quality gate decisions from test evidence and customer impact, not schedule pressure, and say plainly what was and was not tested.\n\n - Handle access and data with care: use sandboxes, never touch production data without sign-off, and clean up after testing.\n\n - Keep every ticket self-contained so someone who was not there can follow what happened and why.\n\n - Raise the bar for the team by turning repeat defects into automated tests, clearer \"ready for development\" standards and better guardrails.\n\n - Treat the regression suite as a living asset: every escaped bug becomes a test case, and nothing reaches production without the relevant tests being run.\n\n - Share testing practice with developers and business testers through reviews, pairing and informal mentoring.\n   \n   \n\n\nSECURITY REQUIREMENTS\n\n - Candidates must undergo a criminal records check upon hire;\n\n - Be a Canadian Citizen (dual citizens included), or eligible to work in Canada;\n\n - Be willing to comply with Solink\u2019s own security policies and standards.\n   \n   \n\n\nCOMPENSATION\n\nThe salary range for this role is $86,203 - $102,366 CAD. We determine compensation based on the experience, skills, and impact you bring to the role. For this position, we are hiring within the P3 range. Candidates in this range will demonstrate end-to-end ownership of quality, hands-on experience building test automation, clear root-cause analysis, and the judgment to make release decisions from test evidence.\n\n\n\n\nOUR VALUES\n\nWe do things the Solink way:\n\n - Act with URGENCY \u2013 Our customers move fast, so we do too.\n\n - Deliver with QUALITY \u2013 We sweat the details and hold a high bar.\n\n - Win with TEAM \u2013 No egos. Just outcomes, built together.\n\n - Lead with TRUST \u2013 We earn it through clarity, consistency, and care.\n\nThese aren\u2019t just words\u2014they shape how we hire, lead, and grow.\n\n\n\n\nWHY SOLINK?\n\nWe\u2019re not just building tech - we\u2019re building a place where great people do great work.\n\n - Clarity and trust: Where the role allows, we support flexibility in how and where work gets done - and we\u2019re upfront about what\u2019s required.\n\n - Meaningful equity: Every full-time, permanent employee has a stake in our growth.\n\n - Comprehensive benefits: Fully paid health & dental (no waiting period) + $500 health spending account.\n\n - Wellness support: Monthly reimbursement for fitness, wellness, or mental health programs.\n\n - Growth through merit: Advancement is based on contribution, initiative, and the ability to raise the bar - together.\n\n - Candid culture: Clear expectations, honest feedback, and no politics.\n\n - Social connection: From So-learns to Solink-o and So-lunches, we stay connected in ways that actually feel fun.\n   \n   \n\n\nWHAT TO EXPECT FROM THE HIRING PROCESS\n\nWe respect your time and value transparency. Here\u2019s a general idea of what to expect:\n\n 1. Intro call with our Talent Team\n\n 2. Interview with the Hiring Manager\n\n 3. Role-relevant task or case (if applicable)\n\n 4. Final interviews with cross-functional team members\n\n 5. Reference Checks\n\n 6. Offer & onboarding \ud83c\udf89\n\n\nPLEASE NOTE: THIS IS SUBJECT TO CHANGE AT ANY POINT IN THE RECRUITMENT PROCESS BASED ON THE NEEDS OF THE BUSINESS.\n\n\n\n\nHOW TO APPLY\n\nSubmit your resume and a short cover letter via our Careers Page https://solink.com/careers/. Let us know what excites you about this role, and how you\u2019d help move Solink forward.\n\n\n\n\nNOTICE: SOLINK USES ARTIFICIAL INTELLIGENCE (AI) TO SCREEN, ASSESS, AND/OR SELECT CANDIDATES FOR THIS POSITION.\n\n\n\n\nSOLINK IS AN EQUAL OPPORTUNITY EMPLOYER. WE\u2019RE COMMITTED TO BUILDING A DIVERSE AND INCLUSIVE WORKPLACE. IF YOU REQUIRE ACCOMMODATION DURING THE SELECTION PROCESS, PLEASE LET US KNOW.",
       "level": "intern",
       "countries": [
         "ca"
-      ]
+      ],
+      "first_seen": "2026-11-25T15:38:12.090334+00:00"
     },
     {
       "id": "07768ec774e22b13",
@@ -663,6 +633,21 @@
       "level": "intern",
       "countries": [
         "us"
+      ]
+    },
+    {
+      "id": "5e8b0cb4b702cf60",
+      "source": "greenhouse",
+      "company": "Diligent",
+      "title": "Software Engineer II",
+      "location": "Vancouver, British Columbia, Canada",
+      "url": "https://job-boards.greenhouse.io/diligentcorporation/jobs/6020954004",
+      "posted_at": "2026-07-06T00:12:15-04:00",
+      "term": null,
+      "description": "Platform administration isn't the part of the product anyone screenshots for a demo. Nobody's writing a blog post about your identity provisioning flow. But it's the thing every other team at Diligent quietly depends on more than any other dev team in the company and when it breaks, everyone notices immediately. If that kind of quiet, high-stakes ownership sounds appealing rather than thankless, keep reading. This role is for someone who wants real skin in the game: you build it, you ship it, you support it. We're a high-initiative team that improves things we see first and asks permission later, building secure, event-driven microservices in TypeScript on AWS, and treating infrastructure as code the same way we treat application code: with rigor, not as an afterthought. Here's a breakdown of what you'll do (not all of it, just the important stuff) Design and build secure, scalable full-stack services using AWS serverless tech (Lambda, SQS, API Gateway) \u2014 with real attention to event-driven patterns and observability, not just \"does it work on my machine.\" Own your services in production. That means building good observability, keeping an eye on alerts, and responding to them before they become bigger problems. Build infrastructure as code with AWS CDK and push for CI/CD that ships safely and often \u2014 not \"big bang\" releases you have to pray over. Design RESTful APIs other teams will actually want to consume: clear contracts, sane versioning, no surprises. Write tests \u2014 unit, integration, end-to-end \u2014 as part of how you build, not a chore you do after. Show up to architecture discussions with opinions and documentation, not just vibes. Use AI tools to move faster on coding, debugging, testing, and research \u2014 but you're still the one who validates the output. These are the essentials you'll need to get an interview 2-3 years of professional software engineering experience in an agile, full-stack-focused environment. Solid full-stack fundamentals: request lifecycles, data persistence, error handling, and code other humans can read. Comfortable in Node.js/TypeScript and SQL. Real REST experience \u2014 you know what makes an API well-designed, not just what makes it \"work.\" A testing mindset: you understand why unit, integration, and end-to-end tests each earn their keep. Cloud awareness (AWS preferred) \u2014 you get managed services, scalability, and what it means to actually own infrastructure. CI/CD fundamentals \u2014 you've shipped to production frequently and lived to tell about it. Familiarity with infrastructure-as-code concepts; hands-on with Terraform, AWS CDK, or similar is a bonus, not a gate. An AI-native work style \u2014 you use these tools to move faster and know how to judge what they hand you. An ownership mindset \u2014 you follow through from code to deployment to \"is this still working right.\" It would be great if you had these too, but we'll support you if you don't Hands-on experience with AWS serverless services (Lambda, S3, SQS, DynamoDB). Practical experience with Terraform, AWS CDK, or similar. Familiarity with event-driven architecture and platform patterns \u2014 event buses, pub/sub, EventBridge or similar. Experience with identity or entitlement systems (OAuth 2.0, SCIM, OIDC). Familiarity with MCP (Model Context Protocol) or AI-integrated full-stack services. Prior work in multi-tenant SaaS platforms. Pay Range $90,000 &mdash; $107,000 CAD About Us Diligent is the AI leader in governance, risk and compliance (GRC) SaaS solutions, helping more than 1 million users and 700,000 board members to clarify risk and elevate governance. The Diligent One Platform gives practitioners, the C-Suite and the board a consolidated view of their entire GRC practice so they can more effectively manage risk, build greater resilience and make better decisions, faster.&nbsp; At Diligent, we're building the future with people who think boldly and move fast. &nbsp;Whether you're designing systems that leverage large language models or part of a team reimaging workflows with AI, you'll help us unlock entirely new ways of working and thinking. &nbsp;Curiosity is in our DNA, we look for individuals willing to ask the big questions and experiment fearlessly - those who embrace change not as a challenge, but as an opportunity. &nbsp;The future belongs to those who keep learning, and we are building it together. &nbsp;At Diligent, you\u2019re not just building the future - you\u2019re an agent of positive change, joining a global community on a mission to make an impact. Learn more at&nbsp;diligent.com or follow us on&nbsp; LinkedIn &nbsp;and&nbsp; Facebook &nbsp; What Diligent Offers You &nbsp; Creativity is ingrained in our culture. We are innovative collaborators by nature. We thrive in exploring how things can be differently both in our internal processes and to help our clients We care about our people.&nbsp; Diligent offers a flexible work environment, global days of service, comprehensive health benefits, meeting free days, generous time off policy and wellness programs&nbsp;to name a few We have teams all over the world . We may be headquartered in New York City, but we have office hubs in Washington D.C., Vancouver, London, Galway, Budapest, Munich, Bengaluru, Singapore, and Sydney. Diversity is important to us. Growing, maintaining and promoting a diverse team is a top priority for us. We foster and encourage diversity through our Employee Resource Groups and provide access to resources and education to support the education of our team, facilitate dialogue, and foster understanding. Diligent created the modern governance movement. Our world-changing idea is to empower leaders with the technology, insights and connections they need to drive greater impact and accountability \u2013 to lead with purpose. Our employees are passionate, smart, and creative people who not only want to help build the software company of the future, but who want to make the world a more sustainable, equitable and better place.&nbsp; Headquartered ",
+      "level": "intern",
+      "countries": [
+        "ca"
       ]
     },
     {
@@ -811,6 +796,20 @@
       "posted_at": "2023-08-17T17:41:34-04:00",
       "term": null,
       "description": "(P-972) At Databricks, we are passionate about helping data teams solve the world's toughest problems \u2014 from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure platform so our customers can use deep data insights to improve their business. As a Data Science Intern, you will join the Data team of data scientists and engineers to turn Databricks business and operations data into insights for product design, strategies for customer acquisition/retention, and optimizations to engineering system efficiency/stability/performance. The Data team also functions as an internal \"customer\" that dogfoods the Databricks platform and drives product improvements. We are hiring for the Mountain View &amp; San Francisco offices. We will discuss more with you as you move through the process! The Impact You Will Have Work with the Data team and internal stakeholders (Product, Customer Success, Engineering, Sales, Marketing and Finance) to use data to solve problems Apply your expertise in data science methodologies such as causal inference modeling and recommender systems to real data to deliver insights and/or deploy algorithms to the Databricks platform Manage your own project end-to-end from data exploration to presenting insights to stakeholders&nbsp; and/or deployment an algorithm in a product environment What We Look For You will graduate in fall 2027 or spring 2028 with a Master's or PhD degree in a quantitative field (e.g., Statistics, Math, Computer Science, Physics, Economics, Operational Research or Engineering) Proven ability to work with data in SQL and Python Experience with multiple statistical data analysis and machine learning methods such as generalized linear regression, regression and classification trees, unsupervised learning methods, causal inference, stochastic processes, time series forecasting You are excited to solve ambiguous problems with a collaborative team &nbsp; Pay Range Transparency Databricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected salary range for non-commissionable roles or on-target earnings for commissionable roles.&nbsp; Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipates utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding which range your location is in visit our page here . &nbsp; SF Bay Area Hourly Rate $54 &mdash; $60 USD About Databricks Databricks is the Data and AI company. More than 20,000 organizations worldwide \u2014 including adidas, AT&amp;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 \u2014 rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on LinkedIn , X , YouTube , and Instagram . Benefits At Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click here . Our Commitment to Diversity and Inclusion At Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and other protected characteristics. Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's discretion whether to apply for a U.S. government license for such positions, and Employer may decline to proceed with an applicant on this basis alone.",
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "d09c8102d82a9718",
+      "source": "workday",
+      "company": "Cadence",
+      "title": "Software Engineering Intern - Circuit Simulation infrastructure",
+      "location": "SAN JOSE",
+      "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/SAN-JOSE/Software-Engineering-Intern---Circuit-Simulation-infrastructure_R57254-1",
+      "posted_at": null,
+      "term": null,
       "level": "intern",
       "countries": [
         "us"
@@ -1087,6 +1086,91 @@
       ]
     },
     {
+      "id": "585b532e6b3b0103",
+      "source": "workday",
+      "company": "Samsung",
+      "title": "Data Engineer Intern",
+      "location": "6555 Excellence Way, Plano, TX, USA",
+      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Data-Engineer-Intern_R122374",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "e9fe651ad1c7f1a5",
+      "source": "workday",
+      "company": "Samsung",
+      "title": "Software Development Engineer - Intern",
+      "location": "645 Clyde Avenue, Mountain View, CA, USA",
+      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/645-Clyde-Avenue-Mountain-View-CA-USA/Software-Development-Engineer---Intern_R122018",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-11-29T01:15:40.005871+00:00"
+    },
+    {
+      "id": "9fb5926249872867",
+      "source": "workday",
+      "company": "Samsung",
+      "title": "Business Intelligence & Data Analytics Intern",
+      "location": "6625 Excellence Way, Plano, TX, USA",
+      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Business-Intelligence---Data-Analytics-Intern_R121949",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "21cf3a6bb005b97a",
+      "source": "workday",
+      "company": "Samsung",
+      "title": "eCom Fulfillment Final Mile Intern",
+      "location": "6625 Excellence Way, Plano, TX, USA",
+      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/eCom-Fulfillment-Final-Mile-Intern_R121972",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "3b41b8c2b71f4598",
+      "source": "workday",
+      "company": "Samsung",
+      "title": "Business Operations & Data Analytics Intern",
+      "location": "6555 Excellence Way, Plano, TX, USA",
+      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Business-Operations---Data-Analytics-Intern_R122135",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "cde20c1f5a829a5c",
+      "source": "workday",
+      "company": "Samsung",
+      "title": "ePro AI  Business & Data Analyst Intern",
+      "location": "6625 Excellence Way, Plano, TX, USA",
+      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/ePro-Business---Data-Analyst-Intern_R121996",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
       "id": "ef58e14ec8673d0a",
       "source": "greenhouse",
       "company": "DoorDash Canada",
@@ -1192,6 +1276,21 @@
       ]
     },
     {
+      "id": "a50e68bbe93733d3",
+      "source": "greenhouse",
+      "company": "Samsara",
+      "title": "Software Engineer II",
+      "location": "Remote - US",
+      "url": "https://www.samsara.com/company/careers/roles/8223645?gh_jid=8223645",
+      "posted_at": "2026-10-02T13:38:10-04:00",
+      "term": null,
+      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations\u2122 Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing \u2014 and we are excited to help digitally transform their operations at scale. Working at Samsara means you\u2019ll help define the future of physical operations and be on a team that\u2019s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you\u2019ll have the autonomy and support to make an impact as we build for the long term. Software Engineer II Samsara's Mission Improve the safety, efficiency, and sustainability of the operations that power the global economy. Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations\u2122 Cloud, a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing, and we are excited to help digitally transform their operations at scale. Working at Samsara means you'll help define the future of physical operations and be on a team that's shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you'll have the autonomy and support to make an impact as we build for the long term. About the role: The Safety Engineering - Triage &amp; Insights Team owns and builds the systems and customer-facing products across web, mobile, and API surfaces that help fleets identify unsafe driving behaviors and recognize positive driving habits. We ingest sensor and media data, detect risky behaviors, and serve as the source of truth for safety events, from automations and the safety inbox to reports, safety scores, and driver coaching. We are building the next generation of safety products to be AI-native. Our team is developing LLM-powered workflows, agentic systems, and conversational experiences that help customers move from manual incident review and reactive coaching toward proactive, intelligent, and self-serve safety operations. That includes AI-driven driver experiences that go beyond static reports into live, two-way interaction, and agent-assisted tools that let safety managers shape the way they triage and act on their data. As a Software Engineer II on this team, you will own customer-facing features from concept to production. You will partner closely with Product, Design, and ML and AI engineering teams to evolve our products, refine workflows based on customer input, and deliver scalable, AI-powered solutions that make the world's operations safer, smarter, and more efficient. This is a remote position open to candidates residing in the US and Canada. You should apply if: You want to impact the industries that run our world: The software, firmware, and hardware you build will result in real-world impact, helping to keep the lights on, get food into grocery stores, and most importantly, ensure workers return home safely. You want to build for scale: With over 2.3 million IoT devices deployed to our global customers, you will work on a range of new and mature technologies driving scalable innovation for customers across industries driving the world's physical operations. You are a life-long learner: We have ambitious goals. Every Samsarian has a growth mindset as we work with a wide range of technologies, challenges, and customers that push us to learn on the go. You believe customers are more than a number: Samsara engineers enjoy a rare closeness to the end user, and you will have the opportunity to participate in customer interviews, collaborate with customer success and product managers, and use metrics to ensure our work is translating into better customer outcomes. You are a team player: Working on our Samsara Engineering teams requires a mix of independent effort and collaboration. Motivated by our mission, we're all racing toward our connected operations vision, and we intend to win together. In this role, you will: Own customer-facing features and platform capabilities end to end, from design and implementation through rollout and follow-through in production, including taking AI prototypes to production at scale. Architect, build, test, and deliver full-stack products across reliable services, APIs, and web and mobile experiences, using technologies such as Golang, GraphQL, TypeScript, React, React Native, and MySQL. Previous experience with these technologies is not required. Build AI-native product experiences: integrate LLMs into safety workflows, develop agent tooling and retrieval-augmented generation (RAG), and design the interactions between AI agents and the product UI. Design and run evaluations and build human-in-the-loop feedback loops that continuously improve the accuracy, precision, and reliability of the insights we deliver. Use AI coding tools and agents in your own workflow to plan, build, and ship faster, and help shape how our team develops software in an AI-assisted world. Make thoughtful technical tradeoffs across speed, maintainability, scalability, cost, and customer impact",
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
       "id": "959c0af4cdca927a",
       "source": "greenhouse",
       "company": "Samsara",
@@ -1206,21 +1305,6 @@
         "ca"
       ],
       "first_seen": "2026-11-24T02:13:56.227676+00:00"
-    },
-    {
-      "id": "a50e68bbe93733d3",
-      "source": "greenhouse",
-      "company": "Samsara",
-      "title": "Software Engineer II",
-      "location": "Remote - US",
-      "url": "https://www.samsara.com/company/careers/roles/8223645?gh_jid=8223645",
-      "posted_at": "2026-10-02T13:38:10-04:00",
-      "term": null,
-      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations\u2122 Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing \u2014 and we are excited to help digitally transform their operations at scale. Working at Samsara means you\u2019ll help define the future of physical operations and be on a team that\u2019s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you\u2019ll have the autonomy and support to make an impact as we build for the long term. Software Engineer II Samsara's Mission Improve the safety, efficiency, and sustainability of the operations that power the global economy. Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations\u2122 Cloud, a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing, and we are excited to help digitally transform their operations at scale. Working at Samsara means you'll help define the future of physical operations and be on a team that's shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you'll have the autonomy and support to make an impact as we build for the long term. About the role: The Safety Engineering - Triage &amp; Insights Team owns and builds the systems and customer-facing products across web, mobile, and API surfaces that help fleets identify unsafe driving behaviors and recognize positive driving habits. We ingest sensor and media data, detect risky behaviors, and serve as the source of truth for safety events, from automations and the safety inbox to reports, safety scores, and driver coaching. We are building the next generation of safety products to be AI-native. Our team is developing LLM-powered workflows, agentic systems, and conversational experiences that help customers move from manual incident review and reactive coaching toward proactive, intelligent, and self-serve safety operations. That includes AI-driven driver experiences that go beyond static reports into live, two-way interaction, and agent-assisted tools that let safety managers shape the way they triage and act on their data. As a Software Engineer II on this team, you will own customer-facing features from concept to production. You will partner closely with Product, Design, and ML and AI engineering teams to evolve our products, refine workflows based on customer input, and deliver scalable, AI-powered solutions that make the world's operations safer, smarter, and more efficient. This is a remote position open to candidates residing in the US and Canada. You should apply if: You want to impact the industries that run our world: The software, firmware, and hardware you build will result in real-world impact, helping to keep the lights on, get food into grocery stores, and most importantly, ensure workers return home safely. You want to build for scale: With over 2.3 million IoT devices deployed to our global customers, you will work on a range of new and mature technologies driving scalable innovation for customers across industries driving the world's physical operations. You are a life-long learner: We have ambitious goals. Every Samsarian has a growth mindset as we work with a wide range of technologies, challenges, and customers that push us to learn on the go. You believe customers are more than a number: Samsara engineers enjoy a rare closeness to the end user, and you will have the opportunity to participate in customer interviews, collaborate with customer success and product managers, and use metrics to ensure our work is translating into better customer outcomes. You are a team player: Working on our Samsara Engineering teams requires a mix of independent effort and collaboration. Motivated by our mission, we're all racing toward our connected operations vision, and we intend to win together. In this role, you will: Own customer-facing features and platform capabilities end to end, from design and implementation through rollout and follow-through in production, including taking AI prototypes to production at scale. Architect, build, test, and deliver full-stack products across reliable services, APIs, and web and mobile experiences, using technologies such as Golang, GraphQL, TypeScript, React, React Native, and MySQL. Previous experience with these technologies is not required. Build AI-native product experiences: integrate LLMs into safety workflows, develop agent tooling and retrieval-augmented generation (RAG), and design the interactions between AI agents and the product UI. Design and run evaluations and build human-in-the-loop feedback loops that continuously improve the accuracy, precision, and reliability of the insights we deliver. Use AI coding tools and agents in your own workflow to plan, build, and ship faster, and help shape how our team develops software in an AI-assisted world. Make thoughtful technical tradeoffs across speed, maintainability, scalability, cost, and customer impact",
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
     },
     {
       "id": "a475040c4483c813",
@@ -1238,22 +1322,6 @@
       ]
     },
     {
-      "id": "371590f9f4ee5171",
-      "source": "greenhouse",
-      "company": "Samsara",
-      "title": "Sr Software Engineer I/II, Operational AI",
-      "location": "Remote - Canada",
-      "url": "https://www.samsara.com/company/careers/roles/8387609?gh_jid=8387609",
-      "posted_at": "2026-11-14T12:32:25-05:00",
-      "term": null,
-      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations\u2122 Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing \u2014 and we are excited to help digitally transform their operations at scale. Working at Samsara means you\u2019ll help define the future of physical operations and be on a team that\u2019s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you\u2019ll have the autonomy and support to make an impact as we build for the long term. About the role Samsara builds software that helps organizations run safer, more efficient physical operations. Our products connect data from vehicles, equipment, and cameras to the people who use it. The Operational AI team is turning Samsara's safety cameras into tools for understanding everyday operations. Our AI-powered products help customers observe the work, conditions, and events that matter to them, wherever their vehicles travel or their teams operate. As a senior engineer, you will build agentic solutions that let customers create their own custom detections and workflows. You will own work from the first customer conversation through design, implementation, and production operation. You will work across backend services and customer-facing software, partnering with platform and machine learning engineers on AI capabilities in the cloud and on devices. This role offers room to shape both the product and its technical direction. You will help decide what to build, learn from customers, and turn early ideas into software they can rely on. Open to candidates residing in the US and Canada. You should apply if You want to work directly with customers and use their feedback to decide what to build next. You enjoy working through ambiguity, defining the problem and deciding what to build rather than waiting for a detailed specification. You work backward from business goals and move across the stack to solve the problem.&nbsp; You know when a one-off solution is enough and when a reusable platform is worth building. You experiment with AI to improve your own workflows and use what you learn to shape the next generation of products. You want to make a meaningful impact on the industries that keep the world running and help workers return home safely. In this role, you will Turn customer needs into a clear engineering plan. Define useful first releases, explain tradeoffs, and adjust the plan as you learn. Design and ship features across backend services, APIs, and customer-facing experiences. Build reusable capabilities where they solve recurring customer needs. Partner with platform, machine learning, product, and design teams to connect AI detections and agents with operational workflows. Earn customer trust through accurate, consistent, and transparent AI detections, recommendations, and actions. Measure detection quality and customer impact to guide improvements. Improve reliability, response time, and compute cost so the product works well as usage grows. Own the production systems you build, including monitoring, troubleshooting, and improvements after launch. Shape architecture and technical priorities, balancing new features with reliability, maintainability, and future growth. Support other engineers through design discussions, code reviews, and mentorship. Put Samsara's principles into practice. Focus on customer success, build for the long term, adopt a growth mindset, be inclusive, and win as a team. Minimum qualifications Strong programming and system design fundamentals, with experience owning software in production, making technical tradeoffs, and diagnosing complex issues. Proficiency using AI coding agents across the software lifecycle, including brainstorming, design, implementation, testing, rollout, and production support. Strong communication and collaboration skills, with the ability to explain technical tradeoffs and build alignment across engineering, product, and design. Helpful experience Experience building agentic products, developing hybrid cloud and edge solutions, or applying computer vision or large language models. &nbsp; The compensation range shown spans approved pay zones for this role. Your primary work location determines the range applicable to you, which may be narrower than the full range displayed. The range of annual base salary for full-time employees for this position is below. Please note that base pay offered may vary depending on factors including your city of residence, job-related knowledge, skills, and experience. This role is also eligible for an initial RSU grant with no vesting cliff, and ongoing refresh opportunities tied to performance, subject to plan terms and conditions. Learn more about our total rewards and benefits below. Annual Base Salary $142,800 &mdash; $184,800 CAD Total Rewards At Samsara, we build for the people who keep the global economy moving. We want owners, not passengers, which is why our rewards are designed to fuel high-impact builders. Our compensation program delivers above-market total compensation through a combination of base salary, performance-based bonus/variable pay, and equity (for eligible roles) in a high-growth public company. We meaningfully differentiate pay for our top performers, who have the opportunity to earn above-market compensation that can outpace the broader market over time. Beyond compensation, we provide the foundations that enable long-term success: a flexible, e",
-      "level": "newgrad",
-      "countries": [
-        "ca"
-      ],
-      "first_seen": "2026-11-14T20:44:15.653111+00:00"
-    },
-    {
       "id": "b190e60e71bb7872",
       "source": "greenhouse",
       "company": "Samsara",
@@ -1266,6 +1334,22 @@
       "level": "newgrad",
       "countries": [
         "us"
+      ],
+      "first_seen": "2026-11-14T20:44:15.653111+00:00"
+    },
+    {
+      "id": "371590f9f4ee5171",
+      "source": "greenhouse",
+      "company": "Samsara",
+      "title": "Sr Software Engineer I/II, Operational AI",
+      "location": "Remote - Canada",
+      "url": "https://www.samsara.com/company/careers/roles/8387609?gh_jid=8387609",
+      "posted_at": "2026-11-14T12:32:25-05:00",
+      "term": null,
+      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations\u2122 Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing \u2014 and we are excited to help digitally transform their operations at scale. Working at Samsara means you\u2019ll help define the future of physical operations and be on a team that\u2019s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you\u2019ll have the autonomy and support to make an impact as we build for the long term. About the role Samsara builds software that helps organizations run safer, more efficient physical operations. Our products connect data from vehicles, equipment, and cameras to the people who use it. The Operational AI team is turning Samsara's safety cameras into tools for understanding everyday operations. Our AI-powered products help customers observe the work, conditions, and events that matter to them, wherever their vehicles travel or their teams operate. As a senior engineer, you will build agentic solutions that let customers create their own custom detections and workflows. You will own work from the first customer conversation through design, implementation, and production operation. You will work across backend services and customer-facing software, partnering with platform and machine learning engineers on AI capabilities in the cloud and on devices. This role offers room to shape both the product and its technical direction. You will help decide what to build, learn from customers, and turn early ideas into software they can rely on. Open to candidates residing in the US and Canada. You should apply if You want to work directly with customers and use their feedback to decide what to build next. You enjoy working through ambiguity, defining the problem and deciding what to build rather than waiting for a detailed specification. You work backward from business goals and move across the stack to solve the problem.&nbsp; You know when a one-off solution is enough and when a reusable platform is worth building. You experiment with AI to improve your own workflows and use what you learn to shape the next generation of products. You want to make a meaningful impact on the industries that keep the world running and help workers return home safely. In this role, you will Turn customer needs into a clear engineering plan. Define useful first releases, explain tradeoffs, and adjust the plan as you learn. Design and ship features across backend services, APIs, and customer-facing experiences. Build reusable capabilities where they solve recurring customer needs. Partner with platform, machine learning, product, and design teams to connect AI detections and agents with operational workflows. Earn customer trust through accurate, consistent, and transparent AI detections, recommendations, and actions. Measure detection quality and customer impact to guide improvements. Improve reliability, response time, and compute cost so the product works well as usage grows. Own the production systems you build, including monitoring, troubleshooting, and improvements after launch. Shape architecture and technical priorities, balancing new features with reliability, maintainability, and future growth. Support other engineers through design discussions, code reviews, and mentorship. Put Samsara's principles into practice. Focus on customer success, build for the long term, adopt a growth mindset, be inclusive, and win as a team. Minimum qualifications Strong programming and system design fundamentals, with experience owning software in production, making technical tradeoffs, and diagnosing complex issues. Proficiency using AI coding agents across the software lifecycle, including brainstorming, design, implementation, testing, rollout, and production support. Strong communication and collaboration skills, with the ability to explain technical tradeoffs and build alignment across engineering, product, and design. Helpful experience Experience building agentic products, developing hybrid cloud and edge solutions, or applying computer vision or large language models. &nbsp; The compensation range shown spans approved pay zones for this role. Your primary work location determines the range applicable to you, which may be narrower than the full range displayed. The range of annual base salary for full-time employees for this position is below. Please note that base pay offered may vary depending on factors including your city of residence, job-related knowledge, skills, and experience. This role is also eligible for an initial RSU grant with no vesting cliff, and ongoing refresh opportunities tied to performance, subject to plan terms and conditions. Learn more about our total rewards and benefits below. Annual Base Salary $142,800 &mdash; $184,800 CAD Total Rewards At Samsara, we build for the people who keep the global economy moving. We want owners, not passengers, which is why our rewards are designed to fuel high-impact builders. Our compensation program delivers above-market total compensation through a combination of base salary, performance-based bonus/variable pay, and equity (for eligible roles) in a high-growth public company. We meaningfully differentiate pay for our top performers, who have the opportunity to earn above-market compensation that can outpace the broader market over time. Beyond compensation, we provide the foundations that enable long-term success: a flexible, e",
+      "level": "newgrad",
+      "countries": [
+        "ca"
       ],
       "first_seen": "2026-11-14T20:44:15.653111+00:00"
     },
@@ -1784,6 +1868,48 @@
       "term": null,
       "description": "Established in 2004, we are a tech pioneer offering world-class adult entertainment and games on some of the internet\u2019s safest and most popular platforms. With the support of an international team of dynamic and collaborative innovators, we are on a mission to enable safe user experiences and empower our communities by celebrating diversity, inclusion, and expression \u2014 all while maintaining robust trust-and-safety protocols.&nbsp; We embrace the best of both worlds! Local talent can thrive in our collaborative office space with the flexibility of a hybrid work environment, while remote team members play an integral role in shaping our dynamic culture from afar. We have offices in Montreal (Quebec), Austin (Texas) and Nicosia (Cyprus).&nbsp; *A select number of positions require full-time in office attendance* We\u2019re seeking a motivated, senior-level security professional to lead our Email &amp; Collaboration Security program. Reporting to the Infrastructure Security Manager, this individual contributor role will drive the development, implementation, and maintenance of DLP and email governance standards. You\u2019ll need to be a self-starter who can identify security gaps, develop solutions, and collaborate across teams\u2014with support from leadership and peers. What you\u2019ll be doing: &nbsp; Developing messaging &amp; collaboration security standards and guidelines. Manage security policies for various Email security and DLP solutions. Manage and maintain email security and DLP tools. Work closely with various teams (e.g., SOC, Systems, Compliance) to implement security measures and ensure consistent application of security policies. Maintain comprehensive documentation of email &amp; collaboration security configurations, policies, and procedures. Provide regular reports on security posture and key performance indicators (KPIs).&nbsp; What you\u2019ll need to be successful: &nbsp; Must Haves: &nbsp; 5+ years of professional experience in a dedicated security role Proven experience managing email security appliances in a high-volume environment University degree in Information Security, Computer Science, or equivalent. In-depth knowledge of email security principles, protocols, and technologies (e.g., DKIM, DMARC, SPF). Hands-on experience configuring and managing email security appliances and tools from major vendors (e.g., Proofpoint, Abnormal, Sophos, Barracuda, Cisco). Hands-on experience configuring and managing DLP solutions across email, instant messaging and cloud storage/sharing. Experience scripting and parsing information in Python/BASH/GoLang&nbsp; Nice to Have: &nbsp; Security Certifications: CISSP, CISM, CCSP, etc&nbsp; As an equal opportunity employer, we celebrate diversity and are committed to creating an inclusive environment for all employees In this role you may be exposed to adult content &nbsp;",
       "level": "intern",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
+      "id": "0b86aaf445831b9e",
+      "source": "workday",
+      "company": "Intel",
+      "title": "Compiler Engineering Graduate Intern",
+      "location": "Canada, Toronto",
+      "url": "https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
+      "id": "6aca376b9fa4901b",
+      "source": "workday",
+      "company": "BDO Canada",
+      "title": "Co-op or Intern, Business Analysis & Quality Assurance (January 2027)",
+      "location": "Ottawa - Kent St",
+      "url": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Ottawa---Kent-St/Co-op-or-Intern--Business-Analysis---Quality-Assurance--January-2027-_JR7087",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
+      "id": "2e4b7afe295de0e9",
+      "source": "workday",
+      "company": "BDO Canada",
+      "title": "New Grad - Business Analysis & Quality Assurance (January 2027)",
+      "location": "Ottawa - Kent St",
+      "url": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Ottawa---Kent-St/New-Grad---Business-Analysis---Quality-Assurance--January-2027-_JR7096",
+      "posted_at": null,
+      "term": null,
+      "level": "newgrad",
       "countries": [
         "ca"
       ]
@@ -6812,26 +6938,6 @@
       ]
     },
     {
-      "id": "787a792f15f98291",
-      "source": "simplify",
-      "company": "NVIDIA",
-      "title": "Autonomous Vehicles and Robotics Intern",
-      "location": "Santa Clara, CA",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Autonomous-Vehicles-and-Robotics_JR2023496",
-      "posted_at": "2026-08-19T00:00:00+00:00",
-      "term": "Summer 2027",
-      "degrees": [
-        "Bachelor's",
-        "Master's",
-        "PhD"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ],
-      "first_seen": "2026-11-28T10:16:24.784841+00:00"
-    },
-    {
       "id": "cf96a382887f06bd",
       "source": "simplify",
       "company": "Momentive",
@@ -9972,23 +10078,6 @@
       "first_seen": "2026-11-09T09:44:16.443136+00:00"
     },
     {
-      "id": "493ca68dd8ab408a",
-      "source": "simplify",
-      "company": "Tyler Technologies",
-      "title": "Software Development Intern - Summer 2027",
-      "location": "Yarmouth, ME; Orono, ME; Falmouth, ME",
-      "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
-      "posted_at": "2026-09-21T22:26:01+00:00",
-      "term": "Summer 2027",
-      "degrees": [
-        "Bachelor's"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
       "id": "ec7b4129c644bc96",
       "source": "simplify",
       "company": "Waymo",
@@ -11123,23 +11212,6 @@
       "posted_at": "2026-10-01T00:00:00+00:00",
       "term": "Summer 2027",
       "degrees": null,
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
-      "id": "fdeca75f8902b19b",
-      "source": "simplify",
-      "company": "Marvell",
-      "title": "Firmware Engineer Intern - MS - Summer 2027",
-      "location": "Santa Clara, CA",
-      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Firmware-Engineer-Intern--MS---Summer-2027_2604513-1",
-      "posted_at": "2026-10-01T00:00:00+00:00",
-      "term": "Summer 2027",
-      "degrees": [
-        "Master's"
-      ],
       "level": "intern",
       "countries": [
         "us"
@@ -20274,6 +20346,24 @@
       "first_seen": "2026-11-25T14:14:12.110036+00:00"
     },
     {
+      "id": "c3408af222d1447c",
+      "source": "simplify",
+      "company": "ManTech",
+      "title": "C++ Developer Intern",
+      "location": "Lexington Park, MD",
+      "url": "https://mantech.avature.net/en_US/careers/JobDetail/67268",
+      "posted_at": "2026-11-25T23:24:00+00:00",
+      "term": "Summer 2027",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
       "id": "8bd4f1fc7affe607",
       "source": "simplify",
       "company": "Staples",
@@ -21046,25 +21136,6 @@
         "us"
       ],
       "first_seen": "2026-11-28T01:27:02.553346+00:00"
-    },
-    {
-      "id": "01761552e44b8f4b",
-      "source": "simplify",
-      "company": "Marvell",
-      "title": "AI Infrastructure Engineer Intern",
-      "location": "Santa Clara, CA",
-      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829",
-      "posted_at": "2026-11-17T00:00:00+00:00",
-      "term": "Summer 2027",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ],
-      "first_seen": "2026-11-28T10:16:24.784841+00:00"
     },
     {
       "id": "4e1fa3184193c4d5",
@@ -27074,24 +27145,6 @@
       "first_seen": "2026-11-28T10:16:24.784841+00:00"
     },
     {
-      "id": "3ca5c428dbdf2179",
-      "source": "simplify-newgrad",
-      "company": "Ciena",
-      "title": "Software Engineer New Grad",
-      "location": "Ottawa, ON, Canada",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Software-Engineering---New-Grad_R032171",
-      "posted_at": "2026-11-27T00:00:00+00:00",
-      "term": null,
-      "degrees": [
-        "Bachelor's"
-      ],
-      "level": "newgrad",
-      "countries": [
-        "ca"
-      ],
-      "first_seen": "2026-11-28T10:16:24.784841+00:00"
-    },
-    {
       "id": "52b85719849e35da",
       "source": "simplify-newgrad",
       "company": "GlobalFoundries",
@@ -27128,6 +27181,23 @@
         "us"
       ],
       "first_seen": "2026-11-28T10:16:24.784841+00:00"
+    },
+    {
+      "id": "e6992cc48afc21e7",
+      "source": "simplify-newgrad",
+      "company": "Marvell",
+      "title": "Software/Firmware Engineer Early Career",
+      "location": "Santa Clara, CA",
+      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933",
+      "posted_at": "2026-11-27T00:00:00+00:00",
+      "term": null,
+      "degrees": [
+        "Bachelor's"
+      ],
+      "level": "newgrad",
+      "countries": [
+        "us"
+      ]
     }
   ]
 }
