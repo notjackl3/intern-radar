@@ -1,90 +1,18 @@
 [
   {
-    "id": "6f171ca41c0298d8",
-    "source": "simplify",
-    "company": "Ralliant",
-    "title": "Software Engineer Intern",
-    "location": "Beaverton, OR",
-    "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11383",
-    "posted_at": "2026-12-04T16:01:53+00:00",
-    "term": "Summer 2027",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "level": "intern",
-    "countries": [
-      "us"
-    ],
-    "first_seen": "2026-12-04T16:57:06.776260+00:00"
-  },
-  {
-    "id": "67ea77785f67415e",
-    "source": "simplify",
-    "company": "Hammond Power Solutions",
-    "title": "HRIS & Data Analytics Co-op",
-    "location": "Guelph, ON, Canada",
-    "url": "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=e30ceaf5-d981-44b4-9348-bd71f8ae6a63",
-    "posted_at": "2026-12-04T15:28:39+00:00",
-    "term": "Winter 2027",
-    "degrees": null,
+    "id": "4135c34358a21909",
+    "source": "greenhouse",
+    "company": "Instacart",
+    "title": "Software Engineer II, - Ads",
+    "location": "Canada - Remote (ON, AB, BC, or NS Only)",
+    "url": "https://instacart.careers/job/?gh_jid=8435070",
+    "posted_at": "2026-12-04T12:29:04-05:00",
+    "term": null,
+    "description": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers. Instacart has become a lifeline for millions of people, and we\u2019re building the team to help push our shopping cart forward. If you\u2019re ready to do the best work of your life, come join our table. Instacart is a Flex First team There\u2019s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where they do their best work\u2014whether it\u2019s from home, an office, or your favorite coffee shop\u2014while staying connected and building community through regular in-person events. Learn more about our flexible approach to where we work. Overview Carrot Ads is Instacart's publisher advertising platform and one of its fastest-growing businesses. We power ads for enterprise retail partners like Uber Eats, Hy-Vee, and Thrive Market on their own storefronts, spanning Storefront, Storefront Pro, and the Connect / Carrot Ads API. As the first vertical team inside a historically horizontal Ads org, our scope is unusually broad: we own the publisher customer end to end while building on top of shared serving, measurement, and quality systems. &nbsp; Retail media is consolidating, and Instacart is positioned to win on cross-retailer reach. Our goal is to become the premier grocery ads ecosystem for partners and advertisers \u2014 and getting there means turning an early externalization into an enterprise-grade platform that the world's most sophisticated retailers trust with their own storefronts. That is the problem you will help solve. &nbsp; As a Software Engineer II on Carrot Ads, you will independently build and ship features across the publisher-facing stack: the Connect / Carrot Ads API, publisher serving inputs, reporting, and the tooling partners use to run their ad businesses. You will write efficient, observable, well-tested code, own what you ship through production and on-call, and work as an away team into shared systems when a feature needs changes there. This is a high-visibility role inside one of Instacart's top growth areas, with real opportunity to own meaningful surfaces early in your career here. &nbsp; About the Job &nbsp; Build and ship publisher-facing features end to end across Storefront, Storefront Pro, and API partners \u2014 including API endpoints, serving inputs, reporting views, and configuration tooling that partners depend on daily. Extend the Connect / Carrot Ads API with clear contracts, robust event handling and dead-letter recovery, integration tests, and self-serve documentation that makes partner onboarding faster and more reliable. Build the retailer control surface: relevance and quality-score inputs, reserve pricing, ad-load controls, and the trade-off signals retailers use to tune performance on their own sites. Strengthen reporting and data integrity across partner systems \u2014 including attribution, catalog and product-ID mapping, reconciliation, and automated health checks that keep partner data trustworthy. Raise reliability by helping define and meet partner SLAs, improving observability, reducing incident frequency and time to recovery, and contributing to a unified partner-health monitoring layer. Debug partner-facing serving and reporting issues, tracing root causes across shared serving, measurement, and quality systems. Collaborate across Product, Enterprise Solutions, and the horizontal Ads teams \u2014 including Serving, Measurement, Ads Quality, and Ads Manager \u2014 to land work that spans multiple stacks. Use AI-assisted developer tools to move faster without lowering the bar on quality or security. &nbsp; About You &nbsp; You work well in ambiguity, like owning features end to end, and want the surface area of a fast-growing business alongside the depth of hard systems problems. &nbsp; Minimum Qualifications 3+ years of experience building and operating production backend services. Strong API design and distributed-systems fundamentals, with fluency in a backend language such as Go, Ruby, or Python. Demonstrated track record of shipping features end to end with solid testing, observability, and operational ownership. Experience debugging across service boundaries and collaborating across cross-functional teams. Bachelor's degree in Computer Science or a related field, or equivalent practical experience. Preferred Qualifications Experience in ad tech, retail media, or other publisher- or partner-facing platforms. Familiarity with event streaming and reliability patterns at scale (e.g., Kafka, dead-letter queues, idempotent processing). Cloud infrastructure experience with AWS or GCP, including data or measurement-adjacent systems. Experience with data reconciliation, attribution, or catalog and entity mapping. Experience building partner- or customer-facing APIs, including documentation, error contracts, and integration test coverage. #LI-Remote Instacart provides highly market-competitive compensation and benefits in each location where our employees work. This role is remote and the base pay range for a successful candidate is dependent on their permanent work location. Please review our Flex First remote work policy here . Currently, we are only hiring in the following provinces: Ontario, Alberta, British Columbia, and Nova Scotia. Offers may vary based on many factors, such as candidate experience and skills required for the role. Additionally, this role is eligible for a new hire equity grant as well as annual refresh grants. Please read more about our benefits offerings here . For Cana",
     "level": "intern",
     "countries": [
       "ca"
     ],
-    "first_seen": "2026-12-04T16:57:06.776260+00:00"
-  },
-  {
-    "id": "8e27fcb9eca593c5",
-    "source": "simplify",
-    "company": "Chick-fil-A",
-    "title": "Digital Transformation and Technology Software Engineer Intern - Summer 2027",
-    "location": "Atlanta, GA",
-    "url": "https://careers.chick-fil-a.com/jobs/20561?icims=1&lang=en-us",
-    "posted_at": "2026-12-04T15:26:05+00:00",
-    "term": "Summer 2027",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "level": "intern",
-    "countries": [
-      "us"
-    ],
-    "first_seen": "2026-12-04T16:57:06.776260+00:00"
-  },
-  {
-    "id": "5525921c67ff6921",
-    "source": "simplify-newgrad",
-    "company": "AbbVie",
-    "title": "Associate Data Engineer 1",
-    "location": "Mettawa, IL",
-    "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017239256",
-    "posted_at": "2026-12-04T02:58:41+00:00",
-    "term": null,
-    "degrees": [
-      "Bachelor's"
-    ],
-    "level": "newgrad",
-    "countries": [
-      "us"
-    ],
-    "first_seen": "2026-12-04T16:57:06.776260+00:00"
-  },
-  {
-    "id": "ce073cd58047fbd5",
-    "source": "simplify",
-    "company": "CoStar Group",
-    "title": "Data Science Intern",
-    "location": "Richmond, VA",
-    "url": "https://costar.wd1.myworkdayjobs.com/confidential/job/US-VA-Richmond/Data-Science-Intern---Richmond--VA--Summer-2027-_R40140-1",
-    "posted_at": "2026-12-04T00:00:00+00:00",
-    "term": "Summer 2027",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "level": "intern",
-    "countries": [
-      "us"
-    ],
-    "first_seen": "2026-12-04T16:57:06.776260+00:00"
+    "first_seen": "2026-12-04T18:31:20.531098+00:00"
   }
 ]
