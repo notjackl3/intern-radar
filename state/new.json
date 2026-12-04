@@ -1,32 +1,596 @@
 [
   {
-    "id": "e8b9af769861dde5",
-    "source": "workday",
-    "company": "SOTI (Next-Gen)",
-    "title": "Software Developer Intern - Full-Stack Development (May 2027 - 12 months)",
-    "location": "Mississauga, Canada \u2013 Meadowvale Office (HQ)",
-    "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Full-Stack-Development--May-2027---12-months-_R10748",
-    "posted_at": null,
-    "term": null,
+    "id": "e301aed3e8cf00df",
+    "source": "simplify",
+    "company": "Tesla",
+    "title": "Software Engineer Intern - Robotaxi",
+    "location": "Austin, TX",
+    "url": "https://www.tesla.com/careers/search/job/291830",
+    "posted_at": "2026-12-04T02:26:35+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's"
+    ],
     "level": "intern",
     "countries": [
-      "ca"
+      "us"
     ],
-    "first_seen": "2026-12-03T18:33:51.731139+00:00"
+    "first_seen": "2026-12-04T06:52:30.484675+00:00"
   },
   {
-    "id": "33812d9003b6a3c9",
-    "source": "workday",
-    "company": "BlackBerry (Student)",
-    "title": "Open Source Software Developer Student",
-    "location": "Ottawa, Ontario",
-    "url": "https://bb.wd3.myworkdayjobs.com/Student/job/Ottawa-Ontario/Open-Source-Software-Developer-Student_20260369",
-    "posted_at": null,
-    "term": null,
+    "id": "da975a15ea133f0f",
+    "source": "simplify",
+    "company": "Keysight Technologies",
+    "title": "Machine Learning Engineer Intern",
+    "location": "Santa Rosa, CA",
+    "url": "https://jobs.keysight.com/jobs/60404?icims=1&lang=en-us",
+    "posted_at": "2026-12-04T00:18:00+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Master's",
+      "PhD"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-04T06:52:30.484675+00:00"
+  },
+  {
+    "id": "d16e9c9be675ef75",
+    "source": "simplify",
+    "company": "Starkey",
+    "title": "Systems Engineering Intern \u2013 Data Analytics",
+    "location": "Eden Prairie, MN",
+    "url": "https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=00064537-7097-40b8-99bd-7e2aac58b816",
+    "posted_at": "2026-12-03T23:43:05+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-04T06:52:30.484675+00:00"
+  },
+  {
+    "id": "93fe4881a8deff00",
+    "source": "simplify",
+    "company": "WSP",
+    "title": "Web Developer Intern",
+    "location": "Vancouver, BC, Canada",
+    "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100625",
+    "posted_at": "2026-12-03T23:42:13+00:00",
+    "term": "Winter 2027",
+    "degrees": [
+      "Bachelor's"
+    ],
     "level": "intern",
     "countries": [
       "ca"
     ],
-    "first_seen": "2026-12-03T18:33:51.731139+00:00"
+    "first_seen": "2026-12-04T06:52:30.484675+00:00"
+  },
+  {
+    "id": "5739b0dbfa4ca924",
+    "source": "simplify",
+    "company": "Sonatype",
+    "title": "Software Engineer Intern",
+    "location": "Atlanta, GA",
+    "url": "https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb/apply",
+    "posted_at": "2026-12-03T23:29:17+00:00",
+    "term": "Summer 2027",
+    "degrees": null,
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-04T06:52:30.484675+00:00"
+  },
+  {
+    "id": "6cefcdff005b50fe",
+    "source": "simplify-newgrad",
+    "company": "Oracle",
+    "title": "Software Engineer New Grad Intern - Undergrad - Full-Time",
+    "location": "Nashville, TN",
+    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352642",
+    "posted_at": "2026-12-03T23:27:50+00:00",
+    "term": null,
+    "degrees": [
+      "Bachelor's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-04T06:52:30.484675+00:00"
+  },
+  {
+    "id": "cff4a14405379b6e",
+    "source": "simplify",
+    "company": "4AG Robotics",
+    "title": "Multidisciplinary Data Analyst Co-op",
+    "location": "British Columbia, Canada; Salmon Arm, BC, Canada",
+    "url": "https://ats.rippling.com/4ag/jobs/c2c0e361-db18-452c-a7b2-d41f4ec0aacc",
+    "posted_at": "2026-12-03T23:26:36+00:00",
+    "term": "Winter 2027",
+    "degrees": null,
+    "level": "intern",
+    "countries": [
+      "ca"
+    ],
+    "first_seen": "2026-12-04T06:52:30.484675+00:00"
+  },
+  {
+    "id": "77ea45fa4851122b",
+    "source": "simplify",
+    "company": "4AG Robotics",
+    "title": "Robotics Software Co-op",
+    "location": "Salmon Arm, BC, Canada",
+    "url": "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077",
+    "posted_at": "2026-12-03T23:26:36+00:00",
+    "term": "Winter 2027",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "level": "intern",
+    "countries": [
+      "ca"
+    ],
+    "first_seen": "2026-12-04T06:52:30.484675+00:00"
+  },
+  {
+    "id": "b8bf1f3483c93e92",
+    "source": "simplify",
+    "company": "Vertiv",
+    "title": "Software Engineering Intern - Summer 2027",
+    "location": "Austin, TX",
+    "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20290087",
+    "posted_at": "2026-12-03T23:02:47+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-04T06:52:30.484675+00:00"
+  },
+  {
+    "id": "ffedadebe64d08dd",
+    "source": "simplify",
+    "company": "Hyundai Motor Company",
+    "title": "ADAS Software Engineer Intern",
+    "location": "Superior Township, MI",
+    "url": "https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Software-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1455680500/?ats=successfactors",
+    "posted_at": "2026-12-03T23:02:39+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-04T06:52:30.484675+00:00"
+  },
+  {
+    "id": "dbf70b82ebe89494",
+    "source": "simplify",
+    "company": "Reyes Coca-Cola",
+    "title": "Data Science Intern",
+    "location": "Niles, IL",
+    "url": "https://jobportal.reyescocacola.com/jobs/42962?icims=1&lang=en-us",
+    "posted_at": "2026-12-03T22:12:00+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-04T06:52:30.484675+00:00"
+  },
+  {
+    "id": "b7e4146d54bcff3b",
+    "source": "simplify",
+    "company": "Reyes Coca-Cola",
+    "title": "Data Science Intern",
+    "location": "Irvine, CA",
+    "url": "https://jobportal.reyescocacola.com/jobs/42963?icims=1&lang=en-us",
+    "posted_at": "2026-12-03T22:11:00+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-04T06:52:30.484675+00:00"
+  },
+  {
+    "id": "967fd14a29e7aa9d",
+    "source": "simplify",
+    "company": "Space Dynamics Laboratory",
+    "title": "Applied Scientific AI and Machine Learning Intern",
+    "location": "Albuquerque, NM",
+    "url": "https://spacedynamicslaboratory.applytojob.com/apply/12Ad71yAJ9/Applied-Scientific-AI-Machine-Learning-Internship",
+    "posted_at": "2026-12-03T15:28:10+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-04T06:52:30.484675+00:00"
+  },
+  {
+    "id": "16c6529d8ba6ddbe",
+    "source": "greenhouse",
+    "company": "Instacart",
+    "title": "Software Engineer II - Core Experience, Growth",
+    "location": "(Canada - Remote (ON, AB, BC, or NS Only))",
+    "url": "https://instacart.careers/job/?gh_jid=8443378",
+    "posted_at": "2026-12-03T14:04:18-05:00",
+    "term": null,
+    "description": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers. Instacart has become a lifeline for millions of people, and we\u2019re building the team to help push our shopping cart forward. If you\u2019re ready to do the best work of your life, come join our table. Instacart is a Flex First team There\u2019s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where they do their best work\u2014whether it\u2019s from home, an office, or your favorite coffee shop\u2014while staying connected and building community through regular in-person events. Learn more about our flexible approach to where we work. Overview Instacart\u2019s Growth Lifecycle Incentives team builds coupon experiences, one of the company\u2019s core revenue drivers. We own the end-to-end experience for coupon storing, serving, ranking, and merchandising across app, web, and CRM, and we\u2019re expanding into incentives personalization infrastructure and a new first-time offer experience for retailer clients. We partner closely with Product, Data Science, Machine Learning Engineers, and Retailer Managers to deliver features that make coupons more valuable and accessible, and we\u2019re looking for Software Engineers to design and build the backend services and user-facing experiences behind them. You\u2019ll join a team of 20 engineers, including senior tech leads, working on an industry-standard tech stack in a fast-paced, experiment-driven environment. Your work will directly move key business metrics and be visible to Growth Engineering, Product, and Marketing leadership. If you thrive on tackling complex problems, balancing new feature work with retailer-driven requests and technical debt, and rolling up your sleeves to deliver impact, this role is for you. About the Job Design, build, and own backend services, APIs, and data integrations that power coupon merchandising and incentives personalization. Implement and iterate on experiments end-to-end, partnering with Product and Data Science to ideate, launch, measure, and refine A/B tests that move key metrics. Identify and execute codebase and product optimizations that improve reliability, performance, and cost efficiency across distributed systems. Collaborate cross-functionally to define roadmaps, success metrics, and guardrails; communicate tradeoffs clearly in a fast-paced, experiment-driven environment. Uphold high engineering standards through code reviews, testing, documentation, and thoughtful architecture decisions that balance speed with quality. Partner with frontend and mobile engineers to deliver cohesive, high-quality experiences across web, iOS, and Android. About You Minimum Qualifications 3+ years of professional software engineering experience with a focus on backend development. Proficiency in at least one modern backend language and framework (e.g., Go, Python/Django or Flask/FastAPI, Java/Spring, Ruby/Rails, or Node.js/Express). Hands-on experience designing and operating RESTful or gRPC APIs and microservices in production. Strong working knowledge of relational databases (e.g., PostgreSQL, MySQL) and caching/NoSQL stores (e.g., Redis, DynamoDB); ability to write and optimize SQL. Experience collaborating with Product and Data Science to build data-informed features and iterate based on experiment results. Experience deploying and operating services on a public cloud (e.g., AWS, GCP) and working with containers (e.g., Docker, Kubernetes) or similar orchestration. Demonstrated ability to write clean, maintainable code; strong debugging skills; and solid testing practices (unit/integration). Bachelor\u2019s degree in Computer Science, Engineering, or a related field, or equivalent practical experience. Preferred Qualifications Experience with experimentation platforms and A/B testing frameworks, including experiment design, instrumentation, and analysis. Frontend or mobile development experience (e.g., React/TypeScript, React Native, Swift, or Kotlin) and comfort collaborating across the stack. Exposure to event-driven architectures and analytics tooling (e.g., Kafka or Pub/Sub, feature flag systems, Looker, Amplitude, or similar). Experience with performance optimization and observability at scale (e.g., profiling, caching strategies, SLOs, Prometheus/Grafana, OpenTelemetry). Comfort thriving in a fast-paced, experimentation-heavy environment with ambiguity, rapid iteration, and frequent learning cycles. Exposure to AI-assisted development and agentic coding workflows. Domain experience in coupon or growth systems. #LI-Remote Instacart provides highly market-competitive compensation and benefits in each location where our employees work. This role is remote and the base pay range for a successful candidate is dependent on their permanent work location. Please review our Flex First remote work policy here . Currently, we are only hiring in the following provinces: Ontario, Alberta, British Columbia, and Nova Scotia. Offers may vary based on many factors, such as candidate experience and skills required for the role. Additionally, this role is eligible for a new hire equity grant as well as annual refresh grants. Please read more about our benefits offerings here . For Canadian based candidates, the base pay ranges for a successful candidate are listed below. CAN $145,000 &mdash; $153,000 CAD",
+    "level": "intern",
+    "countries": [
+      "ca"
+    ],
+    "first_seen": "2026-12-04T06:52:30.484675+00:00"
+  },
+  {
+    "id": "5fd94cdfd54ee0a4",
+    "source": "simplify",
+    "company": "Zebra Technologies",
+    "title": "Machine Learning Engineer Intern - WLAN Engineer - Mobile Computing",
+    "location": "Holtsville, NY",
+    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----WLAN-Engineer--Mobile-Computing_JR103933",
+    "posted_at": "2026-12-03T00:00:00+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-04T06:52:30.484675+00:00"
+  },
+  {
+    "id": "9f71ca2abc6ea646",
+    "source": "simplify-newgrad",
+    "company": "Western Governors University",
+    "title": "Associate Software Engineer",
+    "location": "Salt Lake City, UT",
+    "url": "https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026780",
+    "posted_at": "2026-12-03T00:00:00+00:00",
+    "term": null,
+    "degrees": [
+      "Bachelor's"
+    ],
+    "level": "newgrad",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-04T06:52:30.484675+00:00"
+  },
+  {
+    "id": "fa2c4aecbe5238d8",
+    "source": "simplify-newgrad",
+    "company": "Western Governors University",
+    "title": "Associate Software Engineer",
+    "location": "Salt Lake City, UT",
+    "url": "https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026778",
+    "posted_at": "2026-12-03T00:00:00+00:00",
+    "term": null,
+    "degrees": [
+      "Bachelor's"
+    ],
+    "level": "newgrad",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-04T06:52:30.484675+00:00"
+  },
+  {
+    "id": "8637572a155f59e9",
+    "source": "simplify",
+    "company": "The Andersons",
+    "title": "Data Analytics Intern - Information Services",
+    "location": "Maumee, OH",
+    "url": "https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Data-Analytics-Intern---Information-Services--Summer-2027-_R12474",
+    "posted_at": "2026-12-03T00:00:00+00:00",
+    "term": "Summer 2027",
+    "degrees": null,
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-04T06:52:30.484675+00:00"
+  },
+  {
+    "id": "a44a1a93d3041d47",
+    "source": "simplify",
+    "company": "T-Mobile",
+    "title": "Data Science Intern",
+    "location": "Frisco, TX; Overland Park, KS",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-Data-Science-Internship_REQ384028",
+    "posted_at": "2026-12-03T00:00:00+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-04T06:52:30.484675+00:00"
+  },
+  {
+    "id": "0931bea3e2dffe88",
+    "source": "simplify",
+    "company": "Podium Automation",
+    "title": "Software Engineer Intern - Summer 2027",
+    "location": "NYC",
+    "url": "https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8/application?embed=true",
+    "posted_at": "2026-12-03T00:00:00+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-04T06:52:30.484675+00:00"
+  },
+  {
+    "id": "0a80eda7d2cf9199",
+    "source": "simplify-newgrad",
+    "company": "NVIDIA",
+    "title": "C++ Software Engineer New Grad - Chip Design Tools",
+    "location": "United States",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/C---Software-Engineer--Chip-Design-Tools---New-College-Grad-2027_JR2027661",
+    "posted_at": "2026-12-03T00:00:00+00:00",
+    "term": null,
+    "degrees": [
+      "Bachelor's"
+    ],
+    "level": "newgrad",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-04T06:52:30.484675+00:00"
+  },
+  {
+    "id": "a4f3fa5f1b747875",
+    "source": "simplify",
+    "company": "Motorola Solutions",
+    "title": "Data Scientist Intern",
+    "location": "Schaumburg, IL",
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024",
+    "posted_at": "2026-12-03T00:00:00+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-04T06:52:30.484675+00:00"
+  },
+  {
+    "id": "5ebe06b31426b286",
+    "source": "simplify",
+    "company": "General Dynamics Information Technology",
+    "title": "Software Development Intern",
+    "location": "Falls Church, VA",
+    "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship--_RQ225215-1",
+    "posted_at": "2026-12-03T00:00:00+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "Associate's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-04T06:52:30.484675+00:00"
+  },
+  {
+    "id": "01cec4a993b54cd1",
+    "source": "simplify",
+    "company": "General Dynamics Information Technology",
+    "title": "Technical Writer / Data Analytics Analyst Intern",
+    "location": "Bossier City, LA",
+    "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/Intern---Technical-Writer---Data-Analytics-Analyst_RQ233170",
+    "posted_at": "2026-12-03T00:00:00+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's",
+      "Associate's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-04T06:52:30.484675+00:00"
+  },
+  {
+    "id": "df125e73867bcdcb",
+    "source": "simplify",
+    "company": "Draper",
+    "title": "Systems Engineer Intern",
+    "location": "Cambridge, MA",
+    "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Engineering-Intern--Summer-2027-_JR003202-1",
+    "posted_at": "2026-12-03T00:00:00+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-04T06:52:30.484675+00:00"
+  },
+  {
+    "id": "93b9efe5442c8fc4",
+    "source": "simplify",
+    "company": "Cambridge Associates",
+    "title": "Data Science & AI Engineer Intern",
+    "location": "Boston, MA",
+    "url": "https://cambridgeassociates.wd5.myworkdayjobs.com/Handshake/job/Boston/Data-Science---AI-Engineer-Internship-Program_JR0000493",
+    "posted_at": "2026-12-03T00:00:00+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-04T06:52:30.484675+00:00"
+  },
+  {
+    "id": "e12490d9b4ebd22f",
+    "source": "simplify",
+    "company": "Blue Cross Blue Shield of Massachusetts",
+    "title": "Healthcare Data Analytics & Cost Reporting Intern",
+    "location": "Hingham, MA",
+    "url": "https://bcbsma.wd5.myworkdayjobs.com/bcbsma/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112",
+    "posted_at": "2026-12-03T00:00:00+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-04T06:52:30.484675+00:00"
+  },
+  {
+    "id": "c108db51aedba91e",
+    "source": "simplify-newgrad",
+    "company": "BCBST",
+    "title": "Associate Data Engineer 1",
+    "location": "Remote in USA",
+    "url": "https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187",
+    "posted_at": "2026-12-03T00:00:00+00:00",
+    "term": null,
+    "degrees": [
+      "Bachelor's"
+    ],
+    "level": "newgrad",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-04T06:52:30.484675+00:00"
+  },
+  {
+    "id": "0b41dbab7f875478",
+    "source": "simplify",
+    "company": "Arkansas Blue Cross",
+    "title": "Data Engineer Intern",
+    "location": "Little Rock, AR",
+    "url": "https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Engineer-Intern_R0013896",
+    "posted_at": "2026-12-03T00:00:00+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-04T06:52:30.484675+00:00"
+  },
+  {
+    "id": "7f50ed040cc17ae2",
+    "source": "simplify",
+    "company": "Rivian and Volkswagen Group Technologies",
+    "title": "Software Engineer Intern - Applications - Infotainment & Mobile",
+    "location": "Palo Alto, CA; Irvine, CA",
+    "url": "https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4/application?embed=true",
+    "posted_at": "2026-12-02T00:00:00+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-04T06:52:30.484675+00:00"
+  },
+  {
+    "id": "98cf295e2aa7577e",
+    "source": "simplify",
+    "company": "Rivian and Volkswagen Group Technologies",
+    "title": "Software Engineer Intern - Embedded Platforms",
+    "location": "Palo Alto, CA; Champaign, IL; Irvine, CA",
+    "url": "https://jobs.ashbyhq.com/rivianvw.tech/30c3af69-2dfc-4224-9abc-b2d9c0c41048/application?embed=true",
+    "posted_at": "2026-10-23T01:29:15+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-04T06:52:30.484675+00:00"
+  },
+  {
+    "id": "d2e47c444df33e58",
+    "source": "simplify",
+    "company": "Rivian and Volkswagen Group Technologies",
+    "title": "Software Engineer Intern - Applications - Infotainment & Mobile",
+    "location": "Palo Alto, CA; Irvine, CA",
+    "url": "https://jobs.ashbyhq.com/rivianvw.tech/7cc3dd48-631f-45ec-ae95-46c7cf05b160/application?embed=true",
+    "posted_at": "2026-10-23T01:29:14+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-04T06:52:30.484675+00:00"
+  },
+  {
+    "id": "459b66634addc803",
+    "source": "workday",
+    "company": "Intel",
+    "title": "GPU Software Development Student Worker",
+    "location": "Costa Rica, San Jose",
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/Costa-Rica-San-Jose/GPU-Software-Development-Student-Worker_JR0289482",
+    "posted_at": null,
+    "term": null,
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-04T06:52:30.484675+00:00"
   }
 ]
