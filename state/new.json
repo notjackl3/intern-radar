@@ -1,92 +1,18 @@
 [
   {
-    "id": "30bfb161b812faf9",
-    "source": "simplify",
-    "company": "Microsoft",
-    "title": "Software Engineer Intern - CoreAI",
-    "location": "SF; Redmond, WA; NYC",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-    "posted_at": "2026-12-07T10:16:51+00:00",
-    "term": "Summer 2027",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "level": "intern",
-    "countries": [
-      "us"
-    ],
-    "first_seen": "2026-12-07T15:06:42.517444+00:00"
-  },
-  {
-    "id": "733d28aeba3dea9f",
-    "source": "simplify",
-    "company": "Solventum",
-    "title": "Data Science Intern",
-    "location": "Eagan, MN",
-    "url": "https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929",
-    "posted_at": "2026-12-06T00:00:00+00:00",
-    "term": "Summer 2027",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "level": "intern",
-    "countries": [
-      "us"
-    ],
-    "first_seen": "2026-12-07T15:06:42.517444+00:00"
-  },
-  {
-    "id": "69f75ac2036bb244",
-    "source": "simplify",
-    "company": "RTX",
-    "title": "Engine Diagnostics Analytics and Data Engineer Intern",
-    "location": "Connecticut; East Hartford, CT",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654",
-    "posted_at": "2026-12-06T00:00:00+00:00",
-    "term": "Summer 2027",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "level": "intern",
-    "countries": [
-      "us"
-    ],
-    "first_seen": "2026-12-07T15:06:42.517444+00:00"
-  },
-  {
-    "id": "102245561645706c",
-    "source": "simplify",
-    "company": "RTX",
-    "title": "Statistics & Data Analytics Intern",
-    "location": "East Hartford, CT",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089",
-    "posted_at": "2026-12-06T00:00:00+00:00",
-    "term": "Summer 2027",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "level": "intern",
-    "countries": [
-      "us"
-    ],
-    "first_seen": "2026-12-07T15:06:42.517444+00:00"
-  },
-  {
-    "id": "0d85d8dffc1c72e2",
-    "source": "workday",
-    "company": "General Motors",
-    "title": "Software Engineer AV HIL Platform and Services (Early Career)",
-    "location": "Sunnyvale, California, United States of America",
-    "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139",
-    "posted_at": null,
+    "id": "f581e29b88343d0f",
+    "source": "greenhouse",
+    "company": "Affirm",
+    "title": "Software Engineer I, Backend (Edge Traffic)   ",
+    "location": "Remote Canada",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8208526003",
+    "posted_at": "2026-12-07T17:43:18-05:00",
     "term": null,
+    "description": "At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. The Edge Traffic team owns the front door to Affirm, ensuring that users, partners, and the public endpoints shipped by our engineering teams are safely and reliably accessible across the US, Canada, UK, and EU. Our team is responsible for the CDN and edge layers running on Cloudflare and Fastly, global traffic routing and proxy infrastructure, rate limiting, web application firewalls, and failover capabilities that keep Affirm available when providers or regions experience disruptions. We're actively building a multi-CDN architecture, with exciting challenges in shifting traffic between providers, making production changes safely, and validating resilience ahead of peak events. You'll work alongside senior engineers and technical leads on production infrastructure that other Affirm engineers depend on every day. We value clear technical specifications, thoughtful feedback, blameless postmortems, and an engineering culture that balances reliability with delivery. We also embrace AI-assisted development tools and agentic workflows as part of our everyday engineering practices. What You'll Do With the support of your team, you will work on tasks that contribute to the team's projects and goals. You will work collaboratively and proactively with your team and stakeholders, bringing them along for your work and helping to create visibility and dialog regarding the risks and trade-offs related to your work. You will strike the right balance of speed and quality in your work, ensuring that we hit our business goals while protecting our systems from downtime. You will contribute to a sense of community on your team by engaging in growth and development activities. What We Look For You have previous work or internship experience designing, developing and launching backend systems at scale and are experienced using one of Python or Kotlin. You are familiar with the building blocks of distributed systems, and the technologies like AWS, MySQL and Kubernetes. You have mastered taking a simple problem or business scenario into a solution that interacts with multiple software components, and executing on it by writing clear, easily understood, well tested and extensible code. You are comfortable navigating a large code base, debugging others' code, and providing feedback to other engineers through code reviews. Your experience demonstrates that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your stakeholders. You have strong verbal and written communication skills that support effective collaboration with our global engineering team. You have experience with CDNs, DNS, TLS, HTTP, or edge networking technologies such as Cloudflare or Fastly, through professional work or a substantial personal project. You have experience using infrastructure as code tools such as Terraform and understand the importance of making production changes safely through staged rollouts, testing, and rollback strategies. Base Pay Grade - J Equity Grade - 4 Employees new to Affirm typically come in at the start of the pay range. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills. Base pay is part of a total compensation package that may include monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents). In addition, the employees may be eligible for equity rewards offered by Affirm Holdings, Inc. (parent company). Base pay range per year: CAD $101,000 - $151,000. &nbsp;Location - Remote Canada . This remote role is open only to candidates residing in Alberta, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Nova Scotia, Ontario, Prince Edward Island, or Saskatchewan #LI-Remote &nbsp; Remote-first with flexibility built in Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience. Benefits designed for you Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights: Health coverage at no cost: We cover 100% of premiums for employees and their dependents. Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you. Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to. Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount. We\u2019re committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we\u2019re happy to help. For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law. By clicking \"Submit Application,\" you acknowledge that you have read Affirm's&nbsp; Global Candidate Privacy Notice and consent to the use of your personal information as described.",
     "level": "newgrad",
     "countries": [
-      "us"
+      "ca"
     ],
-    "first_seen": "2026-12-07T15:06:42.517444+00:00"
+    "first_seen": "2026-12-08T02:08:10.078610+00:00"
   }
 ]
