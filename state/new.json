@@ -1,50 +1,478 @@
 [
   {
-    "id": "e2bfead385324c9b",
-    "source": "lever",
-    "company": "Kepler Communications",
-    "title": "Systems Engineering Intern (May 2027) (8-16 months)",
-    "location": "Toronto, Ontario",
-    "url": "https://jobs.lever.co/kepler/0e996df4-b304-45e1-9ef5-c75a2a6710fa",
-    "posted_at": "2026-12-08T18:44:34.252000+00:00",
+    "id": "dbc546b020c6ae6b",
+    "source": "simplify-newgrad",
+    "company": "NewsBreak",
+    "title": "Data Infrastructure Engineer New Grad",
+    "location": "Mountain View, CA",
+    "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4735078006",
+    "posted_at": "2026-12-09T01:32:06+00:00",
     "term": null,
-    "description": "At Kepler Communications, we're not just imagining the future of on-demand space connectivity - we're leading it!\n\u00a0\nOur mission is to provide real-time on-orbit connectivity for critical missions, enabling a new era of data-driven intelligence and innovation. With 33 satellites launched to date, Kepler operates the first commercial optical data relay constellation, enabling real-time, continuous space communications while supporting advanced on-orbit compute and hosted payload capabilities.\u00a0\n\u00a0\nIndustry-leading technology is only part of the story. What sets Kepler apart is our team: bold thinkers, skilled builders, and passionate problem-solvers who thrive on pushing the boundaries of\u00a0what\u2019s\u00a0possible in space. We believe great ideas come from diverse perspectives, and\u00a0we\u2019re\u00a0committed to creating an environment where you can grow, lead, and make a global impact.\u00a0\n\u00a0\nIf\u00a0you\u2019re\u00a0ready to reach higher, move faster, and do work that shapes the future space economy - this is your launchpad. Come build the future with Kepler!\u00a0\n\u00a0\n\u00a0\n\u00a0\nWhat We Offer: \n- Build and operate real satellites!\u00a0\n- Get hands-on with cutting-edge space technology and real-world engineering challenges.\u00a0\n- Dedicated mentorship to support your learning and growth.\u00a0\n- Fun and collaborative work environment where you'll learn quickly and feel supported.\u00a0\n- Team-building events and opportunities to connect across the company.\u00a0\n- Fully stocked Toronto office kitchen with snacks, drinks, games, and top-notch kitchen appliances.\u00a0\n- Frequent in-office and company-wide events to stay connected and engaged.\u00a0\n- Make a direct impact on Kepler's growth and success.\u00a0\n- We\u2019re a certified Great Place to Work\u00ae seven years in a row.\u00a0\n\n\nWe invest heavily\u00a0to deliver\u00a0high-quality space systems to our customers, and we are looking for a motivated Spacecraft Systems Engineering Intern to join our Satellite Systems team.\u00a0\nAs a Systems Engineering Intern, you will support the architecture, analysis, design, verification, and technical coordination activities that enable Kepler\u2019s satellite programs. This role is well suited for a student who is interested in spacecraft systems engineering, mission design, requirements, verification, MBSE, and cross-disciplinary technical problem solving. Coding experience is valuable in this role, primarily\u00a0as a way to\u00a0support analysis, automate engineering workflows, and improve the quality and efficiency of systems engineering activities.\u00a0\n",
-    "level": "intern",
-    "countries": [
-      "ca"
+    "degrees": [
+      "Bachelor's",
+      "Master's"
     ],
-    "first_seen": "2026-12-09T00:07:35.270399+00:00"
+    "level": "newgrad",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-09T03:43:45.852091+00:00"
   },
   {
-    "id": "7f32b446b7f359f5",
-    "source": "greenhouse",
-    "company": "Mercury",
-    "title": "Software Engineering Intern - Summer 2027",
-    "location": "New York, NY or San Francisco, CA",
-    "url": "https://job-boards.greenhouse.io/mercury/jobs/6284031004",
-    "posted_at": "2026-12-08T15:22:15-05:00",
-    "term": null,
-    "description": "It\u2019s 1813, and Humphrey Davy is dazzling London with scientific demonstrations and lectures. Soon enters the young bookbinder, Michael Faraday, dissatisfied with his own prospects and enamored by the mysteries of electricity. Faraday gets a break and gains an apprenticeship with Davy, and shortly thereafter (partially) blows himself and Davy up in a nitrogen trichloride explosion. We think Davy\u2019s sacrifice was worth it, though, since Faraday went on to do experimental work in the field of electromagnetism that is foundational to innumerable modern technologies. While we can\u2019t promise you\u2019ll become the next Faraday, we can promise you won\u2019t be asked to deal with explosives on the job. Instead, you\u2019ll be receiving mentorship from experienced engineers, writing TypeScript and/or Haskell code, and contributing to a product that serves over 450,000 businesses. Check out demo.mercury.com to see our product for yourself.&nbsp; As an Engineering Intern, you\u2019ll join a team that aligns with your goals and interests. During the interview process, you\u2019ll have the opportunity to talk through the various team openings.&nbsp; All Engineering Interns, regardless of the specific role, should: Be interested in continually honing their craft. Have curiosity and be willing to share their perspective. Appreciate quality in their work and that of others. Communicate well, and be able to write clear explanations of their reasoning on technical decisions. Backend Engineering Interns should have experience using the Haskell programming language, or a strong desire to learn it, and have some familiarity with SQL. In this role you can expect to: Collaborate with data analysts to spec and build features that draw new customers to our product. Provide a backend to our mobile and web frontends, to do things like search transactions or send wire transfers. Build admin tools to increase the efficiency of day-to-day support operations, like identifying fraudulent customers or managing accounts. Integrate with third-party APIs, to do things like send checks or validate SWIFT codes. Frontend Engineering Interns should have experience with the TypeScript programming language, and experience with React is a plus. In this role you can expect to: Work on a beautiful app: Since many of our customers are startups, they appreciate a well-implemented design. We have high standards for our UI, and we think it shows on our website. We encourage you to sign up and check out our onboarding experience, or read our blog post about our date picker . Push the limits of TypeScript: As a financial technology company, preventing errors is a top priority for us, and we take advantage of TypeScript\u2019s advanced static typing features to prevent them. Work in an established codebase that still has room for growth. Across 650K lines of TypeScript, we\u2019ve built abstractions and components that will give you leverage to build great features during your months at Mercury. But there\u2019s still a lot more to build, be it optimizing the scrolling performance of a combobox, or building whole pages to deliver a feature to customers. Exercise ownership over the product: Our engineers work closely with our designers and contribute their own ideas to make the product better. Full-stack Engineering Interns should have experience using the Haskell programming language, or a strong desire to learn it, some familiarity with SQL, and experience using the TypeScript programming language. In this role, you can expect to do a combination of the frontend and backend work that is described above. This is a paid, full-time (40 hours/week), summer internship for 12-16 weeks between May and August. Interns must be available and willing to relocate to either San Francisco or New York for the duration of the internship - relocation stipend will be provided.&nbsp; Our internship program is intended for individuals who are currently enrolled in an academic program (undergraduate, graduate, etc.). Individuals interested but not enrolled in an academic program at this time are encouraged to apply to any of our full-time openings. In terms of compensation, the hourly rate for candidates based in the US is $55. The hourly rate for candidates based in Canada is CAD 55. Applications close on December 14, 2026.&nbsp; Mercury values diversity &amp; belonging and is proud to be an Equal Employment Opportunity employer. All individuals seeking employment at Mercury are considered without regard to race, color, religion, national origin, age, sex, marital status, ancestry, physical or mental disability, veteran status, gender identity, sexual orientation, or any other legally protected characteristic. We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities or special needs. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role. #LI-MC1",
+    "id": "cdfbd6982c0c21c1",
+    "source": "simplify",
+    "company": "Samsung Research America",
+    "title": "Machine Learning Research Engineer Intern - AI Agent Security",
+    "location": "Mountain View, CA",
+    "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002",
+    "posted_at": "2026-12-09T00:32:28+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Master's",
+      "PhD"
+    ],
     "level": "intern",
     "countries": [
       "us"
     ],
-    "first_seen": "2026-12-09T00:07:35.270399+00:00"
+    "first_seen": "2026-12-09T03:43:45.852091+00:00"
   },
   {
-    "id": "ea98cfb57aa15f68",
-    "source": "greenhouse",
-    "company": "Pinterest",
-    "title": "Master's Data Science Internship 2027 (USA)",
-    "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138097",
-    "posted_at": "2026-10-01T13:01:42-04:00",
+    "id": "2796d6f5af4c276c",
+    "source": "simplify-newgrad",
+    "company": "ByteDance",
+    "title": "Research Scientist New Grad - Multiple Teams",
+    "location": "San Jose, CA",
+    "url": "https://jobs.bytedance.com/en/position/7716613823698241797/detail",
+    "posted_at": "2026-12-08T23:58:25+00:00",
     "term": null,
-    "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other\u2019s unique experiences and embrace the&nbsp; flexibility to do your best work. Creating a career you love? It\u2019s Possible. At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we\u2019re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we\u2019ll explore your foundational skills and how you collaborate with AI. Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process here . We\u2019re looking for Data Science interns to help evolve and shape the future of our product -- inspiring Pinners and connecting them with actionable content, understanding advertisers and measuring the value Pinterest provides to them, and enabling our employees to evaluate potential product changes faster than ever before. You\u2019ll apply quantitative analysis, statistical techniques, modeling and data mining while working cross-functionally with engineering and product partners.&nbsp; The results of your work will influence the team roadmap, identify actionable product opportunities, refine our experimentation platform, and drive key initiatives, turning your insights and analyses into real-world products. Note to applicants: By applying to this role, you will be considered for multiple intern roles open across our various DS teams. Please only apply once within the USA or Canada as multiple applications may delay our recruitment process. Internships are 12 weeks paid, with fixed start dates in May or June to accommodate varying school calendars. Depending on the team, our summer internships will be located either remote or hybrid in San Francisco, Palo Alto, New York or Seattle offices. We offer 2 internship start dates: May 17, 2027 - August 6, 2027 June 14, 2027 - September 3, 2027 What you\u2019ll do: Contribute to our product roadmap and mission - to bring everyone the inspiration to create a life they love - using data and exploratory analysis to understand user behavior and trends, and identify opportunities for product innovation. Design and implement core metrics that guide the team efforts and help design and evaluate A/B experiments that drive these metrics. Explore alternative experimentation techniques to help internal teams evaluate their ideas faster. Work cross-functionally to build and communicate key insights, and collaborate closely with product managers, engineers, designers, and researchers to help build the next experiences on Pinterest. What we\u2019re looking for: Currently pursuing a Master\u2019s degree in statistics, mathematics, economics, applied sciences, computer science or related field. Ability to manipulate large data sets with high dimensionality and complexity; fluency in SQL and a scripting language (Python or R) Experience solving analytical problems using quantitative approaches including in the fields of Machine Learning, Statistical Modeling, Forecasting, Econometrics or other related fields Excellent communication skills and the ability to explain learnings to both technical and non-technical partners Ability to connect data analysis to real business problems, in order to impact business performance. Strong critical thinking when working with AI-generated suggestions, with a clear approach to validating correctness, performance, security, and maintainability. Comfort iterating on prompts, refining workflows, and adapting AI-assisted approaches based on the problem, context, and constraints. In-Office Requirement Statement: We let the type of work you do guide the collaboration style. That means we\u2019re not always working in an office, but we continue to gather for key moments of collaboration and connection This role may require you to be located near an office for in-person collaboration, and therefore may need to be located a commutable distance from one of our Pinterest offices. At Pinterest we believe the workplace should be equitable, inclusive, and inspiring for every employee. In an effort to provide greater transparency, we are sharing the base salary range for this position. Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise. Information regarding the culture at Pinterest and benefits available for this position can be found here . US based applicants only The salary for this position is $11,000 monthly. #LI-HYBRID&nbsp; Our Commitment to Inclusion: Pinterest is an equal opportunity employer and makes employment decisions on the basis of merit. We want to have the best qualified people in every job. All qualified applicants will receive consideration for employment without regard to race, color, ancestry, national origin, religion or religious creed, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, age, marital status, status as a protected veteran, physical or mental disability, medical condition, genetic information or characteristics (or those of a family member) or any other consideration made unlawful by applicable federal, state or local laws. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you require a medical or religious accommodation during the job application process, please complete&nbsp; this fo",
+    "degrees": [
+      "PhD"
+    ],
+    "level": "newgrad",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-09T03:43:45.852091+00:00"
+  },
+  {
+    "id": "7b63554c2f208fc4",
+    "source": "simplify",
+    "company": "Tesla",
+    "title": "Software Engineer Intern - Engineering Automation Software Engineer - Vehicle Engineering",
+    "location": "Palo Alto, CA; Fremont, CA; California",
+    "url": "https://www.tesla.com/careers/search/job/291577",
+    "posted_at": "2026-12-08T23:42:40+00:00",
+    "term": "Summer 2027",
+    "degrees": null,
     "level": "intern",
     "countries": [
       "us"
     ],
-    "first_seen": "2026-12-09T00:07:35.270399+00:00"
+    "first_seen": "2026-12-09T03:43:45.852091+00:00"
+  },
+  {
+    "id": "947b15c08271d49d",
+    "source": "simplify",
+    "company": "Tesla",
+    "title": "Firmware Engineer Intern - New Programs Engineering",
+    "location": "Fremont, CA",
+    "url": "https://www.tesla.com/careers/search/job/291785",
+    "posted_at": "2026-12-08T23:40:48+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-09T03:43:45.852091+00:00"
+  },
+  {
+    "id": "9d002a019e1f9e55",
+    "source": "simplify",
+    "company": "Williams International",
+    "title": "Full Stack Developer Intern",
+    "location": "Pontiac, MI",
+    "url": "https://recruiting.ultipro.com/WIL1006WI/JobBoard/b5d9d0d6-a149-4636-95d5-8dfede315cab/OpportunityDetail?opportunityId=85f3c1c1-2222-4aad-913e-782cf9c14ef5",
+    "posted_at": "2026-12-08T23:25:16+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-09T03:43:45.852091+00:00"
+  },
+  {
+    "id": "411944ba4a83ad0c",
+    "source": "simplify-newgrad",
+    "company": "NextEra Energy",
+    "title": "Associate Data Scientist",
+    "location": "Plantation, FL",
+    "url": "https://jobs.nexteraenergy.com/job/Plantation-Associate-Data-Scientist-FL-33317/1456892200/?ats=successfactors",
+    "posted_at": "2026-12-08T23:21:34+00:00",
+    "term": null,
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "level": "newgrad",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-09T03:43:45.852091+00:00"
+  },
+  {
+    "id": "d1c323d0cda3b737",
+    "source": "simplify",
+    "company": "Boston Scientific",
+    "title": "Software Engineer Intern",
+    "location": "Arden Hills, MN",
+    "url": "https://bostonscientific.eightfold.ai/careers/job/563602813542891",
+    "posted_at": "2026-12-08T23:06:52+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-09T03:43:45.852091+00:00"
+  },
+  {
+    "id": "196463878777c33c",
+    "source": "simplify",
+    "company": "ViaSat",
+    "title": "Software Engineer Intern",
+    "location": "California; San Jose, CA; Carlsbad, CA; NYC",
+    "url": "https://careers.viasat.com/jobs/12557?icims=1&lang=en-us",
+    "posted_at": "2026-12-08T21:33:00+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-09T03:43:45.852091+00:00"
+  },
+  {
+    "id": "36b643e43038d40a",
+    "source": "simplify-newgrad",
+    "company": "MetroStar",
+    "title": "Associate Software Engineer",
+    "location": "Reston, VA",
+    "url": "https://metrostar.com/job-post/?gh_jid=8228702003",
+    "posted_at": "2026-12-08T19:44:23+00:00",
+    "term": null,
+    "degrees": [
+      "Bachelor's"
+    ],
+    "level": "newgrad",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-09T03:43:45.852091+00:00"
+  },
+  {
+    "id": "142492fe29e495bf",
+    "source": "simplify",
+    "company": "Smartsheet",
+    "title": "Software Engineering Intern - Knowledge Graph Team",
+    "location": "Bellevue, WA",
+    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329",
+    "posted_at": "2026-12-08T19:20:06+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-09T03:43:45.852091+00:00"
+  },
+  {
+    "id": "5db11128fc49f1c8",
+    "source": "simplify",
+    "company": "Lucid Motors",
+    "title": "IT AI Engineering Intern",
+    "location": "Newark, CA",
+    "url": "https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007",
+    "posted_at": "2026-12-08T18:45:22+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-09T03:43:45.852091+00:00"
+  },
+  {
+    "id": "a0085437047e3f2e",
+    "source": "simplify",
+    "company": "Viavi Solutions",
+    "title": "Software Engineer Intern",
+    "location": "Indianapolis, IN",
+    "url": "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Indianapolis-IN-USA/Summer-Intern--Software-Engineer--Full-Time-_260005464",
+    "posted_at": "2026-12-08T00:00:00+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-09T03:43:45.852091+00:00"
+  },
+  {
+    "id": "8afee2651559f8b8",
+    "source": "simplify-newgrad",
+    "company": "USAA",
+    "title": "Data Scientist 3 Entry Level - Pricing & Product Analytics",
+    "location": "Remote in USA",
+    "url": "https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Data-Scientist-III--Entry-Level----Pricing---Product-Analytics_R0122982",
+    "posted_at": "2026-12-08T00:00:00+00:00",
+    "term": null,
+    "degrees": [
+      "Bachelor's"
+    ],
+    "level": "newgrad",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-09T03:43:45.852091+00:00"
+  },
+  {
+    "id": "915fe13460b67ced",
+    "source": "simplify",
+    "company": "The American Housing Corporation",
+    "title": "Software Engineering Intern",
+    "location": "Austin, TX",
+    "url": "https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b/application?embed=true",
+    "posted_at": "2026-12-08T00:00:00+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-09T03:43:45.852091+00:00"
+  },
+  {
+    "id": "ea3292c26206bf7b",
+    "source": "simplify",
+    "company": "The Aerospace Corporation",
+    "title": "Data Engineer Intern",
+    "location": "Chantilly, VA",
+    "url": "https://aero.wd5.myworkdayjobs.com/external/job/Chantilly-VA/XMLNAME-2027-Data-Engineer-Undergrad-Intern_R017396",
+    "posted_at": "2026-12-08T00:00:00+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-09T03:43:45.852091+00:00"
+  },
+  {
+    "id": "20e135cebd8c30ee",
+    "source": "simplify",
+    "company": "T-Mobile",
+    "title": "Software Engineer Intern",
+    "location": "Frisco, TX",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-Software-Engineering-Internship_REQ383602",
+    "posted_at": "2026-12-08T00:00:00+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-09T03:43:45.852091+00:00"
+  },
+  {
+    "id": "cdec8b724c6551a6",
+    "source": "simplify",
+    "company": "T-Mobile",
+    "title": "Software Engineering Intern",
+    "location": "Frisco, TX; Overland Park, KS",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-Software-Engineering-Internship_REQ382319",
+    "posted_at": "2026-12-08T00:00:00+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-09T03:43:45.852091+00:00"
+  },
+  {
+    "id": "1f6ac3345dd3f26d",
+    "source": "simplify",
+    "company": "T-Mobile",
+    "title": "Software Engineering Intern",
+    "location": "Atlanta, GA",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383978",
+    "posted_at": "2026-12-08T00:00:00+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-09T03:43:45.852091+00:00"
+  },
+  {
+    "id": "f60c3bb987953b56",
+    "source": "simplify-newgrad",
+    "company": "T-Mobile",
+    "title": "Associate Software Engineer",
+    "location": "Frisco, TX; Bellevue, WA",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/contractorconversion/job/Bellevue-Washington/Associate-Engineer--Software_REQ383432",
+    "posted_at": "2026-12-08T00:00:00+00:00",
+    "term": null,
+    "degrees": [
+      "Bachelor's"
+    ],
+    "level": "newgrad",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-09T03:43:45.852091+00:00"
+  },
+  {
+    "id": "7739b56021089c18",
+    "source": "simplify",
+    "company": "Scout AI",
+    "title": "Embedded Software Engineer Intern",
+    "location": "Sunnyvale, CA",
+    "url": "https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292/application?embed=true",
+    "posted_at": "2026-12-08T00:00:00+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-09T03:43:45.852091+00:00"
+  },
+  {
+    "id": "577fe99bd38007a9",
+    "source": "simplify-newgrad",
+    "company": "Northrop Grumman",
+    "title": "Associate Software Systems Engineer / Software Systems Engineer",
+    "location": "Huntsville, AL",
+    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Alabama-Huntsville/XMLNAME-2027-Associate-Software-Systems-Engineer---Software-Systems-Engineer---Huntsville-AL_R10263338",
+    "posted_at": "2026-12-08T00:00:00+00:00",
+    "term": null,
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "level": "newgrad",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-09T03:43:45.852091+00:00"
+  },
+  {
+    "id": "2e5a076e26b05f26",
+    "source": "simplify-newgrad",
+    "company": "Motorola Solutions",
+    "title": "Entry Level Software Engineer",
+    "location": "Chicago, IL; Schaumburg, IL",
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Entry-level-software-engineer_R70668",
+    "posted_at": "2026-12-08T00:00:00+00:00",
+    "term": null,
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "level": "newgrad",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-09T03:43:45.852091+00:00"
+  },
+  {
+    "id": "974757b364d2b84e",
+    "source": "simplify",
+    "company": "Kentucky Farm Bureau",
+    "title": "Application Programmer Analyst Intern",
+    "location": "Louisville, KY",
+    "url": "https://careers-kyfb.icims.com/jobs/2482/job?mobile=true&needsRedirect=false",
+    "posted_at": "2026-12-08T00:00:00+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-09T03:43:45.852091+00:00"
+  },
+  {
+    "id": "9ecb952f1f24e411",
+    "source": "simplify",
+    "company": "GEICO",
+    "title": "TDP Software and AI Intern",
+    "location": "Palo Alto, CA; NYC; Bethesda, MD",
+    "url": "https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024",
+    "posted_at": "2026-12-08T00:00:00+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-09T03:43:45.852091+00:00"
+  },
+  {
+    "id": "26c11babb9ef9c5c",
+    "source": "simplify",
+    "company": "Baxter International",
+    "title": "Data Science Intern",
+    "location": "Round Lake, IL",
+    "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---Data-Science_JR-214618-1",
+    "posted_at": "2026-12-08T00:00:00+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-09T03:43:45.852091+00:00"
   }
 ]
