@@ -1,38 +1,9 @@
 {
-  "generated_at": "2026-12-16T23:03:09.417322+00:00",
-  "open_count": 1529,
-  "new_count": 13,
+  "generated_at": "2026-12-17T05:42:45.996115+00:00",
+  "open_count": 1543,
+  "new_count": 21,
   "tier": "full",
   "jobs": [
-    {
-      "id": "e79d4366e9aeb7de",
-      "source": "workday",
-      "company": "CIBC (Campus)",
-      "title": "2027 Summer Intern  Data Science and Reporting",
-      "location": "Chicago, IL",
-      "url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-Summer-Intern--Data-Science-and-Reporting_2620124",
-      "posted_at": null,
-      "term": null,
-      "level": "intern",
-      "countries": [
-        "us"
-      ],
-      "first_seen": "2026-12-16T15:20:32.925967+00:00"
-    },
-    {
-      "id": "b5017830a8fa5ef0",
-      "source": "workday",
-      "company": "CIBC (Campus)",
-      "title": "2027 Summer Intern - Software Engineering",
-      "location": "Chicago, IL",
-      "url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Software-Engineering_2618322",
-      "posted_at": null,
-      "term": null,
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
     {
       "id": "cbd8111076986ef7",
       "source": "greenhouse",
@@ -305,12 +276,26 @@
       ]
     },
     {
-      "id": "caae828e0013eea5",
+      "id": "a3261fdd63b37a73",
       "source": "workday",
-      "company": "Marvell (Careers 2)",
-      "title": "Machine Learning Engineer Intern, BS/MS - Summer 2027",
-      "location": "Santa Clara, CA",
-      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Machine-Learning-Engineer-Intern--BS-MS---Summer-2027_2604989",
+      "company": "Bank of Montreal (Privileged)",
+      "title": "Junior Cloud Engineer, Summer 2027 (Co-op/Internship) - 16 months",
+      "location": "Toronto, ON, CAN",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Cloud-Engineer--Summer-2027--Co-op-Internship----16-months_R260029417",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
+      "id": "9a4ec4ca5363a92b",
+      "source": "workday",
+      "company": "Bank of Montreal (Privileged)",
+      "title": "AI Intern, Summer 2027 (Internship) - 10 weeks",
+      "location": "Chicago, IL, USA",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351",
       "posted_at": null,
       "term": null,
       "level": "intern",
@@ -319,43 +304,99 @@
       ]
     },
     {
-      "id": "a1af268fd8928f5c",
+      "id": "9f6c5c4a63a8ff94",
       "source": "workday",
-      "company": "Marvell (Careers 2)",
-      "title": "Software/Firmware Engineer - Early Career (Dec 2026/Jan 2027 Start)",
-      "location": "Santa Clara, CA",
-      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933-2",
+      "company": "Bank of Montreal (Privileged)",
+      "title": "Junior Cybersecurity Intern, Summer 2027 (Co-op/Internship) - 4 Months",
+      "location": "Toronto, ON, CAN",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Cybersecurity-Intern--Summer-2027--Co-op-Internship----4-Months_R260031623-1",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
+      "id": "4123fcb826638f34",
+      "source": "workday",
+      "company": "Bank of Montreal (Privileged)",
+      "title": "Database Analyst, Summer 2027 (Co-op/Internship) - 8 Months",
+      "location": "Toronto, ON, CAN",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Database-Analyst--Summer-2027--Co-op-Internship----8-Months_R260031547-1",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
+      "id": "b72c7f2977ae86d1",
+      "source": "workday",
+      "company": "Bank of Montreal (Privileged)",
+      "title": "Junior Mainframe Developer, Summer 2027 (Co-op/Internship) - 4 Months",
+      "location": "Toronto, ON, CAN",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
+      "id": "b3f8cbb81d4dd299",
+      "source": "workday",
+      "company": "Bank of Montreal (Privileged)",
+      "title": "Software Developer, Summer 2027 (Co-op/Internship) - 12 Months",
+      "location": "Toronto, ON, CAN",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
+      "id": "8d6993b9d787ffc8",
+      "source": "workday",
+      "company": "Bank of Montreal (Privileged)",
+      "title": "Software Developer, Summer 2027 (Co-op/Internship) - 8 Months",
+      "location": "Toronto, ON, CAN",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
+      "id": "e3f99a765f711d82",
+      "source": "workday",
+      "company": "Bank of Montreal (Privileged)",
+      "title": "Software Developer, Summer 2027 (Co-op/Internship) - 4 Months",
+      "location": "Toronto, ON, CAN",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
+      "id": "0d85d8dffc1c72e2",
+      "source": "workday",
+      "company": "General Motors",
+      "title": "Software Engineer AV HIL Platform and Services (Early Career)",
+      "location": "Sunnyvale, California, United States of America",
+      "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139",
       "posted_at": null,
       "term": null,
       "level": "newgrad",
-      "countries": [
-        "us"
-      ]
-    },
-    {
-      "id": "49edc2b07a9f1990",
-      "source": "workday",
-      "company": "Marvell (Careers 2)",
-      "title": "Applied AI/ML Research Scientist Intern, MS - Summer 2027",
-      "location": "Santa Clara, CA",
-      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Applied-AI-ML-Research-Scientist-Intern_2603847",
-      "posted_at": null,
-      "term": null,
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
-      "id": "e713b09efd3af2c6",
-      "source": "workday",
-      "company": "Marvell (Careers 2)",
-      "title": "AI Infrastructure Engineer Intern, MS - Summer 2027",
-      "location": "Santa Clara, CA",
-      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829",
-      "posted_at": null,
-      "term": null,
-      "level": "intern",
       "countries": [
         "us"
       ]
@@ -624,18 +665,18 @@
       ]
     },
     {
-      "id": "cbeba5a4911f3345",
+      "id": "266480d0e9f61596",
       "source": "greenhouse",
       "company": "Stripe",
       "title": "Data Analyst, Intern",
-      "location": "Toronto",
-      "url": "https://stripe.com/jobs/search?gh_jid=8194287",
-      "posted_at": "2026-10-01T11:05:36-04:00",
+      "location": "New York, Seattle, South San Francisco HQ",
+      "url": "https://stripe.com/jobs/search?gh_jid=8194291",
+      "posted_at": "2026-10-01T11:05:29-04:00",
       "term": null,
       "description": "Who we are About Stripe Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and cheaper for any business to start and scale. More than 10 million businesses build on Stripe, spanning the economic frontier\u2014from solo founders to established enterprises\u2014united by a practical focus on growth. The most ambitious companies in the world use Stripe as core infrastructure to grow faster. They process trillions of dollars a year on Stripe, equivalent to around 1.6% of global GDP. While economic growth makes everyone better off, open markets also enable greater variety. When any business can easily serve a global customer base, the quality and diversity of products in the world increase, and craft and creativity are unleashed into the smallest niches. Our own growth is wholly contingent on the success of the businesses building on Stripe. We therefore invest back into our technology at an unusual rate. We make upgrades to our products every single day to deliver compounding gains to our customers. We maintain some of the most reliable APIs on the internet. We build entirely new pieces of financial infrastructure to enable new ideas. And our significant advances in risk and fraud infrastructure over many years are making the internet economy safer and more accessible. Though people at Stripe don\u2019t tend to take themselves seriously, Stripe is a fairly serious place: our customers are depending on us for their livelihoods. We admire ambition, intensity, curiosity, humility, and rigor. The most effective people become knowledgeable about many domains besides their own. Any company is an applied exercise in understanding some aspect of society or the market. In working with so many (especially the new and innovative ones), we think that Stripe is one of the very best places to learn about how the world works. &nbsp; About the team Data Science at Stripe is a vibrant community where data analysts and data scientists learn and grow together. You'll work with some of the most fundamental data at Stripe, and use that data to help drive company-wide initiatives. We have a variety of Data Analytics roles and teams across Stripe and will seek to align you to the most relevant team based on your background. &nbsp; What you\u2019ll do As an intern at Stripe you\u2019ll work on projects across our stack that directly impact the way millions of businesses operate. You\u2019ll own problems end to end with the support of your manager and teammates. It\u2019s an opportunity to work alongside some of the most creative and technically rigorous data analysts and scientists in the industry. You'll partner deeply with teams across Stripe to ensure that our users, our products, and our business have the models, data products, and insights needed to make decisions and grow responsibly. You'll work closely with partners to extract insights from the rich and complex data at Stripe. You'll build metrics, scalable data pipelines, dashboards, and reports to inform and run the business. You'll deliver actionable business recommendations through analyses and data storytelling. Our internship program is competitive and the expectations are high. &nbsp; Responsibilities Analyze data and running experiments to drive impact Ensure that our users, our products, and our business have the models, data products, and insights needed to make decisions and grow responsibly Create metrics, reports, and dashboards to inform and run the business Extend Stripe\u2019s metrics semantic layer Build new data assets and improve existing data assets to support decision-making, products, and business processes Assess the impact of decisions, product launches, and product improvements using business analytics and A/B testing Learn quickly by asking great questions, finding how to work with your mentor and teammates effectively, and communicating the status of your work clearly Present your work to the Data Science team, partner teams, and fellow interns &nbsp; Who you are Ambitious builder: You\u2019re energized by building solutions without clear precedent and solving problems with far-reaching consequences. Successful Stripes are deeply curious, and prefer the joy of discovery to the comfort of certainty. Rigorous thinker: You appreciate that things worth doing are rarely simple. You enjoy working on problems that have never been tackled before. Adaptable problem solver: You adapt quickly and treat obstacles as opportunities. At Stripe we embrace kindness while encouraging Stripes to take measured risks and act boldly, even in the absence of consensus. &nbsp; Minimum requirements Enrolled in a quantitative Bachelor\u2019s or Master's degree program (e.g. Data Analytics, Statistics, Economics, Mathematics, etc.) with the expectation of graduating in December 2027 or spring/summer 2028 Experience with SQL Proficiency with AI tools to accelerate model development, analysis, and coding Experience communicating and collaborating with multidisciplinary stakeholders in a team environment &nbsp; Preferred qualifications Experience writing and debugging data pipelines Demonstrated ability to evaluate and receive feedback from mentors, peers, and stakeholders via experience from previous internships or other multi-person projects Ability to learn new systems and form an understanding of those systems, through independent research and working with a mentor and subject matter experts",
       "level": "intern",
       "countries": [
-        "ca"
+        "us"
       ]
     },
     {
@@ -987,6 +1028,20 @@
       ]
     },
     {
+      "id": "e4f40365ff0fc0f5",
+      "source": "workday",
+      "company": "Salesforce",
+      "title": "Software Engineer Infrastructure and Distributed Systems",
+      "location": "California - San Francisco",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer-Infrastructure-and-Distributed-Systems_JR368687",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
       "id": "57f99e6758481746",
       "source": "greenhouse",
       "company": "PlayStation Waterloo Co-op",
@@ -999,20 +1054,6 @@
       "level": "intern",
       "countries": [
         "ca"
-      ]
-    },
-    {
-      "id": "e4f40365ff0fc0f5",
-      "source": "workday",
-      "company": "Salesforce",
-      "title": "Software Engineer Infrastructure and Distributed Systems",
-      "location": "California - San Francisco",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer-Infrastructure-and-Distributed-Systems_JR368687",
-      "posted_at": null,
-      "term": null,
-      "level": "intern",
-      "countries": [
-        "us"
       ]
     },
     {
@@ -1032,21 +1073,6 @@
       "first_seen": "2026-12-11T01:29:06.350658+00:00"
     },
     {
-      "id": "a50e68bbe93733d3",
-      "source": "greenhouse",
-      "company": "Samsara",
-      "title": "Software Engineer II",
-      "location": "Remote - US",
-      "url": "https://www.samsara.com/company/careers/roles/8223645?gh_jid=8223645",
-      "posted_at": "2026-10-02T13:38:10-04:00",
-      "term": null,
-      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations\u2122 Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing \u2014 and we are excited to help digitally transform their operations at scale. Working at Samsara means you\u2019ll help define the future of physical operations and be on a team that\u2019s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you\u2019ll have the autonomy and support to make an impact as we build for the long term. Software Engineer II Samsara's Mission Improve the safety, efficiency, and sustainability of the operations that power the global economy. Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations\u2122 Cloud, a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing, and we are excited to help digitally transform their operations at scale. Working at Samsara means you'll help define the future of physical operations and be on a team that's shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you'll have the autonomy and support to make an impact as we build for the long term. About the role: The Safety Engineering - Triage &amp; Insights Team owns and builds the systems and customer-facing products across web, mobile, and API surfaces that help fleets identify unsafe driving behaviors and recognize positive driving habits. We ingest sensor and media data, detect risky behaviors, and serve as the source of truth for safety events, from automations and the safety inbox to reports, safety scores, and driver coaching. We are building the next generation of safety products to be AI-native. Our team is developing LLM-powered workflows, agentic systems, and conversational experiences that help customers move from manual incident review and reactive coaching toward proactive, intelligent, and self-serve safety operations. That includes AI-driven driver experiences that go beyond static reports into live, two-way interaction, and agent-assisted tools that let safety managers shape the way they triage and act on their data. As a Software Engineer II on this team, you will own customer-facing features from concept to production. You will partner closely with Product, Design, and ML and AI engineering teams to evolve our products, refine workflows based on customer input, and deliver scalable, AI-powered solutions that make the world's operations safer, smarter, and more efficient. This is a remote position open to candidates residing in the US and Canada. You should apply if: You want to impact the industries that run our world: The software, firmware, and hardware you build will result in real-world impact, helping to keep the lights on, get food into grocery stores, and most importantly, ensure workers return home safely. You want to build for scale: With over 2.3 million IoT devices deployed to our global customers, you will work on a range of new and mature technologies driving scalable innovation for customers across industries driving the world's physical operations. You are a life-long learner: We have ambitious goals. Every Samsarian has a growth mindset as we work with a wide range of technologies, challenges, and customers that push us to learn on the go. You believe customers are more than a number: Samsara engineers enjoy a rare closeness to the end user, and you will have the opportunity to participate in customer interviews, collaborate with customer success and product managers, and use metrics to ensure our work is translating into better customer outcomes. You are a team player: Working on our Samsara Engineering teams requires a mix of independent effort and collaboration. Motivated by our mission, we're all racing toward our connected operations vision, and we intend to win together. In this role, you will: Own customer-facing features and platform capabilities end to end, from design and implementation through rollout and follow-through in production, including taking AI prototypes to production at scale. Architect, build, test, and deliver full-stack products across reliable services, APIs, and web and mobile experiences, using technologies such as Golang, GraphQL, TypeScript, React, React Native, and MySQL. Previous experience with these technologies is not required. Build AI-native product experiences: integrate LLMs into safety workflows, develop agent tooling and retrieval-augmented generation (RAG), and design the interactions between AI agents and the product UI. Design and run evaluations and build human-in-the-loop feedback loops that continuously improve the accuracy, precision, and reliability of the insights we deliver. Use AI coding tools and agents in your own workflow to plan, build, and ship faster, and help shape how our team develops software in an AI-assisted world. Make thoughtful technical tradeoffs across speed, maintainability, scalability, cost, and customer impact",
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
       "id": "959c0af4cdca927a",
       "source": "greenhouse",
       "company": "Samsara",
@@ -1061,6 +1087,21 @@
         "ca"
       ],
       "first_seen": "2026-11-24T02:13:56.227676+00:00"
+    },
+    {
+      "id": "a50e68bbe93733d3",
+      "source": "greenhouse",
+      "company": "Samsara",
+      "title": "Software Engineer II",
+      "location": "Remote - US",
+      "url": "https://www.samsara.com/company/careers/roles/8223645?gh_jid=8223645",
+      "posted_at": "2026-10-02T13:38:10-04:00",
+      "term": null,
+      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations\u2122 Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing \u2014 and we are excited to help digitally transform their operations at scale. Working at Samsara means you\u2019ll help define the future of physical operations and be on a team that\u2019s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you\u2019ll have the autonomy and support to make an impact as we build for the long term. Software Engineer II Samsara's Mission Improve the safety, efficiency, and sustainability of the operations that power the global economy. Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations\u2122 Cloud, a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing, and we are excited to help digitally transform their operations at scale. Working at Samsara means you'll help define the future of physical operations and be on a team that's shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you'll have the autonomy and support to make an impact as we build for the long term. About the role: The Safety Engineering - Triage &amp; Insights Team owns and builds the systems and customer-facing products across web, mobile, and API surfaces that help fleets identify unsafe driving behaviors and recognize positive driving habits. We ingest sensor and media data, detect risky behaviors, and serve as the source of truth for safety events, from automations and the safety inbox to reports, safety scores, and driver coaching. We are building the next generation of safety products to be AI-native. Our team is developing LLM-powered workflows, agentic systems, and conversational experiences that help customers move from manual incident review and reactive coaching toward proactive, intelligent, and self-serve safety operations. That includes AI-driven driver experiences that go beyond static reports into live, two-way interaction, and agent-assisted tools that let safety managers shape the way they triage and act on their data. As a Software Engineer II on this team, you will own customer-facing features from concept to production. You will partner closely with Product, Design, and ML and AI engineering teams to evolve our products, refine workflows based on customer input, and deliver scalable, AI-powered solutions that make the world's operations safer, smarter, and more efficient. This is a remote position open to candidates residing in the US and Canada. You should apply if: You want to impact the industries that run our world: The software, firmware, and hardware you build will result in real-world impact, helping to keep the lights on, get food into grocery stores, and most importantly, ensure workers return home safely. You want to build for scale: With over 2.3 million IoT devices deployed to our global customers, you will work on a range of new and mature technologies driving scalable innovation for customers across industries driving the world's physical operations. You are a life-long learner: We have ambitious goals. Every Samsarian has a growth mindset as we work with a wide range of technologies, challenges, and customers that push us to learn on the go. You believe customers are more than a number: Samsara engineers enjoy a rare closeness to the end user, and you will have the opportunity to participate in customer interviews, collaborate with customer success and product managers, and use metrics to ensure our work is translating into better customer outcomes. You are a team player: Working on our Samsara Engineering teams requires a mix of independent effort and collaboration. Motivated by our mission, we're all racing toward our connected operations vision, and we intend to win together. In this role, you will: Own customer-facing features and platform capabilities end to end, from design and implementation through rollout and follow-through in production, including taking AI prototypes to production at scale. Architect, build, test, and deliver full-stack products across reliable services, APIs, and web and mobile experiences, using technologies such as Golang, GraphQL, TypeScript, React, React Native, and MySQL. Previous experience with these technologies is not required. Build AI-native product experiences: integrate LLMs into safety workflows, develop agent tooling and retrieval-augmented generation (RAG), and design the interactions between AI agents and the product UI. Design and run evaluations and build human-in-the-loop feedback loops that continuously improve the accuracy, precision, and reliability of the insights we deliver. Use AI coding tools and agents in your own workflow to plan, build, and ship faster, and help shape how our team develops software in an AI-assisted world. Make thoughtful technical tradeoffs across speed, maintainability, scalability, cost, and customer impact",
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
     },
     {
       "id": "371590f9f4ee5171",
@@ -1630,15 +1671,29 @@
       ]
     },
     {
-      "id": "2e4b7afe295de0e9",
+      "id": "e894a5552953600b",
       "source": "workday",
-      "company": "BDO Canada",
-      "title": "New Grad - Business Analysis & Quality Assurance (January 2027)",
-      "location": "Ottawa - Kent St",
-      "url": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Ottawa---Kent-St/New-Grad---Business-Analysis---Quality-Assurance--January-2027-_JR7096",
+      "company": "Intel",
+      "title": "Software Engineering - PhD Intern",
+      "location": "US, Oregon, Hillsboro",
+      "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Software-Engineering-PhD-Intern-New-2027_JR0287458-1",
       "posted_at": null,
       "term": null,
-      "level": "newgrad",
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "0b86aaf445831b9e",
+      "source": "workday",
+      "company": "Intel",
+      "title": "Compiler Engineering Graduate Intern",
+      "location": "Canada, Toronto",
+      "url": "https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
       "countries": [
         "ca"
       ]
@@ -4723,23 +4778,6 @@
       ]
     },
     {
-      "id": "18b6fc955a9d0186",
-      "source": "simplify",
-      "company": "Tesla",
-      "title": "Software Engineer Intern - Information Security - Spring 2027",
-      "location": "Bellevue, WA",
-      "url": "https://www.tesla.com/careers/search/job/281473",
-      "posted_at": "2026-08-27T22:42:10+00:00",
-      "term": "Winter 2027; Fall 2027",
-      "degrees": [
-        "Bachelor's"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
       "id": "1a18d20cf23e67d1",
       "source": "simplify",
       "company": "Tesla",
@@ -5097,24 +5135,6 @@
       "degrees": [
         "Master's",
         "MBA"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
-      "id": "4e6fc4eb4bbd688e",
-      "source": "simplify",
-      "company": "Textron",
-      "title": "Software Engineer Co-op - Uncrewed Land & Air",
-      "location": "Hunt Valley, Cockeysville, MD",
-      "url": "https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=342650",
-      "posted_at": "2026-09-01T09:40:03+00:00",
-      "term": "Summer 2027",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
       ],
       "level": "intern",
       "countries": [
@@ -5850,23 +5870,6 @@
       ]
     },
     {
-      "id": "db6976e994ba4294",
-      "source": "simplify",
-      "company": "Tesla",
-      "title": "Embedded Software Engineer Intern - Optimus",
-      "location": "Palo Alto, CA",
-      "url": "https://www.tesla.com/careers/search/job/282340",
-      "posted_at": "2026-09-03T22:11:20+00:00",
-      "term": "Spring 2027; Summer 2027",
-      "degrees": [
-        "Bachelor's"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
       "id": "df10734dbb72eb3e",
       "source": "simplify",
       "company": "Tesla",
@@ -5953,24 +5956,6 @@
       ]
     },
     {
-      "id": "034fdd97f6413d56",
-      "source": "simplify",
-      "company": "DriveTime",
-      "title": "Software Engineer Intern - Summer 2027",
-      "location": "Tempe, AZ",
-      "url": "https://drivetime.wd1.myworkdayjobs.com/DriveTime/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/Software-Engineer-Intern--Summer-2027-_R16294",
-      "posted_at": "2026-09-03T00:00:00+00:00",
-      "term": "Summer 2027",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
       "id": "5eb115ea3859dfa8",
       "source": "simplify",
       "company": "DriveTime",
@@ -6030,6 +6015,23 @@
       "title": "Software Engineer Intern",
       "location": "Chicago, IL",
       "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Software-Engineering_2618322-1",
+      "posted_at": "2026-09-04T00:00:00+00:00",
+      "term": "Summer 2027",
+      "degrees": [
+        "Bachelor's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "1319f5eae80e9036",
+      "source": "simplify",
+      "company": "CIBC",
+      "title": "Software Engineer Intern",
+      "location": "Chicago, IL",
+      "url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Software-Engineering_2618322",
       "posted_at": "2026-09-04T00:00:00+00:00",
       "term": "Summer 2027",
       "degrees": [
@@ -6727,24 +6729,6 @@
         "Bachelor's",
         "Master's",
         "PhD"
-      ],
-      "level": "intern",
-      "countries": [
-        "ca"
-      ]
-    },
-    {
-      "id": "c8dc0ff9de1feaa2",
-      "source": "simplify",
-      "company": "Lyft",
-      "title": "Software Engineer Intern",
-      "location": "Toronto, ON, Canada",
-      "url": "https://app.careerpuck.com/job-board/lyft/job/8767710002?gh_jid=8767710002",
-      "posted_at": "2026-09-11T22:08:28+00:00",
-      "term": "Summer 2027",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
       ],
       "level": "intern",
       "countries": [
@@ -8490,24 +8474,6 @@
       ]
     },
     {
-      "id": "7e0ca92f06ca654d",
-      "source": "simplify",
-      "company": "Tesla",
-      "title": "Software Developer Intern - Integration Tools",
-      "location": "Palo Alto, CA",
-      "url": "https://www.tesla.com/careers/search/job/284924",
-      "posted_at": "2026-09-30T01:11:56+00:00",
-      "term": "Winter 2027; Spring 2027",
-      "degrees": [
-        "Bachelor's"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ],
-      "first_seen": "2026-11-09T09:44:16.443136+00:00"
-    },
-    {
       "id": "9d5311e98b08479c",
       "source": "simplify",
       "company": "Muon Space",
@@ -9401,24 +9367,6 @@
       ]
     },
     {
-      "id": "41ae3ac0a0bc501b",
-      "source": "simplify",
-      "company": "General Motors",
-      "title": "Autonomous Driving Software Engineer Intern",
-      "location": "Sunnyvale, CA",
-      "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Autonomous-Driving-Software-Engineer--Bachelor-s---Master-s-_JR-202622064",
-      "posted_at": "2026-10-08T00:00:00+00:00",
-      "term": "Summer 2027",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
       "id": "221ac2254cac6b94",
       "source": "simplify",
       "company": "IMC Trading",
@@ -9451,24 +9399,6 @@
       "countries": [
         "us"
       ]
-    },
-    {
-      "id": "f1f29d542c5fe657",
-      "source": "simplify",
-      "company": "Magnet Forensics",
-      "title": "Software Developer Co-op",
-      "location": "Ontario, Canada; Waterloo, ON, Canada; Ottawa, ON, Canada",
-      "url": "https://jobs.lever.co/magnetforensics/6eba87dc-f110-47b2-8015-31311ca60f52/apply",
-      "posted_at": "2026-10-10T01:09:55+00:00",
-      "term": "Winter 2027",
-      "degrees": [
-        "Bachelor's"
-      ],
-      "level": "intern",
-      "countries": [
-        "ca"
-      ],
-      "first_seen": "2026-11-09T09:44:16.443136+00:00"
     },
     {
       "id": "329229fab9b48c3e",
@@ -10721,24 +10651,6 @@
       ]
     },
     {
-      "id": "83870e90022b4ebf",
-      "source": "simplify",
-      "company": "MongoDB",
-      "title": "Software Engineer Intern",
-      "location": "Palo Alto, CA; Seattle, WA; SF; Austin, TX; NYC",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8209134",
-      "posted_at": "2026-10-23T14:29:53+00:00",
-      "term": "Summer 2027",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
       "id": "aaa116a74c59e72d",
       "source": "simplify",
       "company": "Amazon",
@@ -11525,23 +11437,6 @@
       ]
     },
     {
-      "id": "fdb645b9d6f6d7d0",
-      "source": "simplify",
-      "company": "Systems Planning and Analysis",
-      "title": "Data Engineer Intern",
-      "location": "Alexandria, VA",
-      "url": "https://spa.jibeapply.com/jobs/23698?icims=1",
-      "posted_at": "2026-10-28T21:45:00+00:00",
-      "term": "Summer 2027",
-      "degrees": [
-        "Bachelor's"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
       "id": "85ecd6a0e7e511b0",
       "source": "simplify",
       "company": "Peraton",
@@ -11671,25 +11566,6 @@
       "term": "Summer 2027",
       "degrees": [
         "Bachelor's"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
-      "id": "de06f00258a2c959",
-      "source": "simplify",
-      "company": "Mosaic",
-      "title": "Artificial Intelligence Co-op Intern",
-      "location": "Lithia, FL",
-      "url": "https://mosaic.wd5.myworkdayjobs.com/mosaic/job/US---Tampa-FL-Lithia-area/Artificial-Intelligence-Co-Op-Intern---Summer-2027_65420",
-      "posted_at": "2026-11-03T00:00:00+00:00",
-      "term": "Summer 2027",
-      "degrees": [
-        "Bachelor's",
-        "Master's",
-        "PhD"
       ],
       "level": "intern",
       "countries": [
@@ -13948,23 +13824,6 @@
       "first_seen": "2026-11-20T12:47:36.090354+00:00"
     },
     {
-      "id": "75421f657d069eb1",
-      "source": "simplify",
-      "company": "Symbotic",
-      "title": "Software Engineer Intern - Front-End",
-      "location": "Austin, TX",
-      "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Austin-TX/Intern--Software-Engineer--Front-End_R8567-1",
-      "posted_at": "2026-11-20T00:00:00+00:00",
-      "term": "Summer 2027",
-      "degrees": [
-        "Bachelor's"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
       "id": "48ff757a9415370c",
       "source": "simplify",
       "company": "AON3D",
@@ -14373,21 +14232,6 @@
         "us"
       ],
       "first_seen": "2026-11-22T09:44:51.974529+00:00"
-    },
-    {
-      "id": "c374386aeed674c2",
-      "source": "simplify",
-      "company": "Sallie Mae",
-      "title": "Software Engineer Intern",
-      "location": "Newark, DE",
-      "url": "https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Software-Engineering-Intern_R26_000688",
-      "posted_at": "2026-11-18T00:00:00+00:00",
-      "term": "Summer 2027",
-      "degrees": null,
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
     },
     {
       "id": "c1e407fdf0c53b27",
@@ -15240,6 +15084,41 @@
       "first_seen": "2026-11-28T01:27:02.553346+00:00"
     },
     {
+      "id": "c9024bdf25b8b0b8",
+      "source": "simplify",
+      "company": "State Street",
+      "title": "AI Engineer Intern",
+      "location": "Cambridge, MA",
+      "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/AI-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801273",
+      "posted_at": "2026-11-18T00:00:00+00:00",
+      "term": "Winter 2027; Summer 2027",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "21f577f037088eba",
+      "source": "simplify",
+      "company": "State Street",
+      "title": "Software Engineer Intern",
+      "location": "Quincy, MA",
+      "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801236",
+      "posted_at": "2026-11-17T00:00:00+00:00",
+      "term": "Winter 2027; Summer 2027",
+      "degrees": [
+        "Bachelor's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
       "id": "e35f5f2d6904bd4c",
       "source": "simplify",
       "company": "State Street",
@@ -15250,6 +15129,42 @@
       "term": "Winter 2027; Summer 2027",
       "degrees": [
         "Bachelor's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "d262df79dc5d7f20",
+      "source": "simplify",
+      "company": "State Street",
+      "title": "Software Engineer Intern",
+      "location": "Boston, MA",
+      "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801272",
+      "posted_at": "2026-11-18T00:00:00+00:00",
+      "term": "Winter 2027; Summer 2027",
+      "degrees": [
+        "Bachelor's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "7e15de74f4168ff5",
+      "source": "simplify",
+      "company": "State Street",
+      "title": "Data Engineering & Product Intern",
+      "location": "Boston, MA",
+      "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801274",
+      "posted_at": "2026-11-18T00:00:00+00:00",
+      "term": "Winter 2027; Summer 2027",
+      "degrees": [
+        "Bachelor's",
+        "Master's",
+        "PhD"
       ],
       "level": "intern",
       "countries": [
@@ -15294,18 +15209,51 @@
       ]
     },
     {
-      "id": "fc9afb1c0b95d27e",
+      "id": "077cb85f56d31987",
       "source": "simplify",
       "company": "State Street",
-      "title": "Agentic AI Engineering Intern",
-      "location": "Quincy, MA; Burlington, MA",
-      "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/Agentic-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801282",
+      "title": "Software Engineer Intern",
+      "location": "Quincy, MA",
+      "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801238",
+      "posted_at": "2026-11-17T00:00:00+00:00",
+      "term": "Winter 2027; Summer 2027",
+      "degrees": [
+        "Bachelor's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "dd1d63a5b095986e",
+      "source": "simplify",
+      "company": "State Street",
+      "title": "Software Engineer Intern",
+      "location": "Boston, MA",
+      "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801269-1",
       "posted_at": "2026-11-18T00:00:00+00:00",
       "term": "Winter 2027; Summer 2027",
       "degrees": [
+        "Bachelor's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "01761552e44b8f4b",
+      "source": "simplify",
+      "company": "Marvell",
+      "title": "AI Infrastructure Engineer Intern",
+      "location": "Santa Clara, CA",
+      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829",
+      "posted_at": "2026-11-17T00:00:00+00:00",
+      "term": "Summer 2027",
+      "degrees": [
         "Bachelor's",
-        "Master's",
-        "PhD"
+        "Master's"
       ],
       "level": "intern",
       "countries": [
@@ -15409,25 +15357,6 @@
       "term": "Summer 2027",
       "degrees": [
         "Bachelor's"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ],
-      "first_seen": "2026-11-28T10:16:24.784841+00:00"
-    },
-    {
-      "id": "22170c0df767b771",
-      "source": "simplify",
-      "company": "Analog Devices",
-      "title": "Research Science Engineer Intern",
-      "location": "Wilmington, MA",
-      "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Research-Science-Engineering-Intern---Summer-2027_R268072",
-      "posted_at": "2026-11-17T00:00:00+00:00",
-      "term": "Summer 2027",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
       ],
       "level": "intern",
       "countries": [
@@ -16430,22 +16359,6 @@
       "level": "intern",
       "countries": [
         "us"
-      ],
-      "first_seen": "2026-12-04T06:52:30.484675+00:00"
-    },
-    {
-      "id": "cff4a14405379b6e",
-      "source": "simplify",
-      "company": "4AG Robotics",
-      "title": "Multidisciplinary Data Analyst Co-op",
-      "location": "British Columbia, Canada; Salmon Arm, BC, Canada",
-      "url": "https://ats.rippling.com/4ag/jobs/c2c0e361-db18-452c-a7b2-d41f4ec0aacc",
-      "posted_at": "2026-12-03T23:26:36+00:00",
-      "term": "Winter 2027",
-      "degrees": null,
-      "level": "intern",
-      "countries": [
-        "ca"
       ],
       "first_seen": "2026-12-04T06:52:30.484675+00:00"
     },
@@ -17690,24 +17603,6 @@
       "title": "Data Science Intern",
       "location": "Round Lake, IL",
       "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---Data-Science_JR-214618-1",
-      "posted_at": "2026-12-08T00:00:00+00:00",
-      "term": "Summer 2027",
-      "degrees": [
-        "Bachelor's"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ],
-      "first_seen": "2026-12-09T03:43:45.852091+00:00"
-    },
-    {
-      "id": "ea3292c26206bf7b",
-      "source": "simplify",
-      "company": "The Aerospace Corporation",
-      "title": "Data Engineer Intern",
-      "location": "Chantilly, VA",
-      "url": "https://aero.wd5.myworkdayjobs.com/external/job/Chantilly-VA/XMLNAME-2027-Data-Engineer-Undergrad-Intern_R017396",
       "posted_at": "2026-12-08T00:00:00+00:00",
       "term": "Summer 2027",
       "degrees": [
@@ -20763,6 +20658,311 @@
       "first_seen": "2026-12-16T23:03:09.413508+00:00"
     },
     {
+      "id": "63c7d2c9ddfd4b47",
+      "source": "simplify",
+      "company": "Schneider Electric",
+      "title": "Software Engineer Intern",
+      "location": "Irvine, CA",
+      "url": "https://se.jibeapply.com/jobs/149665?icims=1&lang=en-us",
+      "posted_at": "2026-12-16T21:24:00+00:00",
+      "term": "Summer 2027",
+      "degrees": [
+        "Bachelor's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-17T05:42:45.992423+00:00"
+    },
+    {
+      "id": "d2197f66d23e1253",
+      "source": "simplify",
+      "company": "Airbus",
+      "title": "Data Analyst Intern - Support & Services",
+      "location": "Grand Prairie, TX",
+      "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Grand-Prairie-TX/Short-term-Internship---Support---Services-Data-Analyst_JR10465376",
+      "posted_at": "2026-12-16T00:00:00+00:00",
+      "term": "Winter 2027",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-17T05:42:45.992423+00:00"
+    },
+    {
+      "id": "d33bf8213d37ab39",
+      "source": "simplify",
+      "company": "Anduril",
+      "title": "Software Engineer Intern - Connected Warfare",
+      "location": "Washington, DC",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275839007",
+      "posted_at": "2026-12-16T21:16:08+00:00",
+      "term": "Summer 2027",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-17T05:42:45.992423+00:00"
+    },
+    {
+      "id": "df344e5930fc29cc",
+      "source": "simplify",
+      "company": "Amazon",
+      "title": "NLP Engineer Intern - Artificial General Intelligence",
+      "location": "Boston, MA",
+      "url": "https://amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence",
+      "posted_at": "2026-12-16T23:55:04+00:00",
+      "term": "Summer 2027",
+      "degrees": [
+        "Master's",
+        "PhD"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-17T05:42:45.992423+00:00"
+    },
+    {
+      "id": "4e66e901b34bdbf9",
+      "source": "simplify",
+      "company": "Figure",
+      "title": "Embedded Software Engineer Intern",
+      "location": "San Jose, CA",
+      "url": "https://job-boards.greenhouse.io/figureai/jobs/4736969006",
+      "posted_at": "2026-12-16T23:36:08+00:00",
+      "term": "Summer 2027",
+      "degrees": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-17T05:42:45.992423+00:00"
+    },
+    {
+      "id": "371ef460be9339a8",
+      "source": "simplify",
+      "company": "RLI",
+      "title": "Data Scientist Intern",
+      "location": "Peoria, IL",
+      "url": "https://wd1.myworkdaysite.com/recruiting/rlicorp/RLI_Corp_Careers/job/Peoria-IL/Data-Scientist-Intern---Peoria--IL--Summer-2027-_R1935",
+      "posted_at": "2026-12-16T00:00:00+00:00",
+      "term": "Summer 2027",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-17T05:42:45.992423+00:00"
+    },
+    {
+      "id": "8e195f5692d20c83",
+      "source": "simplify",
+      "company": "TerraPower",
+      "title": "AI Developer Intern",
+      "location": "Bellevue, WA",
+      "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009",
+      "posted_at": "2026-12-16T20:28:41+00:00",
+      "term": "Summer 2027",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-17T05:42:45.992423+00:00"
+    },
+    {
+      "id": "968f847129eedb61",
+      "source": "simplify",
+      "company": "Red Bull",
+      "title": "Data Analytics & CRM Intern - Data Analytics & CRM",
+      "location": "Harrison, NJ",
+      "url": "https://jobs.smartrecruiters.com/RedBull/744000167524309",
+      "posted_at": "2026-12-16T21:16:01+00:00",
+      "term": "Summer 2027",
+      "degrees": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-17T05:42:45.992423+00:00"
+    },
+    {
+      "id": "0b325ed6d8d28752",
+      "source": "simplify",
+      "company": "Royal Bank of Canada",
+      "title": "Summer Markets Data Analyst Intern",
+      "location": "Toronto, ON, Canada",
+      "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Markets-Data-Analyst--4-months-_R-0000195326",
+      "posted_at": "2026-12-16T00:00:00+00:00",
+      "term": "Summer 2027",
+      "degrees": null,
+      "level": "intern",
+      "countries": [
+        "ca"
+      ],
+      "first_seen": "2026-12-17T05:42:45.992423+00:00"
+    },
+    {
+      "id": "c96998659943bae5",
+      "source": "simplify",
+      "company": "Port Authority NY NJ",
+      "title": "Summer Intern - Data Analytics & Business Intelligence",
+      "location": "NYC",
+      "url": "https://jobs.jobvite.com/panynj/job/o8gdBfwW?nl=1&nl=1&fr=false",
+      "posted_at": "2026-12-16T23:27:52+00:00",
+      "term": "Summer 2027",
+      "degrees": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-17T05:42:45.992423+00:00"
+    },
+    {
+      "id": "b807f4c34bccda29",
+      "source": "simplify",
+      "company": "University of Phoenix",
+      "title": "Data Engineer Intern",
+      "location": "Remote in USA",
+      "url": "https://uop.avature.net/careers/JobDetail/26122",
+      "posted_at": "2026-12-17T00:03:45+00:00",
+      "term": "Summer 2027",
+      "degrees": [
+        "Bachelor's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-17T05:42:45.992423+00:00"
+    },
+    {
+      "id": "5e49800a932fbed5",
+      "source": "simplify",
+      "company": "ByteDance",
+      "title": "Research Scientist Intern - LLM Training System as a Service",
+      "location": "San Jose, CA",
+      "url": "https://jobs.bytedance.com/en/position/7629483617265289525/detail",
+      "posted_at": "2026-06-02T22:07:36+00:00",
+      "term": "Winter 2027",
+      "degrees": [
+        "PhD"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-17T05:42:45.992423+00:00"
+    },
+    {
+      "id": "9a583b774c559c27",
+      "source": "simplify",
+      "company": "Smartsheet",
+      "title": "Software Engineer Intern - Create, Onboarding & Learning Team",
+      "location": "Bellevue, WA",
+      "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149",
+      "posted_at": "2026-12-16T23:15:34+00:00",
+      "term": "Summer 2027",
+      "degrees": [
+        "Bachelor's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-17T05:42:45.992423+00:00"
+    },
+    {
+      "id": "aca5ec87558ef591",
+      "source": "simplify",
+      "company": "Tesla",
+      "title": "Software Engineer Intern - Service Engineering Toolbox Team",
+      "location": "Palo Alto, CA",
+      "url": "https://www.tesla.com/careers/search/job/293239",
+      "posted_at": "2026-12-17T02:07:21+00:00",
+      "term": "Summer 2027",
+      "degrees": [
+        "Bachelor's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-17T05:42:45.992423+00:00"
+    },
+    {
+      "id": "9ebc861fec0a9808",
+      "source": "simplify",
+      "company": "Tesla",
+      "title": "Machine Learning Software Engineer Intern - Information Security",
+      "location": "Bellevue, WA",
+      "url": "https://www.tesla.com/careers/search/job/293242",
+      "posted_at": "2026-12-17T02:07:20+00:00",
+      "term": "Summer 2027",
+      "degrees": [
+        "Bachelor's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-17T05:42:45.992423+00:00"
+    },
+    {
+      "id": "b04c57f94dd87395",
+      "source": "simplify",
+      "company": "Applied Materials",
+      "title": "AI/Machine Learning Engineering Intern",
+      "location": "Santa Clara, CA",
+      "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-AI-Machine-Learning-Engineering-Intern--Master-s-PhD--Santa-Clara--CA-_R2635961",
+      "posted_at": "2026-12-16T00:00:00+00:00",
+      "term": "Summer 2027",
+      "degrees": [
+        "Master's",
+        "PhD"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-17T05:42:45.992423+00:00"
+    },
+    {
+      "id": "6ebe461e9521b4d3",
+      "source": "simplify",
+      "company": "NVIDIA",
+      "title": "PhD Research Intern - Agentic Cybersecurity",
+      "location": "Canada; Santa Clara, CA; United States",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Agentic-Cybersecurity---Summer-2027_JR2031797",
+      "posted_at": "2026-12-16T00:00:00+00:00",
+      "term": "Summer 2027",
+      "degrees": [
+        "PhD"
+      ],
+      "level": "intern",
+      "countries": [
+        "ca",
+        "us"
+      ],
+      "first_seen": "2026-12-17T05:42:45.992423+00:00"
+    },
+    {
       "id": "3c8bcadc95243808",
       "source": "simplify-newgrad",
       "company": "BAE Systems",
@@ -20851,24 +21051,6 @@
       "term": null,
       "degrees": [
         "PhD"
-      ],
-      "level": "newgrad",
-      "countries": [
-        "us"
-      ]
-    },
-    {
-      "id": "f650cc422d54e5ad",
-      "source": "simplify-newgrad",
-      "company": "The Home Depot",
-      "title": "Associate Data Scientist",
-      "location": "Atlanta, GA",
-      "url": "https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Associate-Data-Scientist_Req183993",
-      "posted_at": "2026-06-19T01:10:10+00:00",
-      "term": null,
-      "degrees": [
-        "Bachelor's",
-        "Master's"
       ],
       "level": "newgrad",
       "countries": [
@@ -21908,6 +22090,23 @@
       "location": "Boston, MA",
       "url": "https://jobs.lever.co/veeva/52ba79af-1086-457d-b5d2-8e184f111ffd/apply",
       "posted_at": "2026-08-06T22:06:50+00:00",
+      "term": null,
+      "degrees": [
+        "Bachelor's"
+      ],
+      "level": "newgrad",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "6b9c6e7b9e2a2971",
+      "source": "simplify-newgrad",
+      "company": "Litera",
+      "title": "Associate Software Engineer",
+      "location": "Denver, CO",
+      "url": "https://litera.wd12.myworkdayjobs.com/Litera_Careers/job/Denver-CO/Associate-Software-Engineer_R-501347",
+      "posted_at": "2026-08-06T00:00:00+00:00",
       "term": null,
       "degrees": [
         "Bachelor's"
@@ -25112,24 +25311,6 @@
       "first_seen": "2026-11-22T09:44:51.974529+00:00"
     },
     {
-      "id": "807a2171bfaf8d97",
-      "source": "simplify-newgrad",
-      "company": "True Anomaly",
-      "title": "Software Engineer 1 New Grad - Full Stack",
-      "location": "Long Beach, CA; Denver, CO",
-      "url": "https://job-boards.greenhouse.io/trueanomalyinc/jobs/5092069007",
-      "posted_at": "2026-08-26T00:19:51+00:00",
-      "term": null,
-      "degrees": [
-        "Bachelor's"
-      ],
-      "level": "newgrad",
-      "countries": [
-        "us"
-      ],
-      "first_seen": "2026-11-22T23:36:21.391980+00:00"
-    },
-    {
       "id": "f37a163c27a2c0b0",
       "source": "simplify-newgrad",
       "company": "DraftKings",
@@ -25367,6 +25548,23 @@
         "us"
       ],
       "first_seen": "2026-12-01T06:45:45.588263+00:00"
+    },
+    {
+      "id": "fc9b127deecf85de",
+      "source": "simplify-newgrad",
+      "company": "Marvell",
+      "title": "Software/Firmware Engineer \u2013 Early Career",
+      "location": "Santa Clara, CA",
+      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933-2",
+      "posted_at": "2026-11-30T00:00:00+00:00",
+      "term": null,
+      "degrees": [
+        "Bachelor's"
+      ],
+      "level": "newgrad",
+      "countries": [
+        "us"
+      ]
     },
     {
       "id": "ba26606e45c3833e",
@@ -25681,24 +25879,6 @@
       "first_seen": "2026-12-05T00:54:49.778785+00:00"
     },
     {
-      "id": "77b2c6e1a4fa7393",
-      "source": "simplify-newgrad",
-      "company": "General Motors",
-      "title": "Software Engineer AV HIL Platform and Services \u2013 Early Career",
-      "location": "Sunnyvale, CA",
-      "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139",
-      "posted_at": "2026-12-04T00:00:00+00:00",
-      "term": null,
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ],
-      "level": "newgrad",
-      "countries": [
-        "us"
-      ]
-    },
-    {
       "id": "b7da82619607a8f5",
       "source": "simplify-newgrad",
       "company": "Western Governors University",
@@ -25783,22 +25963,6 @@
       "degrees": [
         "Bachelor's"
       ],
-      "level": "newgrad",
-      "countries": [
-        "us"
-      ],
-      "first_seen": "2026-12-08T05:00:12.597523+00:00"
-    },
-    {
-      "id": "38b0bba18a2d23c7",
-      "source": "simplify-newgrad",
-      "company": "DHI Group",
-      "title": "Associate Software Engineer",
-      "location": "Des Moines, IA; Remote in USA; Denver, CO",
-      "url": "https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003",
-      "posted_at": "2026-12-07T23:44:25+00:00",
-      "term": null,
-      "degrees": null,
       "level": "newgrad",
       "countries": [
         "us"
@@ -26729,6 +26893,76 @@
         "us"
       ],
       "first_seen": "2026-12-16T15:20:32.925967+00:00"
+    },
+    {
+      "id": "bba61c6d1cf9852e",
+      "source": "simplify-newgrad",
+      "company": "Red Hawk Technologies",
+      "title": "AI Engineer Entry Level",
+      "location": "Remote in USA",
+      "url": "https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level",
+      "posted_at": "2026-12-16T23:21:45+00:00",
+      "term": null,
+      "degrees": null,
+      "level": "newgrad",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-17T05:42:45.992423+00:00"
+    },
+    {
+      "id": "11be71205113e295",
+      "source": "simplify-newgrad",
+      "company": "Capgemini",
+      "title": "Associate Data Analyst - Business & Data Analyst - PowerBI / Microsoft Fabric",
+      "location": "Vancouver, BC, Canada",
+      "url": "https://careers.capgemini.com/job/Vancouver-Associate-Data-Analyst-BC/1467025933/?ats=successfactors",
+      "posted_at": "2026-12-16T23:06:04+00:00",
+      "term": null,
+      "degrees": null,
+      "level": "newgrad",
+      "countries": [
+        "ca"
+      ],
+      "first_seen": "2026-12-17T05:42:45.992423+00:00"
+    },
+    {
+      "id": "ac5e3aafcdf5bf91",
+      "source": "simplify-newgrad",
+      "company": "Northrop Grumman",
+      "title": "Associate Software Engineer/Software Engineer",
+      "location": "Manhattan Beach, CA",
+      "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/Associate-Software-Engineer-Software-Engineer---Manhattan-Beach-CA--AHT-_R10264670",
+      "posted_at": "2026-12-16T00:00:00+00:00",
+      "term": null,
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "level": "newgrad",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-17T05:42:45.992423+00:00"
+    },
+    {
+      "id": "30bf8c0cf9676c23",
+      "source": "simplify-newgrad",
+      "company": "Northrop Grumman",
+      "title": "Associate Software Engineer/Software Engineer",
+      "location": "Manhattan Beach, CA",
+      "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/Associate-Software-Engineer-Software-Engineer---Manhattan-Beach-CA--AHT-_R10264666",
+      "posted_at": "2026-12-16T00:00:00+00:00",
+      "term": null,
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "level": "newgrad",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-17T05:42:45.992423+00:00"
     }
   ]
 }
