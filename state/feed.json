@@ -1,50 +1,51 @@
 {
-  "generated_at": "2026-12-17T12:54:17.218151+00:00",
-  "open_count": 1567,
-  "new_count": 36,
+  "generated_at": "2026-12-17T19:00:26.695201+00:00",
+  "open_count": 1580,
+  "new_count": 11,
   "tier": "full",
   "jobs": [
     {
-      "id": "68616599ace9c88b",
+      "id": "b5017830a8fa5ef0",
       "source": "workday",
-      "company": "Royal Bank of Canada (Global)",
-      "title": "2027 Summer - CDO, Reference Data Analyst Intern (4 Months)",
-      "location": "HALIFAX, Nova Scotia, Canada",
-      "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/HALIFAX-Nova-Scotia-Canada/XMLNAME-2027-Summer---CDO--Reference-Data-Analyst-Intern--4-Months-_R-0000194994",
+      "company": "CIBC (Campus)",
+      "title": "2027 Summer Intern - Software Engineering",
+      "location": "Chicago, IL",
+      "url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Software-Engineering_2618322",
       "posted_at": null,
       "term": null,
       "level": "intern",
       "countries": [
-        "ca"
+        "us"
       ]
     },
     {
-      "id": "6f5c6d5978317fb8",
+      "id": "e79d4366e9aeb7de",
       "source": "workday",
-      "company": "Royal Bank of Canada (Global)",
-      "title": "2027 Summer Student Opportunities Technology & Operations - Cyber Security Analyst, 8-12 Months",
-      "location": "TORONTO, Ontario, Canada",
-      "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Cyber-Security-Analyst--8-12-Months_R-0000194771-1",
+      "company": "CIBC (Campus)",
+      "title": "2027 Summer Intern  Data Science and Reporting",
+      "location": "Chicago, IL",
+      "url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-Summer-Intern--Data-Science-and-Reporting_2620124",
       "posted_at": null,
       "term": null,
       "level": "intern",
       "countries": [
-        "ca"
+        "us"
       ]
     },
     {
-      "id": "ac364523c847039f",
+      "id": "b72a336dac787a68",
       "source": "workday",
-      "company": "Royal Bank of Canada (Global)",
-      "title": "2027 Summer - CLAO, Data Analyst Intern (8 Months)",
-      "location": "TORONTO, Ontario, Canada",
-      "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CLAO--Data-Analyst-Intern--8-Months-_R-0000195050",
+      "company": "TD Bank",
+      "title": "Associate Software Engineer - Software Asset Management",
+      "location": "Toronto, Ontario",
+      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Associate-Software-Engineer---Software-Asset-Management_R_1517154",
       "posted_at": null,
       "term": null,
-      "level": "intern",
+      "level": "newgrad",
       "countries": [
         "ca"
-      ]
+      ],
+      "first_seen": "2026-12-17T19:00:26.691050+00:00"
     },
     {
       "id": "cbd8111076986ef7",
@@ -185,6 +186,62 @@
       "first_seen": "2026-11-19T18:38:02.707087+00:00"
     },
     {
+      "id": "3b0ace1542221915",
+      "source": "workday",
+      "company": "Ciena",
+      "title": "Embedded Software Engineer - New Grad",
+      "location": "Ottawa",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R032090-1",
+      "posted_at": null,
+      "term": null,
+      "level": "newgrad",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
+      "id": "68a2dd398e2089ef",
+      "source": "workday",
+      "company": "Ciena",
+      "title": "Embedded Software Developer - New Grad",
+      "location": "Ottawa",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147",
+      "posted_at": null,
+      "term": null,
+      "level": "newgrad",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
+      "id": "4ee735d714e74a95",
+      "source": "workday",
+      "company": "Ciena",
+      "title": "Embedded Software Engineer - New Grad",
+      "location": "Ottawa",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R032175",
+      "posted_at": null,
+      "term": null,
+      "level": "newgrad",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
+      "id": "fad8c521fbe8cd61",
+      "source": "workday",
+      "company": "Ciena",
+      "title": "Routing/IP Software Engineer  - New Grad",
+      "location": "Ottawa",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Routing-IP-Software-Engineer----New-Grad_R032006",
+      "posted_at": null,
+      "term": null,
+      "level": "newgrad",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
       "id": "85085bd7043a3bc4",
       "source": "lever",
       "company": "ShyftLabs",
@@ -316,6 +373,21 @@
       "countries": [
         "ca"
       ]
+    },
+    {
+      "id": "628950e899410ecb",
+      "source": "workday",
+      "company": "Motorola Solutions",
+      "title": "Android Platform Software Engineering Intern - Summer 2027",
+      "location": "Plantation, FL, More...",
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R68365",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-17T19:00:26.691050+00:00"
     },
     {
       "id": "82678dd7b8c15146",
@@ -581,18 +653,32 @@
       ]
     },
     {
-      "id": "266480d0e9f61596",
+      "id": "4b418cc4324dbe40",
+      "source": "workday",
+      "company": "Cadence (University)",
+      "title": "Software Engineering Intern - Circuit Simulation infrastructure",
+      "location": "SAN JOSE",
+      "url": "https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/SAN-JOSE/Software-Engineering-Intern---Circuit-Simulation-infrastructure_R57254",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "cbeba5a4911f3345",
       "source": "greenhouse",
       "company": "Stripe",
       "title": "Data Analyst, Intern",
-      "location": "New York, Seattle, South San Francisco HQ",
-      "url": "https://stripe.com/jobs/search?gh_jid=8194291",
-      "posted_at": "2026-10-01T11:05:29-04:00",
+      "location": "Toronto",
+      "url": "https://stripe.com/jobs/search?gh_jid=8194287",
+      "posted_at": "2026-10-01T11:05:36-04:00",
       "term": null,
       "description": "Who we are About Stripe Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and cheaper for any business to start and scale. More than 10 million businesses build on Stripe, spanning the economic frontier\u2014from solo founders to established enterprises\u2014united by a practical focus on growth. The most ambitious companies in the world use Stripe as core infrastructure to grow faster. They process trillions of dollars a year on Stripe, equivalent to around 1.6% of global GDP. While economic growth makes everyone better off, open markets also enable greater variety. When any business can easily serve a global customer base, the quality and diversity of products in the world increase, and craft and creativity are unleashed into the smallest niches. Our own growth is wholly contingent on the success of the businesses building on Stripe. We therefore invest back into our technology at an unusual rate. We make upgrades to our products every single day to deliver compounding gains to our customers. We maintain some of the most reliable APIs on the internet. We build entirely new pieces of financial infrastructure to enable new ideas. And our significant advances in risk and fraud infrastructure over many years are making the internet economy safer and more accessible. Though people at Stripe don\u2019t tend to take themselves seriously, Stripe is a fairly serious place: our customers are depending on us for their livelihoods. We admire ambition, intensity, curiosity, humility, and rigor. The most effective people become knowledgeable about many domains besides their own. Any company is an applied exercise in understanding some aspect of society or the market. In working with so many (especially the new and innovative ones), we think that Stripe is one of the very best places to learn about how the world works. &nbsp; About the team Data Science at Stripe is a vibrant community where data analysts and data scientists learn and grow together. You'll work with some of the most fundamental data at Stripe, and use that data to help drive company-wide initiatives. We have a variety of Data Analytics roles and teams across Stripe and will seek to align you to the most relevant team based on your background. &nbsp; What you\u2019ll do As an intern at Stripe you\u2019ll work on projects across our stack that directly impact the way millions of businesses operate. You\u2019ll own problems end to end with the support of your manager and teammates. It\u2019s an opportunity to work alongside some of the most creative and technically rigorous data analysts and scientists in the industry. You'll partner deeply with teams across Stripe to ensure that our users, our products, and our business have the models, data products, and insights needed to make decisions and grow responsibly. You'll work closely with partners to extract insights from the rich and complex data at Stripe. You'll build metrics, scalable data pipelines, dashboards, and reports to inform and run the business. You'll deliver actionable business recommendations through analyses and data storytelling. Our internship program is competitive and the expectations are high. &nbsp; Responsibilities Analyze data and running experiments to drive impact Ensure that our users, our products, and our business have the models, data products, and insights needed to make decisions and grow responsibly Create metrics, reports, and dashboards to inform and run the business Extend Stripe\u2019s metrics semantic layer Build new data assets and improve existing data assets to support decision-making, products, and business processes Assess the impact of decisions, product launches, and product improvements using business analytics and A/B testing Learn quickly by asking great questions, finding how to work with your mentor and teammates effectively, and communicating the status of your work clearly Present your work to the Data Science team, partner teams, and fellow interns &nbsp; Who you are Ambitious builder: You\u2019re energized by building solutions without clear precedent and solving problems with far-reaching consequences. Successful Stripes are deeply curious, and prefer the joy of discovery to the comfort of certainty. Rigorous thinker: You appreciate that things worth doing are rarely simple. You enjoy working on problems that have never been tackled before. Adaptable problem solver: You adapt quickly and treat obstacles as opportunities. At Stripe we embrace kindness while encouraging Stripes to take measured risks and act boldly, even in the absence of consensus. &nbsp; Minimum requirements Enrolled in a quantitative Bachelor\u2019s or Master's degree program (e.g. Data Analytics, Statistics, Economics, Mathematics, etc.) with the expectation of graduating in December 2027 or spring/summer 2028 Experience with SQL Proficiency with AI tools to accelerate model development, analysis, and coding Experience communicating and collaborating with multidisciplinary stakeholders in a team environment &nbsp; Preferred qualifications Experience writing and debugging data pipelines Demonstrated ability to evaluate and receive feedback from mentors, peers, and stakeholders via experience from previous internships or other multi-person projects Ability to learn new systems and form an understanding of those systems, through independent research and working with a mentor and subject matter experts",
       "level": "intern",
       "countries": [
-        "us"
+        "ca"
       ]
     },
     {
@@ -605,21 +691,6 @@
       "posted_at": "2023-08-17T17:41:34-04:00",
       "term": null,
       "description": "(P-972) At Databricks, we are passionate about helping data teams solve the world's toughest problems \u2014 from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure platform so our customers can use deep data insights to improve their business. As a Data Science Intern, you will join the Data team of data scientists and engineers to turn Databricks business and operations data into insights for product design, strategies for customer acquisition/retention, and optimizations to engineering system efficiency/stability/performance. The Data team also functions as an internal \"customer\" that dogfoods the Databricks platform and drives product improvements. We are hiring for the Mountain View &amp; San Francisco offices. We will discuss more with you as you move through the process! The Impact You Will Have Work with the Data team and internal stakeholders (Product, Customer Success, Engineering, Sales, Marketing and Finance) to use data to solve problems Apply your expertise in data science methodologies such as causal inference modeling and recommender systems to real data to deliver insights and/or deploy algorithms to the Databricks platform Manage your own project end-to-end from data exploration to presenting insights to stakeholders&nbsp; and/or deployment an algorithm in a product environment What We Look For You will graduate in fall 2027 or spring 2028 with a Master's or PhD degree in a quantitative field (e.g., Statistics, Math, Computer Science, Physics, Economics, Operational Research or Engineering) Proven ability to work with data in SQL and Python Experience with multiple statistical data analysis and machine learning methods such as generalized linear regression, regression and classification trees, unsupervised learning methods, causal inference, stochastic processes, time series forecasting You are excited to solve ambiguous problems with a collaborative team &nbsp; Pay Range Transparency Databricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected salary range for non-commissionable roles or on-target earnings for commissionable roles.&nbsp; Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipates utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding which range your location is in visit our page here . &nbsp; SF Bay Area Hourly Rate $54 &mdash; $60 USD About Databricks Databricks is the Data and AI company. More than 20,000 organizations worldwide \u2014 including adidas, AT&amp;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 \u2014 rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on LinkedIn , X , YouTube , and Instagram . Benefits At Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click here . Our Commitment to Diversity and Inclusion At Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and other protected characteristics. Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's discretion whether to apply for a U.S. government license for such positions, and Employer may decline to proceed with an applicant on this basis alone.",
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
-      "id": "81e3f8381890ee78",
-      "source": "greenhouse",
-      "company": "Datadog",
-      "title": "Research Science Intern (PhD)",
-      "location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
-      "url": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657",
-      "posted_at": "2026-09-15T13:30:59-04:00",
-      "term": null,
-      "description": "Datadog AI Research \u2014 Scholars Program with Carnegie Mellon University Datadog AI Research (DAIR) is partnering with Carnegie Mellon University to support a small number of PhD students working on open research problems grounded by ongoing efforts at Datadog/DAIR.&nbsp; You will frame a problem, run your own experiments, and write up what you find, with compute and data at a scale most academic labs cannot provide.&nbsp; You will collaborate with colleagues working on the same questions. &nbsp; The Lab And The Research: DAIR is an industrial research lab motivated by practical challenges in observability and software operation: detecting and diagnosing failures, understanding complex production environments, and helping engineers operate software more effectively. The lab focuses on creating specialized foundation models, post-training and evaluating AI agents, and building frontier-scale machine learning systems. By combining fundamental research with Datadog's large-scale, real-world data and infrastructure, the lab develops new AI capabilities and translates them into practical systems with meaningful impact. Internship projects are shaped with your DAIR mentor and your CMU faculty advisor. You do not need prior experience with observability, monitoring, or infrastructure. &nbsp; What You'll Do: Own a research project end to end: framing the question, running the experiments, writing it up Work directly with a DAIR mentor engaged in the same problem, and stay connected to your advisor and lab Publish, and use the work toward your dissertation See research reach production, when it works &nbsp; Who You Are: Currently enrolled in a PhD program at Carnegie Mellon in machine learning, computer science, statistics, or a related field Depth in at least one area relevant to the research above Comfort running real experiments \u2014 training models, working with GPUs, reading and reimplementing recent papers Evidence you can do research: conference or workshop papers, preprints, open-source contributions, or a lab project you can discuss in depth Research taste. You can explain why a problem matters and what would change if it were solved. Honest empiricism. You report the ablation that didn't work. Support from your faculty advisor. &nbsp; Not Required: A long publication record. How you think matters more than how much you've published. Observability, monitoring, or SRE background. A perfect match to the areas above. &nbsp; Datadog values people from all walks of life. We know not everyone will meet all the above qualifications on day one. That\u2019s okay. If you\u2019re passionate about technology and want to grow your experience, we encourage you to apply. &nbsp; This job is available in various departments within our company; to conform to US export control regulations, some of these roles may require candidates to be eligible for any required authorizations from the US government. &nbsp; If possible, please apply using your personal email address instead of your university email address. &nbsp; Students can sign up for a free Datadog Pro account to learn more about our platform and products. #LI-Hybrid Datadog offers a competitive salary for this role and may include additional compensation elements. Actual compensation is based on factors such as the candidate's skills, qualifications, and experience. In addition, Datadog offers a wide range of best in class, comprehensive and inclusive employee benefits for this role including healthcare, paid time off, and benefits related to traveling and relocation, if eligible.&nbsp; The reasonably estimated yearly salary for this role at Datadog is: $110,000 &mdash; $140,000 USD About Datadog:&nbsp; Datadog is the leading observability and security platform for the AI era, providing businesses with unified visibility across the technology stack to manage complexity at scale. It brings applications, infrastructure, data, models, and security into one place, using AI to detect and resolve issues before they impact customers. Trusted globally by Fortune 500 companies and high-growth AI leaders, Datadog enables businesses to move faster with clarity and confidence. Learn more about #DatadogLife on Instagram , LinkedIn, and Datadog Learning Center. Equal Opportunity at Datadog: Datadog is proud to offer equal employment opportunity to everyone regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity, veteran status, and other characteristics protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. Here are our Candidate Legal Notices for your reference.&nbsp; Datadog endeavors to make our Careers Page accessible to all users. If you would like to contact us regarding the accessibility of our website or need assistance completing the application process, please complete this form . This form is for accommodation requests only and cannot be used to inquire about the status of applications.&nbsp; Privacy and AI Guidelines: Any information you submit to Datadog as part of your application will be processed in accordance with Datadog\u2019s&nbsp; Applicant and Candidate Privacy Notice . For information on our AI policy, please visit Interviewing at Datadog AI Guidelines .",
       "level": "intern",
       "countries": [
         "us"
@@ -640,6 +711,21 @@
         "us"
       ],
       "first_seen": "2026-12-01T03:03:30.215080+00:00"
+    },
+    {
+      "id": "81e3f8381890ee78",
+      "source": "greenhouse",
+      "company": "Datadog",
+      "title": "Research Science Intern (PhD)",
+      "location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
+      "url": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657",
+      "posted_at": "2026-09-15T13:30:59-04:00",
+      "term": null,
+      "description": "Datadog AI Research \u2014 Scholars Program with Carnegie Mellon University Datadog AI Research (DAIR) is partnering with Carnegie Mellon University to support a small number of PhD students working on open research problems grounded by ongoing efforts at Datadog/DAIR.&nbsp; You will frame a problem, run your own experiments, and write up what you find, with compute and data at a scale most academic labs cannot provide.&nbsp; You will collaborate with colleagues working on the same questions. &nbsp; The Lab And The Research: DAIR is an industrial research lab motivated by practical challenges in observability and software operation: detecting and diagnosing failures, understanding complex production environments, and helping engineers operate software more effectively. The lab focuses on creating specialized foundation models, post-training and evaluating AI agents, and building frontier-scale machine learning systems. By combining fundamental research with Datadog's large-scale, real-world data and infrastructure, the lab develops new AI capabilities and translates them into practical systems with meaningful impact. Internship projects are shaped with your DAIR mentor and your CMU faculty advisor. You do not need prior experience with observability, monitoring, or infrastructure. &nbsp; What You'll Do: Own a research project end to end: framing the question, running the experiments, writing it up Work directly with a DAIR mentor engaged in the same problem, and stay connected to your advisor and lab Publish, and use the work toward your dissertation See research reach production, when it works &nbsp; Who You Are: Currently enrolled in a PhD program at Carnegie Mellon in machine learning, computer science, statistics, or a related field Depth in at least one area relevant to the research above Comfort running real experiments \u2014 training models, working with GPUs, reading and reimplementing recent papers Evidence you can do research: conference or workshop papers, preprints, open-source contributions, or a lab project you can discuss in depth Research taste. You can explain why a problem matters and what would change if it were solved. Honest empiricism. You report the ablation that didn't work. Support from your faculty advisor. &nbsp; Not Required: A long publication record. How you think matters more than how much you've published. Observability, monitoring, or SRE background. A perfect match to the areas above. &nbsp; Datadog values people from all walks of life. We know not everyone will meet all the above qualifications on day one. That\u2019s okay. If you\u2019re passionate about technology and want to grow your experience, we encourage you to apply. &nbsp; This job is available in various departments within our company; to conform to US export control regulations, some of these roles may require candidates to be eligible for any required authorizations from the US government. &nbsp; If possible, please apply using your personal email address instead of your university email address. &nbsp; Students can sign up for a free Datadog Pro account to learn more about our platform and products. #LI-Hybrid Datadog offers a competitive salary for this role and may include additional compensation elements. Actual compensation is based on factors such as the candidate's skills, qualifications, and experience. In addition, Datadog offers a wide range of best in class, comprehensive and inclusive employee benefits for this role including healthcare, paid time off, and benefits related to traveling and relocation, if eligible.&nbsp; The reasonably estimated yearly salary for this role at Datadog is: $110,000 &mdash; $140,000 USD About Datadog:&nbsp; Datadog is the leading observability and security platform for the AI era, providing businesses with unified visibility across the technology stack to manage complexity at scale. It brings applications, infrastructure, data, models, and security into one place, using AI to detect and resolve issues before they impact customers. Trusted globally by Fortune 500 companies and high-growth AI leaders, Datadog enables businesses to move faster with clarity and confidence. Learn more about #DatadogLife on Instagram , LinkedIn, and Datadog Learning Center. Equal Opportunity at Datadog: Datadog is proud to offer equal employment opportunity to everyone regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity, veteran status, and other characteristics protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. Here are our Candidate Legal Notices for your reference.&nbsp; Datadog endeavors to make our Careers Page accessible to all users. If you would like to contact us regarding the accessibility of our website or need assistance completing the application process, please complete this form . This form is for accommodation requests only and cannot be used to inquire about the status of applications.&nbsp; Privacy and AI Guidelines: Any information you submit to Datadog as part of your application will be processed in accordance with Datadog\u2019s&nbsp; Applicant and Candidate Privacy Notice . For information on our AI policy, please visit Interviewing at Datadog AI Guidelines .",
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
     },
     {
       "id": "17fc78fb1fa7c12d",
@@ -744,6 +830,90 @@
       "level": "intern",
       "countries": [
         "ca"
+      ]
+    },
+    {
+      "id": "585b532e6b3b0103",
+      "source": "workday",
+      "company": "Samsung",
+      "title": "Data Engineer Intern",
+      "location": "6555 Excellence Way, Plano, TX, USA",
+      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Data-Engineer-Intern_R122374",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "e9fe651ad1c7f1a5",
+      "source": "workday",
+      "company": "Samsung",
+      "title": "Software Development Engineer - Intern",
+      "location": "645 Clyde Avenue, Mountain View, CA, USA",
+      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/645-Clyde-Avenue-Mountain-View-CA-USA/Software-Development-Engineer---Intern_R122018",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "9fb5926249872867",
+      "source": "workday",
+      "company": "Samsung",
+      "title": "Business Intelligence & Data Analytics Intern",
+      "location": "6625 Excellence Way, Plano, TX, USA",
+      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Business-Intelligence---Data-Analytics-Intern_R121949",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "21cf3a6bb005b97a",
+      "source": "workday",
+      "company": "Samsung",
+      "title": "eCom Fulfillment Final Mile Intern",
+      "location": "6625 Excellence Way, Plano, TX, USA",
+      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/eCom-Fulfillment-Final-Mile-Intern_R121972",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "3b41b8c2b71f4598",
+      "source": "workday",
+      "company": "Samsung",
+      "title": "Business Operations & Data Analytics Intern",
+      "location": "6555 Excellence Way, Plano, TX, USA",
+      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Business-Operations---Data-Analytics-Intern_R122135",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "cde20c1f5a829a5c",
+      "source": "workday",
+      "company": "Samsung",
+      "title": "ePro AI  Business & Data Analyst Intern",
+      "location": "6625 Excellence Way, Plano, TX, USA",
+      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/ePro-Business---Data-Analyst-Intern_R121996",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
       ]
     },
     {
@@ -991,6 +1161,21 @@
       "first_seen": "2026-12-11T01:29:06.350658+00:00"
     },
     {
+      "id": "a50e68bbe93733d3",
+      "source": "greenhouse",
+      "company": "Samsara",
+      "title": "Software Engineer II",
+      "location": "Remote - US",
+      "url": "https://www.samsara.com/company/careers/roles/8223645?gh_jid=8223645",
+      "posted_at": "2026-10-02T13:38:10-04:00",
+      "term": null,
+      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations\u2122 Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing \u2014 and we are excited to help digitally transform their operations at scale. Working at Samsara means you\u2019ll help define the future of physical operations and be on a team that\u2019s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you\u2019ll have the autonomy and support to make an impact as we build for the long term. Software Engineer II Samsara's Mission Improve the safety, efficiency, and sustainability of the operations that power the global economy. Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations\u2122 Cloud, a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing, and we are excited to help digitally transform their operations at scale. Working at Samsara means you'll help define the future of physical operations and be on a team that's shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you'll have the autonomy and support to make an impact as we build for the long term. About the role: The Safety Engineering - Triage &amp; Insights Team owns and builds the systems and customer-facing products across web, mobile, and API surfaces that help fleets identify unsafe driving behaviors and recognize positive driving habits. We ingest sensor and media data, detect risky behaviors, and serve as the source of truth for safety events, from automations and the safety inbox to reports, safety scores, and driver coaching. We are building the next generation of safety products to be AI-native. Our team is developing LLM-powered workflows, agentic systems, and conversational experiences that help customers move from manual incident review and reactive coaching toward proactive, intelligent, and self-serve safety operations. That includes AI-driven driver experiences that go beyond static reports into live, two-way interaction, and agent-assisted tools that let safety managers shape the way they triage and act on their data. As a Software Engineer II on this team, you will own customer-facing features from concept to production. You will partner closely with Product, Design, and ML and AI engineering teams to evolve our products, refine workflows based on customer input, and deliver scalable, AI-powered solutions that make the world's operations safer, smarter, and more efficient. This is a remote position open to candidates residing in the US and Canada. You should apply if: You want to impact the industries that run our world: The software, firmware, and hardware you build will result in real-world impact, helping to keep the lights on, get food into grocery stores, and most importantly, ensure workers return home safely. You want to build for scale: With over 2.3 million IoT devices deployed to our global customers, you will work on a range of new and mature technologies driving scalable innovation for customers across industries driving the world's physical operations. You are a life-long learner: We have ambitious goals. Every Samsarian has a growth mindset as we work with a wide range of technologies, challenges, and customers that push us to learn on the go. You believe customers are more than a number: Samsara engineers enjoy a rare closeness to the end user, and you will have the opportunity to participate in customer interviews, collaborate with customer success and product managers, and use metrics to ensure our work is translating into better customer outcomes. You are a team player: Working on our Samsara Engineering teams requires a mix of independent effort and collaboration. Motivated by our mission, we're all racing toward our connected operations vision, and we intend to win together. In this role, you will: Own customer-facing features and platform capabilities end to end, from design and implementation through rollout and follow-through in production, including taking AI prototypes to production at scale. Architect, build, test, and deliver full-stack products across reliable services, APIs, and web and mobile experiences, using technologies such as Golang, GraphQL, TypeScript, React, React Native, and MySQL. Previous experience with these technologies is not required. Build AI-native product experiences: integrate LLMs into safety workflows, develop agent tooling and retrieval-augmented generation (RAG), and design the interactions between AI agents and the product UI. Design and run evaluations and build human-in-the-loop feedback loops that continuously improve the accuracy, precision, and reliability of the insights we deliver. Use AI coding tools and agents in your own workflow to plan, build, and ship faster, and help shape how our team develops software in an AI-assisted world. Make thoughtful technical tradeoffs across speed, maintainability, scalability, cost, and customer impact",
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
       "id": "959c0af4cdca927a",
       "source": "greenhouse",
       "company": "Samsara",
@@ -1005,21 +1190,6 @@
         "ca"
       ],
       "first_seen": "2026-11-24T02:13:56.227676+00:00"
-    },
-    {
-      "id": "a50e68bbe93733d3",
-      "source": "greenhouse",
-      "company": "Samsara",
-      "title": "Software Engineer II",
-      "location": "Remote - US",
-      "url": "https://www.samsara.com/company/careers/roles/8223645?gh_jid=8223645",
-      "posted_at": "2026-10-02T13:38:10-04:00",
-      "term": null,
-      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations\u2122 Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing \u2014 and we are excited to help digitally transform their operations at scale. Working at Samsara means you\u2019ll help define the future of physical operations and be on a team that\u2019s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you\u2019ll have the autonomy and support to make an impact as we build for the long term. Software Engineer II Samsara's Mission Improve the safety, efficiency, and sustainability of the operations that power the global economy. Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations\u2122 Cloud, a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing, and we are excited to help digitally transform their operations at scale. Working at Samsara means you'll help define the future of physical operations and be on a team that's shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you'll have the autonomy and support to make an impact as we build for the long term. About the role: The Safety Engineering - Triage &amp; Insights Team owns and builds the systems and customer-facing products across web, mobile, and API surfaces that help fleets identify unsafe driving behaviors and recognize positive driving habits. We ingest sensor and media data, detect risky behaviors, and serve as the source of truth for safety events, from automations and the safety inbox to reports, safety scores, and driver coaching. We are building the next generation of safety products to be AI-native. Our team is developing LLM-powered workflows, agentic systems, and conversational experiences that help customers move from manual incident review and reactive coaching toward proactive, intelligent, and self-serve safety operations. That includes AI-driven driver experiences that go beyond static reports into live, two-way interaction, and agent-assisted tools that let safety managers shape the way they triage and act on their data. As a Software Engineer II on this team, you will own customer-facing features from concept to production. You will partner closely with Product, Design, and ML and AI engineering teams to evolve our products, refine workflows based on customer input, and deliver scalable, AI-powered solutions that make the world's operations safer, smarter, and more efficient. This is a remote position open to candidates residing in the US and Canada. You should apply if: You want to impact the industries that run our world: The software, firmware, and hardware you build will result in real-world impact, helping to keep the lights on, get food into grocery stores, and most importantly, ensure workers return home safely. You want to build for scale: With over 2.3 million IoT devices deployed to our global customers, you will work on a range of new and mature technologies driving scalable innovation for customers across industries driving the world's physical operations. You are a life-long learner: We have ambitious goals. Every Samsarian has a growth mindset as we work with a wide range of technologies, challenges, and customers that push us to learn on the go. You believe customers are more than a number: Samsara engineers enjoy a rare closeness to the end user, and you will have the opportunity to participate in customer interviews, collaborate with customer success and product managers, and use metrics to ensure our work is translating into better customer outcomes. You are a team player: Working on our Samsara Engineering teams requires a mix of independent effort and collaboration. Motivated by our mission, we're all racing toward our connected operations vision, and we intend to win together. In this role, you will: Own customer-facing features and platform capabilities end to end, from design and implementation through rollout and follow-through in production, including taking AI prototypes to production at scale. Architect, build, test, and deliver full-stack products across reliable services, APIs, and web and mobile experiences, using technologies such as Golang, GraphQL, TypeScript, React, React Native, and MySQL. Previous experience with these technologies is not required. Build AI-native product experiences: integrate LLMs into safety workflows, develop agent tooling and retrieval-augmented generation (RAG), and design the interactions between AI agents and the product UI. Design and run evaluations and build human-in-the-loop feedback loops that continuously improve the accuracy, precision, and reliability of the insights we deliver. Use AI coding tools and agents in your own workflow to plan, build, and ship faster, and help shape how our team develops software in an AI-assisted world. Make thoughtful technical tradeoffs across speed, maintainability, scalability, cost, and customer impact",
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
     },
     {
       "id": "371590f9f4ee5171",
@@ -1315,21 +1485,6 @@
       ]
     },
     {
-      "id": "5b454c67e3a2c4ef",
-      "source": "greenhouse",
-      "company": "Affirm",
-      "title": "Software Engineer II, Fullstack (Capital Orchestration)",
-      "location": "Remote Canada",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/7749753003",
-      "posted_at": "2026-06-02T17:43:02-04:00",
-      "term": null,
-      "description": "At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. Affirm is reinventing credit to make it more honest and friendly, giving consumers the flexibility to buy now and pay later without any hidden fees or compounding interest. We are looking for a passionate engineer to join our Capital Orchestration team, which is responsible for providing liquidity to Affirm by enabling the sale and collateralization of Affirm loan assets. To achieve this, our team develops a robust and extensible platform for on-demand transactions with low operational risk that scales to billions of dollars of collateral movement each month. In simpler terms, we help ensure Affirm has enough money to originate loans, pay merchants, and continue to grow. What You'll Do Affirm-wide: With the support of your team\u2019s tech lead and manager, you will break down larger projects into individual tasks, deliver them in multiple phases, and collaborate with others to ensure timely delivery of your work. You will support your peers and stakeholders in the product development lifecycle by collaborating with product management, design &amp; analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs. You will support the operations and availability of your team\u2019s artifacts by creating and monitoring metrics, escalating when needed, and supporting \u201ckeep the lights on\u201d &amp; on-call efforts. You will contribute to a sense of community on your team by engaging in growth and development activities such as participation in the interview process. &nbsp; Team-specific: Build a foundational platform enabling us to reconcile each transaction across systems, partners, and cash movements. Build and integrate data pipelines from a variety of products and systems. Build intuitive and thoughtful user experiences to streamline the workflows of our business counterparts. Develop a deep understanding of the capital systems which power and fund Affirm. Partner with engineers on the team to help improve designs, code quality, and testing. Collaborate with product managers and business counterparts to design best-in-class systems and processes. Partner with other engineering teams who provide infrastructure, build financial products, and perform financial transactions at Affirm. What We Look For Affirm-wide: You have a total of 1.5+ years of experience as a software engineer. You have mastered taking a simple problem or business scenario into a solution that interacts with multiple software components, and executing on it by writing clear, easily understood, well tested and extensible code. You are comfortable navigating a large code base, debugging others' code, and providing feedback to other engineers through code reviews. Your experience demonstrates that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your stakeholders. You have strong verbal and written communication skills that support effective collaboration with our global engineering team. This position requires either equivalent practical experience or a Bachelor\u2019s degree in a related field. &nbsp; Team-specific: Someone who is proactive, organized, curious, and a self-starter. Fluency in full stack web development, back end development, event processing, or batch processing. Experience in designing, building, launching, and maintaining products at scale. Strong cross-team communication and collaboration skills. Proficiency with agentic coding. Knowledge of Python, JavaScript/React, Airflow, Spark, Horizon Portal, and SQL is a plus. &nbsp; Remote-first with flexibility built in Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience. Benefits designed for you Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights: Health coverage at no cost: We cover 100% of premiums for employees and their dependents. Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you. Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to. Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount. We\u2019re committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we\u2019re happy to help. For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law. By clicking \"Submit Application,\" you acknowledge that you have read Affirm's&nbsp; Global Candidate Privacy Notice and consent to the use of your personal information as described.",
-      "level": "intern",
-      "countries": [
-        "ca"
-      ]
-    },
-    {
       "id": "951f23a32bce8e59",
       "source": "greenhouse",
       "company": "Affirm",
@@ -1342,6 +1497,21 @@
       "level": "intern",
       "countries": [
         "us"
+      ]
+    },
+    {
+      "id": "5b454c67e3a2c4ef",
+      "source": "greenhouse",
+      "company": "Affirm",
+      "title": "Software Engineer II, Fullstack (Capital Orchestration)",
+      "location": "Remote Canada",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7749753003",
+      "posted_at": "2026-06-02T17:43:02-04:00",
+      "term": null,
+      "description": "At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. Affirm is reinventing credit to make it more honest and friendly, giving consumers the flexibility to buy now and pay later without any hidden fees or compounding interest. We are looking for a passionate engineer to join our Capital Orchestration team, which is responsible for providing liquidity to Affirm by enabling the sale and collateralization of Affirm loan assets. To achieve this, our team develops a robust and extensible platform for on-demand transactions with low operational risk that scales to billions of dollars of collateral movement each month. In simpler terms, we help ensure Affirm has enough money to originate loans, pay merchants, and continue to grow. What You'll Do Affirm-wide: With the support of your team\u2019s tech lead and manager, you will break down larger projects into individual tasks, deliver them in multiple phases, and collaborate with others to ensure timely delivery of your work. You will support your peers and stakeholders in the product development lifecycle by collaborating with product management, design &amp; analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs. You will support the operations and availability of your team\u2019s artifacts by creating and monitoring metrics, escalating when needed, and supporting \u201ckeep the lights on\u201d &amp; on-call efforts. You will contribute to a sense of community on your team by engaging in growth and development activities such as participation in the interview process. &nbsp; Team-specific: Build a foundational platform enabling us to reconcile each transaction across systems, partners, and cash movements. Build and integrate data pipelines from a variety of products and systems. Build intuitive and thoughtful user experiences to streamline the workflows of our business counterparts. Develop a deep understanding of the capital systems which power and fund Affirm. Partner with engineers on the team to help improve designs, code quality, and testing. Collaborate with product managers and business counterparts to design best-in-class systems and processes. Partner with other engineering teams who provide infrastructure, build financial products, and perform financial transactions at Affirm. What We Look For Affirm-wide: You have a total of 1.5+ years of experience as a software engineer. You have mastered taking a simple problem or business scenario into a solution that interacts with multiple software components, and executing on it by writing clear, easily understood, well tested and extensible code. You are comfortable navigating a large code base, debugging others' code, and providing feedback to other engineers through code reviews. Your experience demonstrates that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your stakeholders. You have strong verbal and written communication skills that support effective collaboration with our global engineering team. This position requires either equivalent practical experience or a Bachelor\u2019s degree in a related field. &nbsp; Team-specific: Someone who is proactive, organized, curious, and a self-starter. Fluency in full stack web development, back end development, event processing, or batch processing. Experience in designing, building, launching, and maintaining products at scale. Strong cross-team communication and collaboration skills. Proficiency with agentic coding. Knowledge of Python, JavaScript/React, Airflow, Spark, Horizon Portal, and SQL is a plus. Base Pay Grade - L Equity Grade - Canada 5 Employees new to Affirm typically come in at the start of the pay range. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills. Base pay is part of a total compensation package that may include monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents). In addition, the employees may be eligible for equity rewards offered by Affirm Holdings, Inc. (parent company). CAN base pay range per year: $128,000 - $183,000 $CAD. This remote role is open only to candidates residing in Alberta, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Nova Scotia, Ontario, Prince Edward Island, or Saskatchewan. #LI-Remote Remote-first with flexibility built in Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience. Benefits designed for you Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights: Health coverage at no cost: We cover 100% of premiums for employees and their dependents. Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you. Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to. Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount. We\u2019re committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we\u2019re happy to help. For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law. By clicking \"Submit Application,\" you acknowledge that you have read Affirm's&nbsp; Global Candidate Priva",
+      "level": "intern",
+      "countries": [
+        "ca"
       ]
     },
     {
@@ -1406,22 +1576,6 @@
       "first_seen": "2026-11-10T11:14:40.560665+00:00"
     },
     {
-      "id": "bcae49194a707937",
-      "source": "greenhouse",
-      "company": "Affirm",
-      "title": "Software Engineer II, Fullstack (Zero to One Labs)",
-      "location": "Remote Canada",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8207835003",
-      "posted_at": "2026-12-01T19:49:26-05:00",
-      "term": null,
-      "description": "At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. Zero To One (ZT1) is Affirm\u2019s 0 -&gt; 1 innovation lab, focused on turning bold ideas into validated new businesses. Operating outside the standard Product and Engineering structure, ZT1 is built for speed, autonomy, and decisive execution. We run fast, hypothesis-driven experiments with a clear goal: prototype quickly, generate real signals, and drive explicit \u201ckill or scale\u201d decisions on high-impact opportunities, with AI as a core enabler across the stack. As an engineer on ZT1, you will work in a small, highly empowered, AI-native team alongside product managers and cross-functional partners, with direct exposure to senior leadership. You will not just build systems, you will help shape experiments, define technical approaches, and influence product direction. Work happens in rapid sprint cycles, where ideas quickly move from concept to AI-powered prototypes and real-world testing. Engineers on this team are expected to be comfortable leveraging AI-first tools and approaches, including AI-assisted development, agentic workflows, automation, and rapid prototyping. You should have an eye for product and design, and be able to quickly translate ideas into functional, AI-enabled prototypes that can be tested with users or stakeholders. This role is ideal for engineers who thrive in ambiguity, move quickly, and take ownership end to end in an AI-centric environment. You will balance speed with sound engineering judgment, contributing to both early prototypes and scalable AI-driven solutions when ideas prove viable. If you enjoy building from scratch and seeing your work directly impact company strategy, ZT1 offers a uniquely high-leverage environment. What You'll Do With the support of your team\u2019s tech lead and manager, you will break down larger projects into individual tasks, deliver them in multiple phases, and collaborate with others to ensure timely delivery of your work. You will support your peers and stakeholders in the product development lifecycle by collaborating with product management, design &amp; analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs. You will support the operations and availability of your team\u2019s artifacts by creating and monitoring metrics, escalating when needed, and supporting \u201ckeep the lights on\u201d &amp; on-call efforts. You will contribute to a sense of community on your team by engaging in growth and development activities such as participation in the interview process.&nbsp; &nbsp; What We Look For You have a total of 1.5+ years of experience as a software engineer&nbsp; or PhD in a relevant field You have experience leveraging AI tools, agentic coding workflows, and automation to accelerate development, prototyping, and problem solving. You have experience shipping web apps using declarative UI frameworks like React or Vue. You have experience designing, developing and launching APIs at scale using languages like Python or Kotlin. You have mastered taking a simple problem or business scenario into a solution that interacts with multiple software components, and executing on it by writing clear, easily understood, well tested and extensible code. You are comfortable navigating a large code base, debugging others' code, and providing feedback to other engineers through code reviews. Your experience demonstrates that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your stakeholders. You have strong verbal and written communication skills that support effective collaboration with our global engineering team. This position requires either equivalent practical experience or a Bachelor\u2019s degree in a related field. Base Pay Grade - L Equity Grade - 5 Employees new to Affirm typically come in at the start of the pay range. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills. Base pay is part of a total compensation package that may include monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents). In addition, the employees may be eligible for equity rewards offered by Affirm Holdings, Inc. (parent company). CAN base pay range per year: CAD $133,000 - $183,000. This remote role is open only to candidates residing in Alberta, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Nova Scotia, Ontario, Prince Edward Island, or Saskatchewan. #LI-Remote Remote-first with flexibility built in Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience. Benefits designed for you Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights: Health coverage at no cost: We cover 100% of premiums for employees and their dependents. Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you. Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to. Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount. We\u2019re committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we\u2019re happy to help. For positions based in San Francisco or Los Angeles: Affirm considers qualified appli",
-      "level": "intern",
-      "countries": [
-        "ca"
-      ],
-      "first_seen": "2026-12-02T05:44:02.216229+00:00"
-    },
-    {
       "id": "1ba28cf2860a6f63",
       "source": "greenhouse",
       "company": "Affirm",
@@ -1434,6 +1588,22 @@
       "level": "intern",
       "countries": [
         "us"
+      ],
+      "first_seen": "2026-12-02T05:44:02.216229+00:00"
+    },
+    {
+      "id": "bcae49194a707937",
+      "source": "greenhouse",
+      "company": "Affirm",
+      "title": "Software Engineer II, Fullstack (Zero to One Labs)",
+      "location": "Remote Canada",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8207835003",
+      "posted_at": "2026-12-01T19:49:26-05:00",
+      "term": null,
+      "description": "At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. Zero To One (ZT1) is Affirm\u2019s 0 -&gt; 1 innovation lab, focused on turning bold ideas into validated new businesses. Operating outside the standard Product and Engineering structure, ZT1 is built for speed, autonomy, and decisive execution. We run fast, hypothesis-driven experiments with a clear goal: prototype quickly, generate real signals, and drive explicit \u201ckill or scale\u201d decisions on high-impact opportunities, with AI as a core enabler across the stack. As an engineer on ZT1, you will work in a small, highly empowered, AI-native team alongside product managers and cross-functional partners, with direct exposure to senior leadership. You will not just build systems, you will help shape experiments, define technical approaches, and influence product direction. Work happens in rapid sprint cycles, where ideas quickly move from concept to AI-powered prototypes and real-world testing. Engineers on this team are expected to be comfortable leveraging AI-first tools and approaches, including AI-assisted development, agentic workflows, automation, and rapid prototyping. You should have an eye for product and design, and be able to quickly translate ideas into functional, AI-enabled prototypes that can be tested with users or stakeholders. This role is ideal for engineers who thrive in ambiguity, move quickly, and take ownership end to end in an AI-centric environment. You will balance speed with sound engineering judgment, contributing to both early prototypes and scalable AI-driven solutions when ideas prove viable. If you enjoy building from scratch and seeing your work directly impact company strategy, ZT1 offers a uniquely high-leverage environment. What You'll Do With the support of your team\u2019s tech lead and manager, you will break down larger projects into individual tasks, deliver them in multiple phases, and collaborate with others to ensure timely delivery of your work. You will support your peers and stakeholders in the product development lifecycle by collaborating with product management, design &amp; analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs. You will support the operations and availability of your team\u2019s artifacts by creating and monitoring metrics, escalating when needed, and supporting \u201ckeep the lights on\u201d &amp; on-call efforts. You will contribute to a sense of community on your team by engaging in growth and development activities such as participation in the interview process.&nbsp; &nbsp; What We Look For You have a total of 1.5+ years of experience as a software engineer&nbsp; or PhD in a relevant field You have experience leveraging AI tools, agentic coding workflows, and automation to accelerate development, prototyping, and problem solving. You have experience shipping web apps using declarative UI frameworks like React or Vue. You have experience designing, developing and launching APIs at scale using languages like Python or Kotlin. You have mastered taking a simple problem or business scenario into a solution that interacts with multiple software components, and executing on it by writing clear, easily understood, well tested and extensible code. You are comfortable navigating a large code base, debugging others' code, and providing feedback to other engineers through code reviews. Your experience demonstrates that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your stakeholders. You have strong verbal and written communication skills that support effective collaboration with our global engineering team. This position requires either equivalent practical experience or a Bachelor\u2019s degree in a related field. Base Pay Grade - L Equity Grade - 5 Employees new to Affirm typically come in at the start of the pay range. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills. Base pay is part of a total compensation package that may include monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents). In addition, the employees may be eligible for equity rewards offered by Affirm Holdings, Inc. (parent company). CAN base pay range per year: CAD $133,000 - $183,000. This remote role is open only to candidates residing in Alberta, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Nova Scotia, Ontario, Prince Edward Island, or Saskatchewan. #LI-Remote Remote-first with flexibility built in Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience. Benefits designed for you Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights: Health coverage at no cost: We cover 100% of premiums for employees and their dependents. Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you. Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to. Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount. We\u2019re committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we\u2019re happy to help. For positions based in San Francisco or Los Angeles: Affirm considers qualified appli",
+      "level": "intern",
+      "countries": [
+        "ca"
       ],
       "first_seen": "2026-12-02T05:44:02.216229+00:00"
     },
@@ -5935,23 +6105,6 @@
       ]
     },
     {
-      "id": "1319f5eae80e9036",
-      "source": "simplify",
-      "company": "CIBC",
-      "title": "Software Engineer Intern",
-      "location": "Chicago, IL",
-      "url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Software-Engineering_2618322",
-      "posted_at": "2026-09-04T00:00:00+00:00",
-      "term": "Summer 2027",
-      "degrees": [
-        "Bachelor's"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
       "id": "a92a8d38e52f3a3d",
       "source": "simplify",
       "company": "Marvell",
@@ -7841,23 +7994,6 @@
         "us"
       ],
       "first_seen": "2026-11-09T09:44:16.443136+00:00"
-    },
-    {
-      "id": "493ca68dd8ab408a",
-      "source": "simplify",
-      "company": "Tyler Technologies",
-      "title": "Software Development Intern - Summer 2027",
-      "location": "Yarmouth, ME; Orono, ME; Falmouth, ME",
-      "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
-      "posted_at": "2026-09-21T22:26:01+00:00",
-      "term": "Summer 2027",
-      "degrees": [
-        "Bachelor's"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
     },
     {
       "id": "ec7b4129c644bc96",
@@ -14975,6 +15111,24 @@
       ]
     },
     {
+      "id": "68859b217f18cffd",
+      "source": "simplify",
+      "company": "State Street",
+      "title": "Software Engineer Intern - Integration Services",
+      "location": "Quincy, MA",
+      "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer--Intergration-Services----Full-time-Internship--Jan---June-2027-_R-801234",
+      "posted_at": "2026-11-17T00:00:00+00:00",
+      "term": "Winter 2027; Summer 2027",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
       "id": "e164a540bef605e1",
       "source": "simplify",
       "company": "State Street",
@@ -17578,25 +17732,6 @@
       "first_seen": "2026-12-09T03:43:45.852091+00:00"
     },
     {
-      "id": "9ecb952f1f24e411",
-      "source": "simplify",
-      "company": "GEICO",
-      "title": "TDP Software and AI Intern",
-      "location": "Palo Alto, CA; NYC; Bethesda, MD",
-      "url": "https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024",
-      "posted_at": "2026-12-08T00:00:00+00:00",
-      "term": "Summer 2027",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ],
-      "first_seen": "2026-12-09T03:43:45.852091+00:00"
-    },
-    {
       "id": "cdfbd6982c0c21c1",
       "source": "simplify",
       "company": "Samsung Research America",
@@ -19580,6 +19715,36 @@
       "first_seen": "2026-12-15T05:00:05.376938+00:00"
     },
     {
+      "id": "f6474d496e99ed6d",
+      "source": "simplify",
+      "company": "Royal Bank of Canada",
+      "title": "Reference Data Analyst Intern",
+      "location": "Bedford, NS, Canada",
+      "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/HALIFAX-Nova-Scotia-Canada/XMLNAME-2027-Summer---CDO--Reference-Data-Analyst-Intern--4-Months-_R-0000194994",
+      "posted_at": "2026-12-14T00:00:00+00:00",
+      "term": "Summer 2027",
+      "degrees": null,
+      "level": "intern",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
+      "id": "e3bd2ea1b2b4e3a1",
+      "source": "simplify",
+      "company": "Royal Bank of Canada",
+      "title": "Data Analyst Intern - CLAO - 8 Months",
+      "location": "Toronto, ON, Canada",
+      "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CLAO--Data-Analyst-Intern--8-Months-_R-0000195050",
+      "posted_at": "2026-12-14T00:00:00+00:00",
+      "term": "Summer 2027",
+      "degrees": null,
+      "level": "intern",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
       "id": "690fcc8748d2946d",
       "source": "simplify",
       "company": "Royal Bank of Canada",
@@ -19849,22 +20014,6 @@
       "location": "LA; Bellevue, WA; Sunnyvale, CA",
       "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI",
       "posted_at": "2026-12-14T00:00:00+00:00",
-      "term": "Summer 2027",
-      "degrees": null,
-      "level": "intern",
-      "countries": [
-        "us"
-      ],
-      "first_seen": "2026-12-16T02:15:26.895347+00:00"
-    },
-    {
-      "id": "757fbb847709336c",
-      "source": "simplify",
-      "company": "Infleqtion",
-      "title": "Software Engineer Intern",
-      "location": "Boulder, CO",
-      "url": "https://apply.workable.com/coldquanta/j/C9C9A6A200/apply",
-      "posted_at": "2026-12-15T05:30:32+00:00",
       "term": "Summer 2027",
       "degrees": null,
       "level": "intern",
@@ -21434,6 +21583,98 @@
         "us"
       ],
       "first_seen": "2026-12-17T12:54:17.213832+00:00"
+    },
+    {
+      "id": "81ced38e40f4629d",
+      "source": "simplify",
+      "company": "Vertiv",
+      "title": "AI Intern",
+      "location": "Westerville, OH; Fort Lauderdale, FL; Huntsville, AL",
+      "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061",
+      "posted_at": "2026-12-17T15:19:47+00:00",
+      "term": "Winter 2027",
+      "degrees": [
+        "Bachelor's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-17T19:00:26.691050+00:00"
+    },
+    {
+      "id": "e04bbfc64810b415",
+      "source": "simplify",
+      "company": "Paccar",
+      "title": "Data Analyst Intern",
+      "location": "McKinney, TX",
+      "url": "https://jobs.paccar.com/job/McKinney-Data-Analyst-Intern-Summer-2027-TX-75069/1467373533/?ats=successfactors",
+      "posted_at": "2026-12-17T17:16:20+00:00",
+      "term": "Summer 2027",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-17T19:00:26.691050+00:00"
+    },
+    {
+      "id": "9d9dfe1cf7878777",
+      "source": "simplify",
+      "company": "Camping World",
+      "title": "Junior AI Engineer Intern",
+      "location": "Chicago, IL",
+      "url": "https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Junior-AI-Engineering-Intern_26_09290",
+      "posted_at": "2026-12-17T00:00:00+00:00",
+      "term": "Summer 2027",
+      "degrees": [
+        "Bachelor's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-17T19:00:26.691050+00:00"
+    },
+    {
+      "id": "c1a9eaf980394453",
+      "source": "simplify",
+      "company": "NinjaHoldings",
+      "title": "Software Engineer Intern",
+      "location": "Chicago, IL",
+      "url": "https://ninjaholdings.breezy.hr/p/23a015fea536/apply",
+      "posted_at": "2026-12-17T15:22:45+00:00",
+      "term": "Summer 2027",
+      "degrees": [
+        "Bachelor's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-17T19:00:26.691050+00:00"
+    },
+    {
+      "id": "e707b36ac6427e66",
+      "source": "simplify",
+      "company": "NinjaHoldings",
+      "title": "Data Science Intern",
+      "location": "Chicago, IL",
+      "url": "https://ninjaholdings.breezy.hr/p/85be8c78a2ba/apply",
+      "posted_at": "2026-12-17T15:22:44+00:00",
+      "term": "Summer 2027",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-17T19:00:26.691050+00:00"
     },
     {
       "id": "3c8bcadc95243808",
@@ -24741,23 +24982,6 @@
       ]
     },
     {
-      "id": "c48e9e7defbed253",
-      "source": "simplify-newgrad",
-      "company": "Ciena",
-      "title": "Routing/IP Software Engineer New Grad",
-      "location": "Ottawa, ON, Canada",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Routing-IP-Software-Engineer----New-Grad_R032006",
-      "posted_at": "2026-10-28T00:00:00+00:00",
-      "term": null,
-      "degrees": [
-        "Bachelor's"
-      ],
-      "level": "newgrad",
-      "countries": [
-        "ca"
-      ]
-    },
-    {
       "id": "cc8d8b4332a5d216",
       "source": "simplify-newgrad",
       "company": "Rendezvous Robotics",
@@ -25215,23 +25439,6 @@
         "us"
       ],
       "first_seen": "2026-11-12T00:37:02.358953+00:00"
-    },
-    {
-      "id": "c12a1822230b7261",
-      "source": "simplify-newgrad",
-      "company": "Ciena",
-      "title": "Embedded Software Engineer New Grad",
-      "location": "Ottawa, ON, Canada",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R032090-1",
-      "posted_at": "2026-11-11T00:00:00+00:00",
-      "term": null,
-      "degrees": [
-        "Bachelor's"
-      ],
-      "level": "newgrad",
-      "countries": [
-        "ca"
-      ]
     },
     {
       "id": "54c1e854679e9c35",
@@ -25878,22 +26085,6 @@
       "first_seen": "2026-11-25T02:21:59.554347+00:00"
     },
     {
-      "id": "c7fb442bb9e2d1c1",
-      "source": "simplify-newgrad",
-      "company": "Vestwell",
-      "title": "Associate Software Engineer",
-      "location": "King of Prussia, PA; Austin, TX; Scottsdale, AZ; NYC",
-      "url": "https://job-boards.greenhouse.io/vestwell/jobs/8209363003",
-      "posted_at": "2026-11-25T19:13:40+00:00",
-      "term": null,
-      "degrees": null,
-      "level": "newgrad",
-      "countries": [
-        "us"
-      ],
-      "first_seen": "2026-11-26T00:15:45.124279+00:00"
-    },
-    {
       "id": "c617f503b9dbc9f7",
       "source": "simplify-newgrad",
       "company": "Parallel Web Systems",
@@ -25968,40 +26159,6 @@
         "us"
       ],
       "first_seen": "2026-11-26T10:48:23.452225+00:00"
-    },
-    {
-      "id": "40d7055d5d2a074e",
-      "source": "simplify-newgrad",
-      "company": "Ciena",
-      "title": "Embedded Software Developer New Grad",
-      "location": "Ottawa, ON, Canada",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147",
-      "posted_at": "2026-11-24T00:00:00+00:00",
-      "term": null,
-      "degrees": [
-        "Bachelor's"
-      ],
-      "level": "newgrad",
-      "countries": [
-        "ca"
-      ]
-    },
-    {
-      "id": "7a375f2e0af81509",
-      "source": "simplify-newgrad",
-      "company": "Ciena",
-      "title": "Embedded Software Engineer New Grad",
-      "location": "Ottawa, ON, Canada",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R032175",
-      "posted_at": "2026-11-24T00:00:00+00:00",
-      "term": null,
-      "degrees": [
-        "Bachelor's"
-      ],
-      "level": "newgrad",
-      "countries": [
-        "ca"
-      ]
     },
     {
       "id": "d04f864da772ae21",
@@ -26313,25 +26470,6 @@
         "us"
       ],
       "first_seen": "2026-12-04T06:52:30.484675+00:00"
-    },
-    {
-      "id": "b0fa50ad9eed6af1",
-      "source": "simplify-newgrad",
-      "company": "CACI",
-      "title": "Early Career NASA Spacecraft Flight Software Development Engineer",
-      "location": "Houston, TX",
-      "url": "https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Flight-Software-Development-Engineer_335800",
-      "posted_at": "2026-12-04T00:00:00+00:00",
-      "term": null,
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ],
-      "level": "newgrad",
-      "countries": [
-        "us"
-      ],
-      "first_seen": "2026-12-05T00:54:49.778785+00:00"
     },
     {
       "id": "d0118221389fc8b7",
@@ -27383,22 +27521,6 @@
       "first_seen": "2026-12-17T05:42:45.992423+00:00"
     },
     {
-      "id": "11be71205113e295",
-      "source": "simplify-newgrad",
-      "company": "Capgemini",
-      "title": "Associate Data Analyst - Business & Data Analyst - PowerBI / Microsoft Fabric",
-      "location": "Vancouver, BC, Canada",
-      "url": "https://careers.capgemini.com/job/Vancouver-Associate-Data-Analyst-BC/1467025933/?ats=successfactors",
-      "posted_at": "2026-12-16T23:06:04+00:00",
-      "term": null,
-      "degrees": null,
-      "level": "newgrad",
-      "countries": [
-        "ca"
-      ],
-      "first_seen": "2026-12-17T05:42:45.992423+00:00"
-    },
-    {
       "id": "ac5e3aafcdf5bf91",
       "source": "simplify-newgrad",
       "company": "Northrop Grumman",
@@ -27435,6 +27557,77 @@
         "us"
       ],
       "first_seen": "2026-12-17T05:42:45.992423+00:00"
+    },
+    {
+      "id": "fd2e191a090f7b38",
+      "source": "simplify-newgrad",
+      "company": "Adobe",
+      "title": "Research Scientist New Grad",
+      "location": "San Jose, CA",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173591",
+      "posted_at": "2026-12-16T00:00:00+00:00",
+      "term": null,
+      "degrees": [
+        "Master's",
+        "PhD"
+      ],
+      "level": "newgrad",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-17T19:00:26.691050+00:00"
+    },
+    {
+      "id": "ab959478cf3cc860",
+      "source": "simplify-newgrad",
+      "company": "Gauntlet Networks",
+      "title": "Software Engineer \u2013 Early Career",
+      "location": "SF; LA; Remote in USA; NYC; Remote in Canada",
+      "url": "https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply",
+      "posted_at": "2026-12-17T15:06:56+00:00",
+      "term": null,
+      "degrees": null,
+      "level": "newgrad",
+      "countries": [
+        "ca",
+        "us"
+      ],
+      "first_seen": "2026-12-17T19:00:26.691050+00:00"
+    },
+    {
+      "id": "7737dbb7bbedb94e",
+      "source": "simplify-newgrad",
+      "company": "Micron Technology",
+      "title": "AI Engineer New Grad",
+      "location": "Boise, ID",
+      "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/AI-Engineer_JR108949",
+      "posted_at": "2026-12-17T17:15:11+00:00",
+      "term": null,
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "level": "newgrad",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-17T19:00:26.691050+00:00"
+    },
+    {
+      "id": "a553d8030d462a6f",
+      "source": "simplify-newgrad",
+      "company": "University of Texas at Austin",
+      "title": "Student Data Analyst",
+      "location": "Austin, TX",
+      "url": "https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/Student-Data-Analyst_R_00049444",
+      "posted_at": "2026-12-17T00:00:00+00:00",
+      "term": null,
+      "degrees": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-17T19:00:26.691050+00:00"
     }
   ]
 }
