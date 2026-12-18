@@ -1,1 +1,56 @@
-[]
+[
+  {
+    "id": "d1f6f9d644ee04be",
+    "source": "simplify",
+    "company": "GM Financial",
+    "title": "Software Engineer Intern",
+    "location": "Irving, TX",
+    "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496",
+    "posted_at": "2026-12-18T16:05:10+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-18T18:50:36.504225+00:00"
+  },
+  {
+    "id": "97e897d41f4b2adc",
+    "source": "simplify",
+    "company": "GM Financial",
+    "title": "Data Engineer Intern",
+    "location": "Fort Worth, TX",
+    "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488",
+    "posted_at": "2026-12-18T16:05:09+00:00",
+    "term": "Summer 2027",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-18T18:50:36.504225+00:00"
+  },
+  {
+    "id": "0834d85d6216cea4",
+    "source": "simplify",
+    "company": "Boston Dynamics",
+    "title": "Software Intern - Multiple Teams",
+    "location": "Waltham, MA",
+    "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1",
+    "posted_at": "2026-12-18T00:00:00+00:00",
+    "term": "Summer 2027",
+    "degrees": null,
+    "level": "intern",
+    "countries": [
+      "us"
+    ],
+    "first_seen": "2026-12-18T18:50:36.504225+00:00"
+  }
+]
