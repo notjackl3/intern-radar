@@ -63,6 +63,10 @@ the platform's own job id), `state/seen.json` holds every id ever seen, and a
 run reports the set difference. Nothing is re-reported, and a job that closes
 and reopens under a new id shows up again, correctly.
 
+`seen.json` also keeps a hash of each job's URL, because the same req often
+arrives from two sources with two ids (a Workday board and the Simplify
+sweep). A job counts as new only if neither its id nor its URL has been seen.
+
 Ids are derived, never sequential, which matters for Workday: its `postedOn`
 field is a localised display string ("Posted 3 Days Ago"), useless as a date,
 so Workday is diffed on `externalPath` instead.
