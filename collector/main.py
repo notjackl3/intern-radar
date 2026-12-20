@@ -114,6 +114,23 @@ def collect(watchlist, cfg, tier: str) -> list[dict]:
     return jobs
 
 
+def seen_keys(job) -> set[str]:
+    """What seen.json records for a posting: its id, plus a key for its URL.
+
+    The same req often reaches the feed from two sources with two ids — the
+    Workday board and the Simplify sweep both list it. apply_filters keeps one
+    copy per URL, but which source wins can change from run to run (the big
+    Workday boards are only covered by keyword probes, so a role is in one run
+    and missing from the next). Keyed on the id alone, a role first alerted
+    under Simplify's id was alerted again the day the Workday copy took over.
+    """
+    keys = {job["id"]}
+    url = (job.get("url") or "").split("?")[0]
+    if url:
+        keys.add("url:" + adapters._stable_id(url))
+    return keys
+
+
 def stamp_first_seen(matched, new, first_seen: dict, now_iso: str,
                      *, skip: bool = False) -> dict:
     """Record when each posting was first observed, and attach it to the jobs.
@@ -160,7 +177,7 @@ def main() -> int:
     seen = set(json.loads(SEEN.read_text())) if SEEN.exists() else set()
     first_run = not SEEN.exists()
 
-    new = [j for j in matched if j["id"] not in seen]
+    new = [j for j in matched if not (seen_keys(j) & seen)]
     new.sort(key=lambda j: (j.get("posted_at") or "", j["company"]), reverse=True)
 
     # Stamp ONLY genuinely-new ids. The ~3,600 postings already in seen.json
@@ -186,7 +203,8 @@ def main() -> int:
             print(f"  {j['company'][:28]:30} {j['title'][:52]:54} {j['location'][:28]}")
         return 0
 
-    SEEN.write_text(json.dumps(sorted(seen | {j['id'] for j in matched}), indent=0))
+    SEEN.write_text(json.dumps(
+        sorted(seen.union(*(seen_keys(j) for j in matched))), indent=0))
     NEW.write_text(json.dumps(new, indent=2))
     # Prune to what is currently open, so this file stays the size of the feed
     # (~1,600) instead of growing with every posting ever seen. A role that
