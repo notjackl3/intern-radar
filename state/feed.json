@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T17:15:00.727176+00:00",
-  "open_count": 1590,
-  "new_count": 9,
+  "generated_at": "2026-12-24T22:48:31.054906+00:00",
+  "open_count": 1589,
+  "new_count": 2,
   "tier": "full",
   "jobs": [
     {
@@ -141,6 +141,34 @@
         "ca"
       ],
       "first_seen": "2026-11-19T18:38:02.707087+00:00"
+    },
+    {
+      "id": "68a2dd398e2089ef",
+      "source": "workday",
+      "company": "Ciena",
+      "title": "Embedded Software Developer - New Grad",
+      "location": "Ottawa",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147",
+      "posted_at": null,
+      "term": null,
+      "level": "newgrad",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
+      "id": "4ee735d714e74a95",
+      "source": "workday",
+      "company": "Ciena",
+      "title": "Embedded Software Engineer - New Grad",
+      "location": "Ottawa",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R032175",
+      "posted_at": null,
+      "term": null,
+      "level": "newgrad",
+      "countries": [
+        "ca"
+      ]
     },
     {
       "id": "0837525a856f0467",
@@ -305,6 +333,76 @@
       "level": "intern",
       "countries": [
         "ca"
+      ]
+    },
+    {
+      "id": "caae828e0013eea5",
+      "source": "workday",
+      "company": "Marvell (Careers 2)",
+      "title": "Machine Learning Engineer Intern, BS/MS - Summer 2027",
+      "location": "Santa Clara, CA",
+      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Machine-Learning-Engineer-Intern--BS-MS---Summer-2027_2604989",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "a1af268fd8928f5c",
+      "source": "workday",
+      "company": "Marvell (Careers 2)",
+      "title": "Software/Firmware Engineer - Early Career (Dec 2026/Jan 2027 Start)",
+      "location": "Santa Clara, CA",
+      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933-2",
+      "posted_at": null,
+      "term": null,
+      "level": "newgrad",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "49edc2b07a9f1990",
+      "source": "workday",
+      "company": "Marvell (Careers 2)",
+      "title": "Applied AI/ML Research Scientist Intern, MS - Summer 2027",
+      "location": "Santa Clara, CA",
+      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Applied-AI-ML-Research-Scientist-Intern_2603847",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "e713b09efd3af2c6",
+      "source": "workday",
+      "company": "Marvell (Careers 2)",
+      "title": "AI Infrastructure Engineer Intern, MS - Summer 2027",
+      "location": "Santa Clara, CA",
+      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "c3c59f9c0885efe3",
+      "source": "workday",
+      "company": "Marvell (Careers 2)",
+      "title": "Firmware Engineer Intern, MS - Summer 2027",
+      "location": "Santa Clara, CA",
+      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Firmware-Engineer-Intern--MS---Summer-2027_2604513-1",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
       ]
     },
     {
@@ -479,48 +577,6 @@
       ]
     },
     {
-      "id": "4b418cc4324dbe40",
-      "source": "workday",
-      "company": "Cadence (University)",
-      "title": "Software Engineering Intern - Circuit Simulation infrastructure",
-      "location": "SAN JOSE",
-      "url": "https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/SAN-JOSE/Software-Engineering-Intern---Circuit-Simulation-infrastructure_R57254",
-      "posted_at": null,
-      "term": null,
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
-      "id": "8bc68317cd0e873d",
-      "source": "workday",
-      "company": "Cadence (University)",
-      "title": "Software Engineer II",
-      "location": "SAN JOSE",
-      "url": "https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/SAN-JOSE/Software-Engineer-II_R57068",
-      "posted_at": null,
-      "term": null,
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
-      "id": "0c97e1ccac05e185",
-      "source": "workday",
-      "company": "Cadence (University)",
-      "title": "Software Engineer II",
-      "location": "SAN JOSE",
-      "url": "https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/SAN-JOSE/Software-Engineer-II_R57067",
-      "posted_at": null,
-      "term": null,
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
       "id": "5e8b0cb4b702cf60",
       "source": "greenhouse",
       "company": "Diligent",
@@ -576,6 +632,35 @@
       "posted_at": "2026-09-11T20:45:05-04:00",
       "term": null,
       "description": "Why Sony Interactive Entertainment? Sony Interactive Entertainment isn\u2019t just the Best Place to Play \u2014 it\u2019s also the Best Place to Work. Sony Interactive Entertainment (SIE) is the company behind the PlayStation brand. As a subsidiary of Sony Group Corporation, we\u2019re part of a proud legacy of innovation and excellence. SIE is a dynamic technology company, delivering cutting-edge hardware and network services to more than 100 million people and an entertainment leader, home to some of the most beloved and recognizable intellectual properties (IP) in the world. Our role at SIE is to create and nurture the experiences under the PlayStation brand, a name synonymous with entertainment excellence and creativity. Software Engineer II \u2013 Platform Data Reliability &amp; Automation Ready to level up your career? Join PlayStation as a Software Engineer II focused on Platform Data Reliability and Automation and help build reliable, scalable experiences for millions of players around the globe. At PlayStation, we\u2019re known not only for delivering exceptional gaming experiences but also for fostering an engineering environment centered on innovation, creativity, collaboration, and technical excellence. We welcome passionate engineers who enjoy solving challenging problems and are excited about shaping the future of play. Role Overview We are seeking a Software Engineer II (Platform Data Reliability &amp; Automation) to help build, automate, and operate scalable data platforms using Infrastructure as Code (IaC) and cloud technologies. This role focuses on improving the reliability and automation of NoSQL, streaming, and caching services across AWS and GCP environments. You\u2019ll develop automation, observability, and operational tooling supporting technologies such as Cassandra, Aerospike, Kafka, and Redis. Working alongside senior engineers, platform teams, and product teams, you\u2019ll contribute to highly available infrastructure supporting billions of transactions and millions of players globally. By applying software engineering and database reliability engineering principles, you\u2019ll help reduce manual work, improve system uptime, and make data services easier and safer for engineering teams to use. Responsibilities Develop, maintain, and improve Infrastructure as Code and configuration-management automation using tools such as Terraform and Ansible to provision, configure, monitor, scale, and manage NoSQL, streaming, and caching platforms. Build automation that enables repeatable and reliable deployment of data services across cloud and hybrid environments. Contribute to the reliability, availability, scalability, performance, and resiliency of platform data services. Contribute to defining, measuring, and improving service-level indicators, service-level objectives, and error budgets. Develop automation for operational activities such as scaling, failover, backup, recovery, upgrades, and routine maintenance. Build and enhance observability solutions using metrics, logging, tracing, dashboards, and alerts. Troubleshoot issues affecting Cassandra, Aerospike, Kafka/MSK, Redis, and related platform services. Participate in on-call rotations and incident response, contributing to root-cause analysis and the implementation of permanent fixes. Write reliable, maintainable, and well-tested Go code for infrastructure automation, platform services, and operational tooling. Collaborate with engineering, platform, security, and operations teams to integrate and deliver reliable data services. Create and maintain operational documentation, procedures, runbooks, and automation playbooks. Participate in code reviews, technical design discussions, and continuous improvement initiatives. Explore practical applications of AI-assisted automation, anomaly detection, automated remediation, and developer-productivity tooling where appropriate. Skills and Qualifications Bachelor\u2019s or Master\u2019s degree in Computer Science or a related field, or equivalent practical experience. 3+ years of experience in software engineering, database reliability engineering, site reliability engineering, platform engineering, or a related field. Experience developing production software in Go, with an understanding of idiomatic code, testing, concurrency, error handling, and maintainability. Hands-on experience developing or maintaining Infrastructure as Code or configuration-management tools such as Terraform or Ansible. Experience deploying or operating workloads on Kubernetes. Experience with AWS or GCP and familiarity with managed services such as MSK, DynamoDB, ElastiCache, Memorystore, or equivalent technologies. Working knowledge of one or more NoSQL, caching, or streaming technologies, such as Cassandra, Aerospike, Kafka, AWS MSK, or Redis. Understanding of distributed systems concepts, including availability, consistency, replication, fault tolerance, and horizontal scaling. Working knowledge of Linux, networking, storage, and common system-troubleshooting techniques. Familiarity with observability tools and practices, including metrics, logging, tracing, alerting, and dashboard creation. Ability to independently diagnose and resolve technical problems within a defined scope, learn unfamiliar systems, and seek guidance when addressing complex or ambiguous challenges. Strong written and verbal communication skills, with the ability to collaborate effectively across teams. At SIE, we consider several factors when setting each role\u2019s base pay range, including the competitive benchmarking data for the market and geographic location. Please note that the base pay range may vary in line with our hybrid working policy and individual base pay will be determined based on job-related factors which may include knowledge, skills, experience, and location.&nbsp; In addition, this role is eligible for SIE\u2019s top-tier benefits package that includes medical, dental, vision, matching 401(k), paid time off, wellness program and coveted employee discounts fo",
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "f19447dc587a2f62",
+      "source": "workday",
+      "company": "Adobe",
+      "title": "2027 Intern - GTM AI Engineer Intern",
+      "location": "San Jose",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-24T22:48:31.051077+00:00"
+    },
+    {
+      "id": "ebb4205472c18bbe",
+      "source": "workday",
+      "company": "Adobe",
+      "title": "2027 Intern - Security Engineer",
+      "location": "San Jose",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Security-Engineer_R173001",
+      "posted_at": null,
+      "term": null,
       "level": "intern",
       "countries": [
         "us"
@@ -7297,23 +7382,6 @@
       "first_seen": "2026-11-09T09:44:16.443136+00:00"
     },
     {
-      "id": "493ca68dd8ab408a",
-      "source": "simplify",
-      "company": "Tyler Technologies",
-      "title": "Software Development Intern - Summer 2027",
-      "location": "Yarmouth, ME; Orono, ME; Falmouth, ME",
-      "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
-      "posted_at": "2026-09-21T22:26:01+00:00",
-      "term": "Summer 2027",
-      "degrees": [
-        "Bachelor's"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
       "id": "ec7b4129c644bc96",
       "source": "simplify",
       "company": "Waymo",
@@ -7943,23 +8011,6 @@
       "posted_at": "2026-10-01T00:00:00+00:00",
       "term": "Summer 2027",
       "degrees": null,
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
-      "id": "fdeca75f8902b19b",
-      "source": "simplify",
-      "company": "Marvell",
-      "title": "Firmware Engineer Intern - MS - Summer 2027",
-      "location": "Santa Clara, CA",
-      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Firmware-Engineer-Intern--MS---Summer-2027_2604513-1",
-      "posted_at": "2026-10-01T00:00:00+00:00",
-      "term": "Summer 2027",
-      "degrees": [
-        "Master's"
-      ],
       "level": "intern",
       "countries": [
         "us"
@@ -14090,24 +14141,6 @@
       "term": "Winter 2027; Summer 2027",
       "degrees": [
         "Bachelor's"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
-      "id": "01761552e44b8f4b",
-      "source": "simplify",
-      "company": "Marvell",
-      "title": "AI Infrastructure Engineer Intern",
-      "location": "Santa Clara, CA",
-      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829",
-      "posted_at": "2026-11-17T00:00:00+00:00",
-      "term": "Summer 2027",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
       ],
       "level": "intern",
       "countries": [
@@ -21692,25 +21725,6 @@
       "first_seen": "2026-12-24T00:14:30.261620+00:00"
     },
     {
-      "id": "78f87b6600258b49",
-      "source": "simplify",
-      "company": "Adobe",
-      "title": "GTM AI Engineer Intern",
-      "location": "San Jose, CA",
-      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509",
-      "posted_at": "2026-12-23T00:00:00+00:00",
-      "term": "Summer 2027",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ],
-      "first_seen": "2026-12-24T00:14:30.261620+00:00"
-    },
-    {
       "id": "47c5ee84ab810a2e",
       "source": "simplify",
       "company": "KIPP DC",
@@ -26148,40 +26162,6 @@
       "first_seen": "2026-11-26T10:48:23.452225+00:00"
     },
     {
-      "id": "40d7055d5d2a074e",
-      "source": "simplify-newgrad",
-      "company": "Ciena",
-      "title": "Embedded Software Developer New Grad",
-      "location": "Ottawa, ON, Canada",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147",
-      "posted_at": "2026-11-24T00:00:00+00:00",
-      "term": null,
-      "degrees": [
-        "Bachelor's"
-      ],
-      "level": "newgrad",
-      "countries": [
-        "ca"
-      ]
-    },
-    {
-      "id": "7a375f2e0af81509",
-      "source": "simplify-newgrad",
-      "company": "Ciena",
-      "title": "Embedded Software Engineer New Grad",
-      "location": "Ottawa, ON, Canada",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R032175",
-      "posted_at": "2026-11-24T00:00:00+00:00",
-      "term": null,
-      "degrees": [
-        "Bachelor's"
-      ],
-      "level": "newgrad",
-      "countries": [
-        "ca"
-      ]
-    },
-    {
       "id": "d04f864da772ae21",
       "source": "simplify-newgrad",
       "company": "NVIDIA",
@@ -26199,23 +26179,6 @@
         "us"
       ],
       "first_seen": "2026-12-01T06:45:45.588263+00:00"
-    },
-    {
-      "id": "fc9b127deecf85de",
-      "source": "simplify-newgrad",
-      "company": "Marvell",
-      "title": "Software/Firmware Engineer \u2013 Early Career",
-      "location": "Santa Clara, CA",
-      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933-2",
-      "posted_at": "2026-11-30T00:00:00+00:00",
-      "term": null,
-      "degrees": [
-        "Bachelor's"
-      ],
-      "level": "newgrad",
-      "countries": [
-        "us"
-      ]
     },
     {
       "id": "16f0f0878b66dd61",
@@ -27502,24 +27465,6 @@
       "first_seen": "2026-12-17T19:00:26.691050+00:00"
     },
     {
-      "id": "40e98240002b0cf7",
-      "source": "simplify-newgrad",
-      "company": "Wawa",
-      "title": "Associate Data Engineer",
-      "location": "United States",
-      "url": "https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Associate-Data-Engineer_JR123072",
-      "posted_at": "2026-12-17T00:00:00+00:00",
-      "term": null,
-      "degrees": [
-        "Bachelor's"
-      ],
-      "level": "newgrad",
-      "countries": [
-        "us"
-      ],
-      "first_seen": "2026-12-18T05:08:38.071230+00:00"
-    },
-    {
       "id": "925e2ffc4d14b5c0",
       "source": "simplify-newgrad",
       "company": "NVIDIA",
@@ -27941,6 +27886,22 @@
         "us"
       ],
       "first_seen": "2026-12-24T08:46:15.234169+00:00"
+    },
+    {
+      "id": "5cb18779c3479575",
+      "source": "simplify-newgrad",
+      "company": "Gainwell Technologies",
+      "title": "Associate Software Developer",
+      "location": "Remote in USA",
+      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Associate-Software-Developer-TX-99999/1460540200/?ats=successfactors",
+      "posted_at": "2026-12-24T19:29:59+00:00",
+      "term": null,
+      "degrees": null,
+      "level": "newgrad",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-24T22:48:31.051077+00:00"
     }
   ]
 }
