@@ -1,9 +1,52 @@
 {
-  "generated_at": "2026-12-28T16:24:07.474355+00:00",
-  "open_count": 1706,
-  "new_count": 17,
+  "generated_at": "2026-12-29T01:49:15.491641+00:00",
+  "open_count": 1715,
+  "new_count": 19,
   "tier": "full",
   "jobs": [
+    {
+      "id": "e79d4366e9aeb7de",
+      "source": "workday",
+      "company": "CIBC (Campus)",
+      "title": "2027 Summer Intern  Data Science and Reporting",
+      "location": "Chicago, IL",
+      "url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-Summer-Intern--Data-Science-and-Reporting_2620124",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "b72a336dac787a68",
+      "source": "workday",
+      "company": "TD Bank",
+      "title": "Associate Software Engineer - Software Asset Management",
+      "location": "Toronto, Ontario",
+      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Associate-Software-Engineer---Software-Asset-Management_R_1517154",
+      "posted_at": null,
+      "term": null,
+      "level": "newgrad",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
+      "id": "58690888dc9b3e16",
+      "source": "workday",
+      "company": "Bank of Montreal (Campus)",
+      "title": "AI Intern, Summer 2027 (Internship) - 10 weeks",
+      "location": "Chicago, IL, USA",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351-2",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-29T01:49:15.486967+00:00"
+    },
     {
       "id": "cbd8111076986ef7",
       "source": "greenhouse",
@@ -112,22 +155,6 @@
       "first_seen": "2026-11-24T02:13:56.227676+00:00"
     },
     {
-      "id": "0837525a856f0467",
-      "source": "lever",
-      "company": "Kepler Communications",
-      "title": "Guidance, Navigation and Control (GNC) Software Intern (May 2027) (8 months)",
-      "location": "Toronto, Ontario",
-      "url": "https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307",
-      "posted_at": "2026-12-23T19:58:24.097000+00:00",
-      "term": null,
-      "description": "At Kepler Communications, we're not just imagining the future of on-demand space connectivity - we're leading it!\n\u00a0\nOur mission is to provide real-time on-orbit connectivity for critical missions, enabling a new era of data-driven intelligence and innovation. With 33 satellites launched to date, Kepler operates the first commercial optical data relay constellation, enabling real-time, continuous space communications while supporting advanced on-orbit compute and hosted payload capabilities.\u00a0\n\u00a0\nIndustry-leading technology is only part of the story. What sets Kepler apart is our team: bold thinkers, skilled builders, and passionate problem-solvers who thrive on pushing the boundaries of\u00a0what\u2019s\u00a0possible in space. We believe great ideas come from diverse perspectives, and\u00a0we\u2019re\u00a0committed to creating an environment where you can grow, lead, and make a global impact.\u00a0\n\u00a0\nIf\u00a0you\u2019re\u00a0ready to reach higher, move faster, and do work that shapes the future space economy - this is your launchpad. Come build the future with Kepler!\u00a0\n\u00a0\n\u00a0\n\u00a0\nWhat We Offer: \n- Build and operate real satellites!\u00a0\n- Get hands-on with cutting-edge space technology and real-world engineering challenges.\u00a0\n- Dedicated mentorship to support your learning and growth.\u00a0\n- Fun and collaborative work environment where you'll learn quickly and feel supported.\u00a0\n- Team-building events and opportunities to connect across the company.\u00a0\n- Fully stocked Toronto office kitchen with snacks, drinks, games, and top-notch kitchen appliances.\u00a0\n- Frequent in-office and company-wide events to stay connected and engaged.\u00a0\n- Make a direct impact on Kepler's growth and success.\u00a0\n- We\u2019re a certified Great Place to Work\u00ae seven years in a row.\u00a0\n\n\nAs a Guidance, Navigation and Control (GNC) Software Intern at Kepler, you will contribute to the development of software and testing infrastructure that supports the design, verification, and validation of spacecraft GNC systems. Working alongside experienced GNC and software engineers, you will help develop closed-loop hardware-in-the-loop (HIL) simulation capabilities, hardware emulators, and device drivers. You will also contribute to the integration of AI-enabled engineering workflows to improve development efficiency, testing automation, and data analysis. This role offers hands-on experience at the intersection of spacecraft dynamics, embedded software, hardware integration, and simulation.\n",
-      "level": "intern",
-      "countries": [
-        "ca"
-      ],
-      "first_seen": "2026-12-23T21:34:32.185919+00:00"
-    },
-    {
       "id": "566e155720b1ff72",
       "source": "ashby",
       "company": "Georgian",
@@ -159,32 +186,20 @@
       "first_seen": "2026-11-19T18:38:02.707087+00:00"
     },
     {
-      "id": "68a2dd398e2089ef",
-      "source": "workday",
-      "company": "Ciena",
-      "title": "Embedded Software Developer - New Grad",
-      "location": "Ottawa",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147",
-      "posted_at": null,
+      "id": "0837525a856f0467",
+      "source": "lever",
+      "company": "Kepler Communications",
+      "title": "Guidance, Navigation and Control (GNC) Software Intern (May 2027) (8 months)",
+      "location": "Toronto, Ontario",
+      "url": "https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307",
+      "posted_at": "2026-12-23T19:58:24.097000+00:00",
       "term": null,
-      "level": "newgrad",
+      "description": "At Kepler Communications, we're not just imagining the future of on-demand space connectivity - we're leading it!\n\u00a0\nOur mission is to provide real-time on-orbit connectivity for critical missions, enabling a new era of data-driven intelligence and innovation. With 33 satellites launched to date, Kepler operates the first commercial optical data relay constellation, enabling real-time, continuous space communications while supporting advanced on-orbit compute and hosted payload capabilities.\u00a0\n\u00a0\nIndustry-leading technology is only part of the story. What sets Kepler apart is our team: bold thinkers, skilled builders, and passionate problem-solvers who thrive on pushing the boundaries of\u00a0what\u2019s\u00a0possible in space. We believe great ideas come from diverse perspectives, and\u00a0we\u2019re\u00a0committed to creating an environment where you can grow, lead, and make a global impact.\u00a0\n\u00a0\nIf\u00a0you\u2019re\u00a0ready to reach higher, move faster, and do work that shapes the future space economy - this is your launchpad. Come build the future with Kepler!\u00a0\n\u00a0\n\u00a0\n\u00a0\nWhat We Offer: \n- Build and operate real satellites!\u00a0\n- Get hands-on with cutting-edge space technology and real-world engineering challenges.\u00a0\n- Dedicated mentorship to support your learning and growth.\u00a0\n- Fun and collaborative work environment where you'll learn quickly and feel supported.\u00a0\n- Team-building events and opportunities to connect across the company.\u00a0\n- Fully stocked Toronto office kitchen with snacks, drinks, games, and top-notch kitchen appliances.\u00a0\n- Frequent in-office and company-wide events to stay connected and engaged.\u00a0\n- Make a direct impact on Kepler's growth and success.\u00a0\n- We\u2019re a certified Great Place to Work\u00ae seven years in a row.\u00a0\n\n\nAs a Guidance, Navigation and Control (GNC) Software Intern at Kepler, you will contribute to the development of software and testing infrastructure that supports the design, verification, and validation of spacecraft GNC systems. Working alongside experienced GNC and software engineers, you will help develop closed-loop hardware-in-the-loop (HIL) simulation capabilities, hardware emulators, and device drivers. You will also contribute to the integration of AI-enabled engineering workflows to improve development efficiency, testing automation, and data analysis. This role offers hands-on experience at the intersection of spacecraft dynamics, embedded software, hardware integration, and simulation.\n",
+      "level": "intern",
       "countries": [
         "ca"
-      ]
-    },
-    {
-      "id": "4ee735d714e74a95",
-      "source": "workday",
-      "company": "Ciena",
-      "title": "Embedded Software Engineer - New Grad",
-      "location": "Ottawa",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R032175",
-      "posted_at": null,
-      "term": null,
-      "level": "newgrad",
-      "countries": [
-        "ca"
-      ]
+      ],
+      "first_seen": "2026-12-23T21:34:32.185919+00:00"
     },
     {
       "id": "f920a359fabba237",
@@ -212,6 +227,34 @@
       "posted_at": "2026-07-21T18:59:53.642000+00:00",
       "term": null,
       "description": "",
+      "level": "intern",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
+      "id": "e3f99a765f711d82",
+      "source": "workday",
+      "company": "Bank of Montreal (Privileged)",
+      "title": "Software Developer, Summer 2027 (Co-op/Internship) - 4 Months",
+      "location": "Toronto, ON, CAN",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
+      "id": "c5f31bbedec8ac9f",
+      "source": "workday",
+      "company": "Bank of Montreal (Privileged)",
+      "title": "Junior Software Developer, Summer 2027 (Co-op/Internship) - 8 Months",
+      "location": "Toronto, ON, CAN",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565",
+      "posted_at": null,
+      "term": null,
       "level": "intern",
       "countries": [
         "ca"
@@ -336,45 +379,17 @@
       ]
     },
     {
-      "id": "caae828e0013eea5",
+      "id": "d35eb19f3b1396b1",
       "source": "workday",
-      "company": "Marvell (Careers 2)",
-      "title": "Machine Learning Engineer Intern, BS/MS - Summer 2027",
-      "location": "Santa Clara, CA",
-      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Machine-Learning-Engineer-Intern--BS-MS---Summer-2027_2604989",
+      "company": "Motorola Solutions",
+      "title": "Firmware Validation, Co-Op",
+      "location": "Vancouver, Canada",
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Vancouver-Canada/Firmware-Validation--Co-Op_R71836",
       "posted_at": null,
       "term": null,
       "level": "intern",
       "countries": [
-        "us"
-      ]
-    },
-    {
-      "id": "50ff69b418b180f0",
-      "source": "workday",
-      "company": "NVIDIA",
-      "title": "NVIDIA 2027 Internships: Autonomous Vehicles and Robotics",
-      "location": "US, CA, Santa Clara",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Autonomous-Vehicles-and-Robotics_JR2023496",
-      "posted_at": null,
-      "term": null,
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
-      "id": "61c80bb63db8f10c",
-      "source": "workday",
-      "company": "NVIDIA",
-      "title": "NVIDIA 2027 Internships: Deep Learning",
-      "location": "US, CA, Santa Clara",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning_JR2023497-1",
-      "posted_at": null,
-      "term": null,
-      "level": "intern",
-      "countries": [
-        "us"
+        "ca"
       ]
     },
     {
@@ -605,6 +620,76 @@
       "term": null,
       "description": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead.\n\u00a0\nAt the heart of Veeva are our values: Do the Right Thing, Customer Success, Employee Success, and Speed. We're not just any public company \u2013 we made history in 2021 by becoming a\u00a0public benefit corporation\u00a0(PBC), legally bound to balancing the interests of customers, employees, society, and investors.\n\u00a0\nAs a\u00a0Work Anywhere\u00a0company, we support your flexibility to work from home or in the office, so you can thrive in your ideal environment.\n\u00a0\nJoin us in\u00a0transforming the life sciences industry, committed to making a positive impact on its customers, employees, and communities.\n\n\nThe Role\u00a0\nWe're hiring experienced Software Engineers in Test to work on Site Vault, a rapidly growing SaaS platform product in the Life Sciences industry encompassing the fields of pharmaceuticals, biotechnology, and medical devices.\u00a0\nAs part of our Quality Assurance and Release Engineering team, you'll be responsible for functional and automation testing to deliver a top-quality SaaS product. This is a hands-on position playing a vital role in ensuring customer success with each new release.\u00a0\nIf you are an experienced Quality Engineering professional ready to make an impact and take your career to the next level, we want to hear from you. In our fast-paced environment, you'll be involved in the product development process, taking pride in building great software. You'll collaborate with like-minded engineers in a high-energy setting and leverage your existing skills to learn and grow with us.\n",
       "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "4b418cc4324dbe40",
+      "source": "workday",
+      "company": "Cadence (University)",
+      "title": "Software Engineering Intern - Circuit Simulation infrastructure",
+      "location": "SAN JOSE",
+      "url": "https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/SAN-JOSE/Software-Engineering-Intern---Circuit-Simulation-infrastructure_R57254",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "4a957c97983940cf",
+      "source": "workday",
+      "company": "Adobe",
+      "title": "2027 University Graduate - Research Scientist/Engineer",
+      "location": "San Francisco",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173600",
+      "posted_at": null,
+      "term": null,
+      "level": "newgrad",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "8b3f9bbd2cb058ad",
+      "source": "workday",
+      "company": "Adobe",
+      "title": "2027 University Graduate - Research Scientist/Engineer",
+      "location": "San Jose",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173589",
+      "posted_at": null,
+      "term": null,
+      "level": "newgrad",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "38be358fa33026db",
+      "source": "workday",
+      "company": "Adobe",
+      "title": "2027 University Graduate - Machine Learning Engineer",
+      "location": "San Jose",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575",
+      "posted_at": null,
+      "term": null,
+      "level": "newgrad",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "059fd38826b7ef81",
+      "source": "workday",
+      "company": "Adobe",
+      "title": "2027 University Graduate - Research Scientist/Engineer",
+      "location": "Seattle",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582",
+      "posted_at": null,
+      "term": null,
+      "level": "newgrad",
       "countries": [
         "us"
       ]
@@ -1179,21 +1264,6 @@
       "first_seen": "2026-12-08T02:08:10.078610+00:00"
     },
     {
-      "id": "7ac099c46dc6df90",
-      "source": "greenhouse",
-      "company": "Affirm",
-      "title": "Software Engineer II, Backend",
-      "location": "Remote US",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8196112003",
-      "posted_at": "2026-11-06T17:47:37-05:00",
-      "term": null,
-      "description": "At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. The Engineering team builds systems that power Affirm\u2019s mission. We take pride in our craft, building reliable, performant, and scalable solutions that touch every part of the business. Whether we\u2019re enabling new ways to pay, ensuring our platforms can scale to the most demanding levels in the industry, or developing seamless servicing experiences, our focus is on solving complex problems through exceptional engineering. You will be matched with a team after completing the interview evaluation process. Your recruiter will work closely with you throughout the process to understand your interests and experience to find the strongest team fit.&nbsp; What you\u2019ll do With the support of your team\u2019s tech lead and manager, you will break down larger projects into individual tasks, deliver them in multiple phases, and collaborate with others to ensure timely delivery of your work. You will support your peers and stakeholders in the product development lifecycle by collaborating with product management, design &amp; analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs. You will support the operations and availability of your team\u2019s artifacts by creating and monitoring metrics, escalating when needed, and supporting \u201ckeep the lights on\u201d &amp; on-call efforts. You will contribute to a sense of community on your team by engaging in growth and development activities such as participation in the interview process. What we look for You have a total of 1.5+ years of experience as a software engineer. You have experience designing, developing and launching backend systems and are proficient in one of Python or Kotlin. You are familiar with the building blocks of distributed systems, and the technologies like AWS, MySQL and Kubernetes. You have mastered taking a simple problem or business scenario into a solution that interacts with multiple software components, and executing on it by writing clear, easily understood, well tested and extensible code. You are comfortable navigating a large code base, debugging others' code, and providing feedback to other engineers through code reviews. Your experience demonstrates that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your stakeholders. You have strong verbal and written communication skills that support effective collaboration with our global engineering team. This position requires either equivalent practical experience or a Bachelor\u2019s degree in a related field. &nbsp; Base Pay Grade - L Equity Grade - 6 Employees new to Affirm&nbsp; typically come in at the start of the pay range . Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills. Base pay is part of a total compensation package that may include equity rewards, monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents.) USA base pay range (CA, WA, NY, NJ, CT) per year:&nbsp; 165,000 &nbsp;-&nbsp; 225,000 USD USA base pay range (all other U.S. states) per year:&nbsp; 146,000 &nbsp;-&nbsp; 206,000 USD #LI-Remote Remote-first with flexibility built in Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience. Benefits designed for you Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights: Health coverage at no cost: We cover 100% of premiums for employees and their dependents. Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you. Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to. Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount. We\u2019re committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we\u2019re happy to help. For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law. By clicking \"Submit Application,\" you acknowledge that you have read Affirm's&nbsp; Global Candidate Privacy Notice and consent to the use of your personal information as described.",
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
       "id": "9f6f1c9ae213deca",
       "source": "greenhouse",
       "company": "Affirm",
@@ -1208,6 +1278,21 @@
         "ca"
       ],
       "first_seen": "2026-11-18T03:17:19.255660+00:00"
+    },
+    {
+      "id": "7ac099c46dc6df90",
+      "source": "greenhouse",
+      "company": "Affirm",
+      "title": "Software Engineer II, Backend",
+      "location": "Remote US",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8196112003",
+      "posted_at": "2026-11-06T17:47:37-05:00",
+      "term": null,
+      "description": "At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. The Engineering team builds systems that power Affirm\u2019s mission. We take pride in our craft, building reliable, performant, and scalable solutions that touch every part of the business. Whether we\u2019re enabling new ways to pay, ensuring our platforms can scale to the most demanding levels in the industry, or developing seamless servicing experiences, our focus is on solving complex problems through exceptional engineering. You will be matched with a team after completing the interview evaluation process. Your recruiter will work closely with you throughout the process to understand your interests and experience to find the strongest team fit.&nbsp; What you\u2019ll do With the support of your team\u2019s tech lead and manager, you will break down larger projects into individual tasks, deliver them in multiple phases, and collaborate with others to ensure timely delivery of your work. You will support your peers and stakeholders in the product development lifecycle by collaborating with product management, design &amp; analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs. You will support the operations and availability of your team\u2019s artifacts by creating and monitoring metrics, escalating when needed, and supporting \u201ckeep the lights on\u201d &amp; on-call efforts. You will contribute to a sense of community on your team by engaging in growth and development activities such as participation in the interview process. What we look for You have a total of 1.5+ years of experience as a software engineer. You have experience designing, developing and launching backend systems and are proficient in one of Python or Kotlin. You are familiar with the building blocks of distributed systems, and the technologies like AWS, MySQL and Kubernetes. You have mastered taking a simple problem or business scenario into a solution that interacts with multiple software components, and executing on it by writing clear, easily understood, well tested and extensible code. You are comfortable navigating a large code base, debugging others' code, and providing feedback to other engineers through code reviews. Your experience demonstrates that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your stakeholders. You have strong verbal and written communication skills that support effective collaboration with our global engineering team. This position requires either equivalent practical experience or a Bachelor\u2019s degree in a related field. &nbsp; Base Pay Grade - L Equity Grade - 6 Employees new to Affirm&nbsp; typically come in at the start of the pay range . Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills. Base pay is part of a total compensation package that may include equity rewards, monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents.) USA base pay range (CA, WA, NY, NJ, CT) per year:&nbsp; 165,000 &nbsp;-&nbsp; 225,000 USD USA base pay range (all other U.S. states) per year:&nbsp; 146,000 &nbsp;-&nbsp; 206,000 USD #LI-Remote Remote-first with flexibility built in Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience. Benefits designed for you Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights: Health coverage at no cost: We cover 100% of premiums for employees and their dependents. Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you. Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to. Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount. We\u2019re committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we\u2019re happy to help. For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law. By clicking \"Submit Application,\" you acknowledge that you have read Affirm's&nbsp; Global Candidate Privacy Notice and consent to the use of your personal information as described.",
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
     },
     {
       "id": "afc17ec972423f9b",
@@ -1226,21 +1311,6 @@
       "first_seen": "2026-11-16T13:06:25.965995+00:00"
     },
     {
-      "id": "ac8220a18f748b2d",
-      "source": "greenhouse",
-      "company": "Affirm",
-      "title": "Software Engineer II, Fullstack (App Experience)",
-      "location": "Remote Canada",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/7819447003",
-      "posted_at": "2026-08-21T13:28:20-04:00",
-      "term": null,
-      "description": "At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. The Marketplace and App Experience domain is the main pillar of our core consumer strategy, driving the user journey across all of our frontend surfaces: Mobile and Web. The teams span across multiple products and areas to engage and provide value to our customers, starting with the Home hub in the app or website, which expands into the various product offers and journeys a user can embark on with Affirm. This role will be at the forefront of our front-end facing cross-team projects, working closely with other teams and engineers across our mobile and web technologies, while also evolving and collaborating with every product experience team at Affirm. What You'll Do \u00b7 With the support of your team\u2019s tech lead and manager, you will break down larger projects into individual tasks, deliver them in multiple phases, and collaborate with others to ensure timely delivery of your work. \u00b7 You will support your peers and stakeholders in the product development lifecycle by collaborating with product management, design &amp; analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs. \u00b7 You will support the operations and availability of your team\u2019s artifacts by creating and monitoring metrics, escalating when needed, and supporting \u201ckeep the lights on\u201d &amp; on-call efforts. \u00b7 You will contribute to a sense of community on your team by engaging in growth and development activities such as participation in the interview process. What We Look For \u00b7 You have a total of 1.5+ years of experience as a software engineer. \u00b7 You have experience designing, developing and launching APIs at scale using languages like Kotlin or Python. \u00b7 You have experience shipping web apps using declarative UI frameworks like React or Vue \u00b7 You have experience shipping mobile apps using native or cross-platform languages like React Native \u00b7 You have mastered taking a simple problem or business scenario into a solution that interacts with multiple software components, and executing on it by writing clear, easily understood, well tested and extensible code. \u00b7 You are comfortable navigating a large code base, debugging others' code, and providing feedback to other engineers through code reviews. \u00b7 Your experience demonstrates that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your stakeholders. \u00b7 You have strong verbal and written communication skills that support effective collaboration with our global engineering team. \u00b7 This position requires either equivalent practical experience or a Bachelor\u2019s degree in a related field. Base Pay Grade - L Equity Grade - 5 Employees new to Affirm typically come in at the start of the pay range. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills. Base pay is part of a total compensation package that may include monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents). In addition, the employees may be eligible for equity rewards offered by Affirm Holdings, Inc. (parent company). CAN base pay range per year: CAD $133,000 - $183,000 Location - Remote Canada This remote role is open only to candidates residing in Alberta, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Nova Scotia, Ontario, Prince Edward Island, or Saskatchewan. #LI-Remote &nbsp; Remote-first with flexibility built in Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience. Benefits designed for you Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights: Health coverage at no cost: We cover 100% of premiums for employees and their dependents. Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you. Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to. Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount. We\u2019re committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we\u2019re happy to help. For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law. By clicking \"Submit Application,\" you acknowledge that you have read Affirm's&nbsp; Global Candidate Privacy Notice and consent to the use of your personal information as described.",
-      "level": "intern",
-      "countries": [
-        "ca"
-      ]
-    },
-    {
       "id": "b84193792e66ff4b",
       "source": "greenhouse",
       "company": "Affirm",
@@ -1256,15 +1326,15 @@
       ]
     },
     {
-      "id": "5b454c67e3a2c4ef",
+      "id": "ac8220a18f748b2d",
       "source": "greenhouse",
       "company": "Affirm",
-      "title": "Software Engineer II, Fullstack (Capital Orchestration)",
+      "title": "Software Engineer II, Fullstack (App Experience)",
       "location": "Remote Canada",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/7749753003",
-      "posted_at": "2026-06-02T17:43:02-04:00",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7819447003",
+      "posted_at": "2026-08-21T13:28:20-04:00",
       "term": null,
-      "description": "At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. Affirm is reinventing credit to make it more honest and friendly, giving consumers the flexibility to buy now and pay later without any hidden fees or compounding interest. We are looking for a passionate engineer to join our Capital Orchestration team, which is responsible for providing liquidity to Affirm by enabling the sale and collateralization of Affirm loan assets. To achieve this, our team develops a robust and extensible platform for on-demand transactions with low operational risk that scales to billions of dollars of collateral movement each month. In simpler terms, we help ensure Affirm has enough money to originate loans, pay merchants, and continue to grow. What You'll Do Affirm-wide: With the support of your team\u2019s tech lead and manager, you will break down larger projects into individual tasks, deliver them in multiple phases, and collaborate with others to ensure timely delivery of your work. You will support your peers and stakeholders in the product development lifecycle by collaborating with product management, design &amp; analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs. You will support the operations and availability of your team\u2019s artifacts by creating and monitoring metrics, escalating when needed, and supporting \u201ckeep the lights on\u201d &amp; on-call efforts. You will contribute to a sense of community on your team by engaging in growth and development activities such as participation in the interview process. &nbsp; Team-specific: Build a foundational platform enabling us to reconcile each transaction across systems, partners, and cash movements. Build and integrate data pipelines from a variety of products and systems. Build intuitive and thoughtful user experiences to streamline the workflows of our business counterparts. Develop a deep understanding of the capital systems which power and fund Affirm. Partner with engineers on the team to help improve designs, code quality, and testing. Collaborate with product managers and business counterparts to design best-in-class systems and processes. Partner with other engineering teams who provide infrastructure, build financial products, and perform financial transactions at Affirm. What We Look For Affirm-wide: You have a total of 1.5+ years of experience as a software engineer. You have mastered taking a simple problem or business scenario into a solution that interacts with multiple software components, and executing on it by writing clear, easily understood, well tested and extensible code. You are comfortable navigating a large code base, debugging others' code, and providing feedback to other engineers through code reviews. Your experience demonstrates that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your stakeholders. You have strong verbal and written communication skills that support effective collaboration with our global engineering team. This position requires either equivalent practical experience or a Bachelor\u2019s degree in a related field. &nbsp; Team-specific: Someone who is proactive, organized, curious, and a self-starter. Fluency in full stack web development, back end development, event processing, or batch processing. Experience in designing, building, launching, and maintaining products at scale. Strong cross-team communication and collaboration skills. Proficiency with agentic coding. Knowledge of Python, JavaScript/React, Airflow, Spark, Horizon Portal, and SQL is a plus. Base Pay Grade - L Equity Grade - Canada 5 Employees new to Affirm typically come in at the start of the pay range. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills. Base pay is part of a total compensation package that may include monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents). In addition, the employees may be eligible for equity rewards offered by Affirm Holdings, Inc. (parent company). CAN base pay range per year: $128,000 - $183,000 $CAD. This remote role is open only to candidates residing in Alberta, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Nova Scotia, Ontario, Prince Edward Island, or Saskatchewan. #LI-Remote Remote-first with flexibility built in Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience. Benefits designed for you Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights: Health coverage at no cost: We cover 100% of premiums for employees and their dependents. Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you. Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to. Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount. We\u2019re committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we\u2019re happy to help. For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law. By clicking \"Submit Application,\" you acknowledge that you have read Affirm's&nbsp; Global Candidate Priva",
+      "description": "At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. The Marketplace and App Experience domain is the main pillar of our core consumer strategy, driving the user journey across all of our frontend surfaces: Mobile and Web. The teams span across multiple products and areas to engage and provide value to our customers, starting with the Home hub in the app or website, which expands into the various product offers and journeys a user can embark on with Affirm. This role will be at the forefront of our front-end facing cross-team projects, working closely with other teams and engineers across our mobile and web technologies, while also evolving and collaborating with every product experience team at Affirm. What You'll Do \u00b7 With the support of your team\u2019s tech lead and manager, you will break down larger projects into individual tasks, deliver them in multiple phases, and collaborate with others to ensure timely delivery of your work. \u00b7 You will support your peers and stakeholders in the product development lifecycle by collaborating with product management, design &amp; analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs. \u00b7 You will support the operations and availability of your team\u2019s artifacts by creating and monitoring metrics, escalating when needed, and supporting \u201ckeep the lights on\u201d &amp; on-call efforts. \u00b7 You will contribute to a sense of community on your team by engaging in growth and development activities such as participation in the interview process. What We Look For \u00b7 You have a total of 1.5+ years of experience as a software engineer. \u00b7 You have experience designing, developing and launching APIs at scale using languages like Kotlin or Python. \u00b7 You have experience shipping web apps using declarative UI frameworks like React or Vue \u00b7 You have experience shipping mobile apps using native or cross-platform languages like React Native \u00b7 You have mastered taking a simple problem or business scenario into a solution that interacts with multiple software components, and executing on it by writing clear, easily understood, well tested and extensible code. \u00b7 You are comfortable navigating a large code base, debugging others' code, and providing feedback to other engineers through code reviews. \u00b7 Your experience demonstrates that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your stakeholders. \u00b7 You have strong verbal and written communication skills that support effective collaboration with our global engineering team. \u00b7 This position requires either equivalent practical experience or a Bachelor\u2019s degree in a related field. Base Pay Grade - L Equity Grade - 5 Employees new to Affirm typically come in at the start of the pay range. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills. Base pay is part of a total compensation package that may include monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents). In addition, the employees may be eligible for equity rewards offered by Affirm Holdings, Inc. (parent company). CAN base pay range per year: CAD $133,000 - $183,000 Location - Remote Canada This remote role is open only to candidates residing in Alberta, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Nova Scotia, Ontario, Prince Edward Island, or Saskatchewan. #LI-Remote &nbsp; Remote-first with flexibility built in Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience. Benefits designed for you Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights: Health coverage at no cost: We cover 100% of premiums for employees and their dependents. Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you. Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to. Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount. We\u2019re committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we\u2019re happy to help. For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law. By clicking \"Submit Application,\" you acknowledge that you have read Affirm's&nbsp; Global Candidate Privacy Notice and consent to the use of your personal information as described.",
       "level": "intern",
       "countries": [
         "ca"
@@ -1283,6 +1353,21 @@
       "level": "intern",
       "countries": [
         "us"
+      ]
+    },
+    {
+      "id": "5b454c67e3a2c4ef",
+      "source": "greenhouse",
+      "company": "Affirm",
+      "title": "Software Engineer II, Fullstack (Capital Orchestration)",
+      "location": "Remote Canada",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7749753003",
+      "posted_at": "2026-06-02T17:43:02-04:00",
+      "term": null,
+      "description": "At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. Affirm is reinventing credit to make it more honest and friendly, giving consumers the flexibility to buy now and pay later without any hidden fees or compounding interest. We are looking for a passionate engineer to join our Capital Orchestration team, which is responsible for providing liquidity to Affirm by enabling the sale and collateralization of Affirm loan assets. To achieve this, our team develops a robust and extensible platform for on-demand transactions with low operational risk that scales to billions of dollars of collateral movement each month. In simpler terms, we help ensure Affirm has enough money to originate loans, pay merchants, and continue to grow. What You'll Do Affirm-wide: With the support of your team\u2019s tech lead and manager, you will break down larger projects into individual tasks, deliver them in multiple phases, and collaborate with others to ensure timely delivery of your work. You will support your peers and stakeholders in the product development lifecycle by collaborating with product management, design &amp; analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs. You will support the operations and availability of your team\u2019s artifacts by creating and monitoring metrics, escalating when needed, and supporting \u201ckeep the lights on\u201d &amp; on-call efforts. You will contribute to a sense of community on your team by engaging in growth and development activities such as participation in the interview process. &nbsp; Team-specific: Build a foundational platform enabling us to reconcile each transaction across systems, partners, and cash movements. Build and integrate data pipelines from a variety of products and systems. Build intuitive and thoughtful user experiences to streamline the workflows of our business counterparts. Develop a deep understanding of the capital systems which power and fund Affirm. Partner with engineers on the team to help improve designs, code quality, and testing. Collaborate with product managers and business counterparts to design best-in-class systems and processes. Partner with other engineering teams who provide infrastructure, build financial products, and perform financial transactions at Affirm. What We Look For Affirm-wide: You have a total of 1.5+ years of experience as a software engineer. You have mastered taking a simple problem or business scenario into a solution that interacts with multiple software components, and executing on it by writing clear, easily understood, well tested and extensible code. You are comfortable navigating a large code base, debugging others' code, and providing feedback to other engineers through code reviews. Your experience demonstrates that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your stakeholders. You have strong verbal and written communication skills that support effective collaboration with our global engineering team. This position requires either equivalent practical experience or a Bachelor\u2019s degree in a related field. &nbsp; Team-specific: Someone who is proactive, organized, curious, and a self-starter. Fluency in full stack web development, back end development, event processing, or batch processing. Experience in designing, building, launching, and maintaining products at scale. Strong cross-team communication and collaboration skills. Proficiency with agentic coding. Knowledge of Python, JavaScript/React, Airflow, Spark, Horizon Portal, and SQL is a plus. Base Pay Grade - L Equity Grade - Canada 5 Employees new to Affirm typically come in at the start of the pay range. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills. Base pay is part of a total compensation package that may include monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents). In addition, the employees may be eligible for equity rewards offered by Affirm Holdings, Inc. (parent company). CAN base pay range per year: $128,000 - $183,000 $CAD. This remote role is open only to candidates residing in Alberta, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Nova Scotia, Ontario, Prince Edward Island, or Saskatchewan. #LI-Remote Remote-first with flexibility built in Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience. Benefits designed for you Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights: Health coverage at no cost: We cover 100% of premiums for employees and their dependents. Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you. Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to. Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount. We\u2019re committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we\u2019re happy to help. For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law. By clicking \"Submit Application,\" you acknowledge that you have read Affirm's&nbsp; Global Candidate Priva",
+      "level": "intern",
+      "countries": [
+        "ca"
       ]
     },
     {
@@ -4941,6 +5026,25 @@
       ]
     },
     {
+      "id": "787a792f15f98291",
+      "source": "simplify",
+      "company": "NVIDIA",
+      "title": "Autonomous Vehicles and Robotics Intern",
+      "location": "Santa Clara, CA",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Autonomous-Vehicles-and-Robotics_JR2023496",
+      "posted_at": "2026-08-19T00:00:00+00:00",
+      "term": "Summer 2027",
+      "degrees": [
+        "Bachelor's",
+        "Master's",
+        "PhD"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
       "id": "aa3f0f3a22424756",
       "source": "simplify",
       "company": "ByteDance",
@@ -5007,25 +5111,6 @@
       "countries": [
         "us"
       ]
-    },
-    {
-      "id": "55af392f3998ad99",
-      "source": "simplify",
-      "company": "Peak Energy",
-      "title": "Systems Integration and Test Engineer Intern - Winter 2027",
-      "location": "Burlingame, CA",
-      "url": "https://peakenergy.com/get-in-touch/careers/jobs?job_id=5185852007&gh_jid=5185852007",
-      "posted_at": "2026-07-13T22:11:14+00:00",
-      "term": "Winter 2027",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ],
-      "first_seen": "2026-11-09T09:44:16.443136+00:00"
     },
     {
       "id": "f91d8385d53f87b2",
@@ -8841,23 +8926,6 @@
       ]
     },
     {
-      "id": "49f0e85e40e5565e",
-      "source": "simplify",
-      "company": "Brunswick",
-      "title": "G3 Software Engineer Intern",
-      "location": "Oshkosh, WI",
-      "url": "https://brunswick.wd1.myworkdayjobs.com/en-US/search/job/Oshkosh-WI/Mercury-Marine--Software-Validation-Intern_JR-051160",
-      "posted_at": "2026-08-25T00:00:00+00:00",
-      "term": "Summer 2027",
-      "degrees": [
-        "Bachelor's"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
       "id": "3967c50122f452fe",
       "source": "simplify",
       "company": "KLA",
@@ -9260,6 +9328,24 @@
       "posted_at": "2026-10-22T22:18:31+00:00",
       "term": "Summer 2027",
       "degrees": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "cf76288a6a320b6e",
+      "source": "simplify",
+      "company": "Peak Energy",
+      "title": "Systems Integration and Test Engineer Intern",
+      "location": "Burlingame, CA",
+      "url": "https://peakenergy.com/get-in-touch/careers/jobs?job_id=5272567007&gh_jid=5272567007",
+      "posted_at": "2026-10-22T22:38:04+00:00",
+      "term": "Summer 2027",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
       "level": "intern",
       "countries": [
         "us"
@@ -12224,24 +12310,6 @@
       "first_seen": "2026-11-20T03:04:36.719246+00:00"
     },
     {
-      "id": "b64590a086011236",
-      "source": "simplify",
-      "company": "Vertiv",
-      "title": "AI Intern",
-      "location": "Westerville, OH; Fort Lauderdale, FL; Huntsville, AL",
-      "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286621",
-      "posted_at": "2026-11-19T23:46:55+00:00",
-      "term": "Summer 2027",
-      "degrees": [
-        "Bachelor's"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ],
-      "first_seen": "2026-11-20T03:04:36.719246+00:00"
-    },
-    {
       "id": "adc79b151363c027",
       "source": "simplify",
       "company": "LinkedIn",
@@ -13634,25 +13702,6 @@
       "first_seen": "2026-11-28T01:27:02.553346+00:00"
     },
     {
-      "id": "95c2274971595c62",
-      "source": "simplify",
-      "company": "State Street",
-      "title": "Agentic AI Engineer Intern",
-      "location": "Quincy, MA; Burlington, MA",
-      "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/Agentic-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801277",
-      "posted_at": "2026-11-18T00:00:00+00:00",
-      "term": "Winter 2027; Summer 2027",
-      "degrees": [
-        "Bachelor's",
-        "Master's",
-        "PhD"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
       "id": "68859b217f18cffd",
       "source": "simplify",
       "company": "State Street",
@@ -14030,24 +14079,6 @@
       "location": "Farmingdale, NY",
       "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Farmingdale-NY/Software-Engineering-Internship_R17948",
       "posted_at": "2026-09-09T00:00:00+00:00",
-      "term": "Summer 2027",
-      "degrees": [
-        "Bachelor's"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ],
-      "first_seen": "2026-11-29T10:15:02.578593+00:00"
-    },
-    {
-      "id": "c2be236d899bb0cd",
-      "source": "simplify",
-      "company": "TTM Technologies",
-      "title": "Software Engineer Intern",
-      "location": "Syracuse, NY",
-      "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Software-Engineering-Intern---Summer-2027_R18253",
-      "posted_at": "2026-11-06T00:00:00+00:00",
       "term": "Summer 2027",
       "degrees": [
         "Bachelor's"
@@ -15670,25 +15701,6 @@
       "posted_at": "2026-12-07T00:00:00+00:00",
       "term": "Summer 2027",
       "degrees": [
-        "Master's"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ],
-      "first_seen": "2026-12-08T05:00:12.597523+00:00"
-    },
-    {
-      "id": "6fd19240c7a1067d",
-      "source": "simplify",
-      "company": "Underwriters Laboratories",
-      "title": "Data Science Intern",
-      "location": "Remote in USA",
-      "url": "https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1",
-      "posted_at": "2026-12-07T00:00:00+00:00",
-      "term": "Summer 2027",
-      "degrees": [
-        "Bachelor's",
         "Master's"
       ],
       "level": "intern",
@@ -18131,25 +18143,6 @@
       "first_seen": "2026-12-16T23:03:09.413508+00:00"
     },
     {
-      "id": "5ea22bd52ad7150a",
-      "source": "simplify",
-      "company": "Barracuda Networks",
-      "title": "Data Engineer Intern",
-      "location": "Campbell, CA",
-      "url": "https://jobs.jobvite.com/barracuda-networks-inc/job/otqcBfwq?nl=1&nl=1&fr=false",
-      "posted_at": "2026-12-16T19:57:15+00:00",
-      "term": "Summer 2027",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ],
-      "first_seen": "2026-12-16T23:03:09.413508+00:00"
-    },
-    {
       "id": "63c7d2c9ddfd4b47",
       "source": "simplify",
       "company": "Schneider Electric",
@@ -18700,21 +18693,6 @@
       "first_seen": "2026-12-17T12:54:17.213832+00:00"
     },
     {
-      "id": "53d48367b51e47a9",
-      "source": "simplify",
-      "company": "Bank of Montreal",
-      "title": "Junior Software Developer Co-op Intern",
-      "location": "Toronto, ON, Canada",
-      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565",
-      "posted_at": "2026-11-30T00:00:00+00:00",
-      "term": "Summer 2027",
-      "degrees": null,
-      "level": "intern",
-      "countries": [
-        "ca"
-      ]
-    },
-    {
       "id": "ed2fbb9446f6c25f",
       "source": "simplify",
       "company": "Beta Technologies",
@@ -18729,21 +18707,6 @@
         "us"
       ],
       "first_seen": "2026-12-17T12:54:17.213832+00:00"
-    },
-    {
-      "id": "8d485eed85efc51b",
-      "source": "simplify",
-      "company": "Bank of Montreal",
-      "title": "Software Developer Co-op Intern",
-      "location": "Toronto, ON, Canada",
-      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568",
-      "posted_at": "2026-11-30T00:00:00+00:00",
-      "term": "Summer 2027",
-      "degrees": null,
-      "level": "intern",
-      "countries": [
-        "ca"
-      ]
     },
     {
       "id": "f91a7df3dbc7edb4",
@@ -18911,24 +18874,6 @@
         "us"
       ],
       "first_seen": "2026-12-17T12:54:17.213832+00:00"
-    },
-    {
-      "id": "81ced38e40f4629d",
-      "source": "simplify",
-      "company": "Vertiv",
-      "title": "AI Intern",
-      "location": "Westerville, OH; Fort Lauderdale, FL; Huntsville, AL",
-      "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061",
-      "posted_at": "2026-12-17T15:19:47+00:00",
-      "term": "Winter 2027",
-      "degrees": [
-        "Bachelor's"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ],
-      "first_seen": "2026-12-17T19:00:26.691050+00:00"
     },
     {
       "id": "e04bbfc64810b415",
@@ -19569,22 +19514,6 @@
       ]
     },
     {
-      "id": "4c5894a1ca93e49b",
-      "source": "simplify",
-      "company": "Elevance Health",
-      "title": "Data Analytics Intern",
-      "location": "Indianapolis, IN",
-      "url": "https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Data-Analytics-Intern--Summer-2027_JR208613",
-      "posted_at": "2026-12-18T00:00:00+00:00",
-      "term": "Summer 2027",
-      "degrees": null,
-      "level": "intern",
-      "countries": [
-        "us"
-      ],
-      "first_seen": "2026-12-18T23:38:32.748001+00:00"
-    },
-    {
       "id": "4e0b97c96bfe5244",
       "source": "simplify",
       "company": "Investure",
@@ -19926,25 +19855,6 @@
       "first_seen": "2026-12-19T05:00:12.818761+00:00"
     },
     {
-      "id": "2074376191ca2731",
-      "source": "simplify",
-      "company": "Amazon",
-      "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
-      "location": "NYC",
-      "url": "https://amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program",
-      "posted_at": "2026-12-18T23:57:01+00:00",
-      "term": "Summer 2027",
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ],
-      "first_seen": "2026-12-19T05:00:12.818761+00:00"
-    },
-    {
       "id": "7e1b573f8e94a9fd",
       "source": "simplify",
       "company": "Amazon",
@@ -20271,24 +20181,6 @@
       "term": "Summer 2027",
       "degrees": [
         "PhD"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ],
-      "first_seen": "2026-12-21T23:01:00.234681+00:00"
-    },
-    {
-      "id": "f22a6b9fdd9127f6",
-      "source": "simplify",
-      "company": "Callaway Golf",
-      "title": "Artificial Intelligence Intern",
-      "location": "Carlsbad, CA",
-      "url": "https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Artificial-Intelligence_JR2023-17029",
-      "posted_at": "2026-12-21T00:00:00+00:00",
-      "term": "Summer 2027",
-      "degrees": [
-        "Bachelor's"
       ],
       "level": "intern",
       "countries": [
@@ -22779,24 +22671,6 @@
       "first_seen": "2026-12-26T12:54:15.543756+00:00"
     },
     {
-      "id": "494f05ab6bcbdd48",
-      "source": "simplify",
-      "company": "Lam Research",
-      "title": "Computational Software Engineering Intern",
-      "location": "Waltham, MA",
-      "url": "https://opportunities.lamresearch.com/job/Waltham-2027-Summer-Computational-Software-Engineering-Intern-PhD-MA-02451/1456206800/?ats=successfactors",
-      "posted_at": "2026-12-26T10:36:04+00:00",
-      "term": "Summer 2027",
-      "degrees": [
-        "PhD"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ],
-      "first_seen": "2026-12-26T12:54:15.543756+00:00"
-    },
-    {
       "id": "5dfaad3dbb2d46da",
       "source": "simplify",
       "company": "Mativ Holdings",
@@ -23544,24 +23418,6 @@
       "first_seen": "2026-12-28T16:24:07.471293+00:00"
     },
     {
-      "id": "e5190d0e60242027",
-      "source": "simplify",
-      "company": "Applied Technical Services",
-      "title": "Agentic AI Developer Intern",
-      "location": "Marietta, GA",
-      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/1821c6983d9ba3adedfe39848c720b8f/jobs/420564",
-      "posted_at": "2026-12-28T00:00:00+00:00",
-      "term": "Summer 2027",
-      "degrees": [
-        "Bachelor's"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ],
-      "first_seen": "2026-12-28T16:24:07.471293+00:00"
-    },
-    {
       "id": "85184183a652ae38",
       "source": "simplify",
       "company": "Bank of Montreal",
@@ -23688,6 +23544,301 @@
         "ca"
       ],
       "first_seen": "2026-12-28T16:24:07.471293+00:00"
+    },
+    {
+      "id": "01411c7607908f92",
+      "source": "simplify",
+      "company": "Leonardo DRS",
+      "title": "Embedded Software Engineer Intern",
+      "location": "Goleta, CA",
+      "url": "https://careers.leonardodrs.com/job/Goleta-Embedded-Software-Engineer-Intern-CA-93117/1460438200/?ats=successfactors",
+      "posted_at": "2026-12-28T19:20:53+00:00",
+      "term": "Summer 2027",
+      "degrees": [
+        "Bachelor's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-29T01:49:15.486967+00:00"
+    },
+    {
+      "id": "85dfad627a438984",
+      "source": "simplify",
+      "company": "Port Authority NY NJ",
+      "title": "Technology & Data Analytics Intern",
+      "location": "NYC",
+      "url": "https://jobs.jobvite.com/panynj/job/ocNeBfwy?nl=1&nl=1&fr=false",
+      "posted_at": "2026-12-28T19:20:39+00:00",
+      "term": "Summer 2027",
+      "degrees": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-29T01:49:15.486967+00:00"
+    },
+    {
+      "id": "33513bb1a468cc64",
+      "source": "simplify",
+      "company": "AriensCo",
+      "title": "Data Scientist Intern",
+      "location": "United States",
+      "url": "https://arienscompany.wd5.myworkdayjobs.com/external/job/Ariens-BW-Office-Building-The-Foundry/Data-Scientist-Intern_R-04360",
+      "posted_at": "2026-12-28T00:00:00+00:00",
+      "term": "Summer 2027",
+      "degrees": [
+        "Bachelor's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-29T01:49:15.486967+00:00"
+    },
+    {
+      "id": "ca175a4888bc7e39",
+      "source": "simplify",
+      "company": "Intel",
+      "title": "AI Software Engineer Intern",
+      "location": "Phoenix, AZ",
+      "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283",
+      "posted_at": "2026-12-28T00:00:00+00:00",
+      "term": "Summer 2027",
+      "degrees": [
+        "Master's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-29T01:49:15.486967+00:00"
+    },
+    {
+      "id": "24b638a9d66ee662",
+      "source": "simplify",
+      "company": "MTSI",
+      "title": "Software Development Intern",
+      "location": "St. Louis, MO",
+      "url": "https://mtsi-va.eightfold.ai/careers/job/1133916568075",
+      "posted_at": "2026-12-28T19:10:42+00:00",
+      "term": "Summer 2027",
+      "degrees": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-29T01:49:15.486967+00:00"
+    },
+    {
+      "id": "2c82f1700636989e",
+      "source": "simplify",
+      "company": "RWE",
+      "title": "AI Engineer Intern",
+      "location": "Austin, TX; Chicago, IL",
+      "url": "https://jobs.rwe.com/RWE/job/Austin-AI-Engineer-Intern,-Summer-2027-TX-78702/1462720233/?ats=successfactors",
+      "posted_at": "2026-12-28T19:04:27+00:00",
+      "term": "Summer 2027",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-29T01:49:15.486967+00:00"
+    },
+    {
+      "id": "b31fd3b70f057fdb",
+      "source": "simplify",
+      "company": "Doosan",
+      "title": "Embedded Software Engineer Intern",
+      "location": "Bismarck, ND; Fargo, ND",
+      "url": "https://jobs.doosan.com/bobcat/job/Bismarck-Embedded-Software-Engineer-Student-Experience-Summer-2027-ND-58504/1433532900/?ats=successfactors",
+      "posted_at": "2026-12-28T19:45:10+00:00",
+      "term": "Summer 2027",
+      "degrees": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-29T01:49:15.486967+00:00"
+    },
+    {
+      "id": "9991b109fe6f515a",
+      "source": "simplify",
+      "company": "Maximus",
+      "title": "Software Engineer Intern - Digital Solutions",
+      "location": "Princeton, NJ",
+      "url": "https://maximus.avature.net/careers/Job-Description/45786",
+      "posted_at": "2026-12-28T19:44:56+00:00",
+      "term": "Summer 2027",
+      "degrees": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-29T01:49:15.486967+00:00"
+    },
+    {
+      "id": "72d34211e8e26a8f",
+      "source": "simplify",
+      "company": "Keurig Dr Pepper",
+      "title": "Quality Data Analytics Intern - Quality Data Analytics, Research & Development",
+      "location": "Frisco, TX",
+      "url": "https://kdrp.eightfold.ai/careers/job/1305714951841",
+      "posted_at": "2026-12-28T19:37:00+00:00",
+      "term": "Summer 2027",
+      "degrees": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-29T01:49:15.486967+00:00"
+    },
+    {
+      "id": "78fdcae20a0f4ac4",
+      "source": "simplify",
+      "company": "Keurig Dr Pepper",
+      "title": "Maintenance Excellence Data Analyst/Industrial Engineer Co-op - Engineering/Technology",
+      "location": "Essex Junction, VT",
+      "url": "https://kdrp.eightfold.ai/careers/job/1305714520995",
+      "posted_at": "2026-12-28T19:37:03+00:00",
+      "term": "Winter 2027",
+      "degrees": [
+        "Incomplete"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-29T01:49:15.486967+00:00"
+    },
+    {
+      "id": "36b8f88432957552",
+      "source": "simplify",
+      "company": "Gallo",
+      "title": "Geospatial Data Science Intern",
+      "location": "Modesto, CA",
+      "url": "https://careers.gallo.com/job/Modesto-Geospatial-Data-Science-Internship-2027-CA-95354/1426872900/?ats=successfactors",
+      "posted_at": "2026-12-28T19:33:40+00:00",
+      "term": "Summer 2027",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-29T01:49:15.486967+00:00"
+    },
+    {
+      "id": "d464995c5f4058d6",
+      "source": "simplify",
+      "company": "Cypherpunk",
+      "title": "Software Engineer Intern",
+      "location": "NYC",
+      "url": "https://jobs.ashbyhq.com/cypherpunk/79b9582a-87bb-4540-86b9-06d2b4f30df5/application?embed=true",
+      "posted_at": "2026-12-10T00:00:00+00:00",
+      "term": "Summer 2027",
+      "degrees": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-29T01:49:15.486967+00:00"
+    },
+    {
+      "id": "2481819bb9829f3b",
+      "source": "simplify",
+      "company": "J. Wagner",
+      "title": "Analytics and AI Intern",
+      "location": "Plymouth, MN",
+      "url": "https://careers.wagner-group.com/Wagner_Spray_Tech_Corp/job/Plymouth-Analytics-and-AI-Intern-MN-55447/1467977933/?ats=successfactors",
+      "posted_at": "2026-12-28T20:10:22+00:00",
+      "term": "Summer 2027",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-29T01:49:15.486967+00:00"
+    },
+    {
+      "id": "65216eeedfce72c5",
+      "source": "simplify",
+      "company": "Beli",
+      "title": "Data Science Intern",
+      "location": "NYC",
+      "url": "https://jobs.ashbyhq.com/beli/25876312-d48f-4464-bf22-3080b0ed9187/application?embed=true",
+      "posted_at": "2026-12-24T00:00:00+00:00",
+      "term": "Summer 2027",
+      "degrees": [
+        "Bachelor's",
+        "Master's",
+        "PhD"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-29T01:49:15.486967+00:00"
+    },
+    {
+      "id": "99620b82eddde618",
+      "source": "simplify",
+      "company": "Beli",
+      "title": "Software Engineer Intern",
+      "location": "NYC",
+      "url": "https://jobs.ashbyhq.com/beli/6650a9e5-30e8-4742-979c-7bc3efe0845b/application?embed=true",
+      "posted_at": "2026-12-24T00:00:00+00:00",
+      "term": "Summer 2027",
+      "degrees": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-29T01:49:15.486967+00:00"
+    },
+    {
+      "id": "9586cdba0035c205",
+      "source": "simplify",
+      "company": "Codal",
+      "title": "Full Stack Software Engineer Intern",
+      "location": "Chicago, IL",
+      "url": "http://codal.jobs/?gh_jid=5520773008",
+      "posted_at": "2026-12-28T21:33:33+00:00",
+      "term": "Summer 2027",
+      "degrees": [
+        "Bachelor's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-29T01:49:15.486967+00:00"
+    },
+    {
+      "id": "69cf770bb14f9194",
+      "source": "simplify",
+      "company": "Boston Children's Hospital",
+      "title": "Machine Learning in Brain Image Analysis Intern - COACH College",
+      "location": "Boston, MA",
+      "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767774",
+      "posted_at": "2026-12-28T23:04:46+00:00",
+      "term": "Summer 2027",
+      "degrees": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-29T01:49:15.486967+00:00"
     },
     {
       "id": "3c8bcadc95243808",
@@ -27849,6 +28000,40 @@
       "first_seen": "2026-11-26T10:48:23.452225+00:00"
     },
     {
+      "id": "40d7055d5d2a074e",
+      "source": "simplify-newgrad",
+      "company": "Ciena",
+      "title": "Embedded Software Developer New Grad",
+      "location": "Ottawa, ON, Canada",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147",
+      "posted_at": "2026-11-24T00:00:00+00:00",
+      "term": null,
+      "degrees": [
+        "Bachelor's"
+      ],
+      "level": "newgrad",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
+      "id": "7a375f2e0af81509",
+      "source": "simplify-newgrad",
+      "company": "Ciena",
+      "title": "Embedded Software Engineer New Grad",
+      "location": "Ottawa, ON, Canada",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R032175",
+      "posted_at": "2026-11-24T00:00:00+00:00",
+      "term": null,
+      "degrees": [
+        "Bachelor's"
+      ],
+      "level": "newgrad",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
       "id": "d04f864da772ae21",
       "source": "simplify-newgrad",
       "company": "NVIDIA",
@@ -28031,42 +28216,6 @@
         "us"
       ],
       "first_seen": "2026-12-03T07:02:10.900619+00:00"
-    },
-    {
-      "id": "b55f1684ffde5c17",
-      "source": "simplify-newgrad",
-      "company": "Adobe",
-      "title": "Machine Learning Engineer New Grad",
-      "location": "San Jose, CA",
-      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575",
-      "posted_at": "2026-12-02T00:00:00+00:00",
-      "term": null,
-      "degrees": [
-        "Master's",
-        "PhD"
-      ],
-      "level": "newgrad",
-      "countries": [
-        "us"
-      ]
-    },
-    {
-      "id": "d711cc5f64c92d58",
-      "source": "simplify-newgrad",
-      "company": "Adobe",
-      "title": "Research Scientist/Engineer New Grad",
-      "location": "San Jose, CA",
-      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173589",
-      "posted_at": "2026-12-02T00:00:00+00:00",
-      "term": null,
-      "degrees": [
-        "Master's",
-        "PhD"
-      ],
-      "level": "newgrad",
-      "countries": [
-        "us"
-      ]
     },
     {
       "id": "61102fc64ea7fdf8",
@@ -29207,24 +29356,6 @@
       "first_seen": "2026-12-19T05:00:12.818761+00:00"
     },
     {
-      "id": "bcac330fb0ae167f",
-      "source": "simplify-newgrad",
-      "company": "Jack Henry",
-      "title": "Software Engineer Early Career",
-      "location": "Monett, MO; Springfield, MO",
-      "url": "https://jackhenry.avature.net/careers/JobDetail/17462",
-      "posted_at": "2026-12-18T23:41:17+00:00",
-      "term": null,
-      "degrees": [
-        "Bachelor's"
-      ],
-      "level": "newgrad",
-      "countries": [
-        "us"
-      ],
-      "first_seen": "2026-12-19T05:00:12.818761+00:00"
-    },
-    {
       "id": "2652992c3dab3a60",
       "source": "simplify-newgrad",
       "company": "Boeing",
@@ -29349,26 +29480,6 @@
         "us"
       ],
       "first_seen": "2026-12-22T06:37:08.580792+00:00"
-    },
-    {
-      "id": "71249295d02471af",
-      "source": "simplify-newgrad",
-      "company": "NVIDIA",
-      "title": "System Software Engineer New Grad",
-      "location": "United States",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573",
-      "posted_at": "2026-12-21T00:00:00+00:00",
-      "term": null,
-      "degrees": [
-        "Bachelor's",
-        "Master's",
-        "PhD"
-      ],
-      "level": "newgrad",
-      "countries": [
-        "us"
-      ],
-      "first_seen": "2026-12-22T15:50:39.043043+00:00"
     },
     {
       "id": "eed211c081597dad",
@@ -30018,6 +30129,24 @@
         "us"
       ],
       "first_seen": "2026-12-27T13:04:13.705649+00:00"
+    },
+    {
+      "id": "950409aa77057d64",
+      "source": "simplify-newgrad",
+      "company": "Leonardo DRS",
+      "title": "Test Engineer 1 New Grad",
+      "location": "Danbury, CT",
+      "url": "https://careers.leonardodrs.com/job/Danbury-Test-Engineer-I-2027-New-Grad-Opportunity-CT-06810-8147/1458454500/?ats=successfactors",
+      "posted_at": "2026-12-28T19:20:48+00:00",
+      "term": null,
+      "degrees": [
+        "Bachelor's"
+      ],
+      "level": "newgrad",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-29T01:49:15.486967+00:00"
     }
   ]
 }
