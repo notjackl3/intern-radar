@@ -1,9 +1,37 @@
 {
-  "generated_at": "2026-12-31T12:12:23.946286+00:00",
-  "open_count": 1713,
-  "new_count": 3,
+  "generated_at": "2026-12-31T20:56:03.833114+00:00",
+  "open_count": 1721,
+  "new_count": 7,
   "tier": "full",
   "jobs": [
+    {
+      "id": "e79d4366e9aeb7de",
+      "source": "workday",
+      "company": "CIBC (Campus)",
+      "title": "2027 Summer Intern  Data Science and Reporting",
+      "location": "Chicago, IL",
+      "url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-Summer-Intern--Data-Science-and-Reporting_2620124",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "b72a336dac787a68",
+      "source": "workday",
+      "company": "TD Bank",
+      "title": "Associate Software Engineer - Software Asset Management",
+      "location": "Toronto, Ontario",
+      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Associate-Software-Engineer---Software-Asset-Management_R_1517154",
+      "posted_at": null,
+      "term": null,
+      "level": "newgrad",
+      "countries": [
+        "ca"
+      ]
+    },
     {
       "id": "cbd8111076986ef7",
       "source": "greenhouse",
@@ -96,6 +124,21 @@
       ]
     },
     {
+      "id": "1376ca2ab7bc4d77",
+      "source": "workday",
+      "company": "Loblaw Companies",
+      "title": "Master Data Analyst, Co-Op",
+      "location": "2 Fraser Ave, Toronto, ON",
+      "url": "https://myview.wd3.myworkdayjobs.com/paradox_careers/job/2-Fraser-Ave-Toronto-ON/Master-Data-Analyst--Co-Op_R2000745437",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "ca"
+      ],
+      "first_seen": "2026-12-31T20:56:03.829640+00:00"
+    },
+    {
       "id": "258e58f074757ac5",
       "source": "greenhouse",
       "company": "Brave",
@@ -110,22 +153,6 @@
         "ca"
       ],
       "first_seen": "2026-11-24T02:13:56.227676+00:00"
-    },
-    {
-      "id": "0837525a856f0467",
-      "source": "lever",
-      "company": "Kepler Communications",
-      "title": "Guidance, Navigation and Control (GNC) Software Intern (May 2027) (8 months)",
-      "location": "Toronto, Ontario",
-      "url": "https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307",
-      "posted_at": "2026-12-23T19:58:24.097000+00:00",
-      "term": null,
-      "description": "At Kepler Communications, we're not just imagining the future of on-demand space connectivity - we're leading it!\n\u00a0\nOur mission is to provide real-time on-orbit connectivity for critical missions, enabling a new era of data-driven intelligence and innovation. With 33 satellites launched to date, Kepler operates the first commercial optical data relay constellation, enabling real-time, continuous space communications while supporting advanced on-orbit compute and hosted payload capabilities.\u00a0\n\u00a0\nIndustry-leading technology is only part of the story. What sets Kepler apart is our team: bold thinkers, skilled builders, and passionate problem-solvers who thrive on pushing the boundaries of\u00a0what\u2019s\u00a0possible in space. We believe great ideas come from diverse perspectives, and\u00a0we\u2019re\u00a0committed to creating an environment where you can grow, lead, and make a global impact.\u00a0\n\u00a0\nIf\u00a0you\u2019re\u00a0ready to reach higher, move faster, and do work that shapes the future space economy - this is your launchpad. Come build the future with Kepler!\u00a0\n\u00a0\n\u00a0\n\u00a0\nWhat We Offer: \n- Build and operate real satellites!\u00a0\n- Get hands-on with cutting-edge space technology and real-world engineering challenges.\u00a0\n- Dedicated mentorship to support your learning and growth.\u00a0\n- Fun and collaborative work environment where you'll learn quickly and feel supported.\u00a0\n- Team-building events and opportunities to connect across the company.\u00a0\n- Fully stocked Toronto office kitchen with snacks, drinks, games, and top-notch kitchen appliances.\u00a0\n- Frequent in-office and company-wide events to stay connected and engaged.\u00a0\n- Make a direct impact on Kepler's growth and success.\u00a0\n- We\u2019re a certified Great Place to Work\u00ae seven years in a row.\u00a0\n\n\nAs a Guidance, Navigation and Control (GNC) Software Intern at Kepler, you will contribute to the development of software and testing infrastructure that supports the design, verification, and validation of spacecraft GNC systems. Working alongside experienced GNC and software engineers, you will help develop closed-loop hardware-in-the-loop (HIL) simulation capabilities, hardware emulators, and device drivers. You will also contribute to the integration of AI-enabled engineering workflows to improve development efficiency, testing automation, and data analysis. This role offers hands-on experience at the intersection of spacecraft dynamics, embedded software, hardware integration, and simulation.\n",
-      "level": "intern",
-      "countries": [
-        "ca"
-      ],
-      "first_seen": "2026-12-23T21:34:32.185919+00:00"
     },
     {
       "id": "566e155720b1ff72",
@@ -159,6 +186,50 @@
       "first_seen": "2026-11-19T18:38:02.707087+00:00"
     },
     {
+      "id": "68a2dd398e2089ef",
+      "source": "workday",
+      "company": "Ciena",
+      "title": "Embedded Software Developer - New Grad",
+      "location": "Ottawa",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147",
+      "posted_at": null,
+      "term": null,
+      "level": "newgrad",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
+      "id": "4ee735d714e74a95",
+      "source": "workday",
+      "company": "Ciena",
+      "title": "Embedded Software Engineer - New Grad",
+      "location": "Ottawa",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R032175",
+      "posted_at": null,
+      "term": null,
+      "level": "newgrad",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
+      "id": "0837525a856f0467",
+      "source": "lever",
+      "company": "Kepler Communications",
+      "title": "Guidance, Navigation and Control (GNC) Software Intern (May 2027) (8 months)",
+      "location": "Toronto, Ontario",
+      "url": "https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307",
+      "posted_at": "2026-12-23T19:58:24.097000+00:00",
+      "term": null,
+      "description": "At Kepler Communications, we're not just imagining the future of on-demand space connectivity - we're leading it!\n\u00a0\nOur mission is to provide real-time on-orbit connectivity for critical missions, enabling a new era of data-driven intelligence and innovation. With 33 satellites launched to date, Kepler operates the first commercial optical data relay constellation, enabling real-time, continuous space communications while supporting advanced on-orbit compute and hosted payload capabilities.\u00a0\n\u00a0\nIndustry-leading technology is only part of the story. What sets Kepler apart is our team: bold thinkers, skilled builders, and passionate problem-solvers who thrive on pushing the boundaries of\u00a0what\u2019s\u00a0possible in space. We believe great ideas come from diverse perspectives, and\u00a0we\u2019re\u00a0committed to creating an environment where you can grow, lead, and make a global impact.\u00a0\n\u00a0\nIf\u00a0you\u2019re\u00a0ready to reach higher, move faster, and do work that shapes the future space economy - this is your launchpad. Come build the future with Kepler!\u00a0\n\u00a0\n\u00a0\n\u00a0\nWhat We Offer: \n- Build and operate real satellites!\u00a0\n- Get hands-on with cutting-edge space technology and real-world engineering challenges.\u00a0\n- Dedicated mentorship to support your learning and growth.\u00a0\n- Fun and collaborative work environment where you'll learn quickly and feel supported.\u00a0\n- Team-building events and opportunities to connect across the company.\u00a0\n- Fully stocked Toronto office kitchen with snacks, drinks, games, and top-notch kitchen appliances.\u00a0\n- Frequent in-office and company-wide events to stay connected and engaged.\u00a0\n- Make a direct impact on Kepler's growth and success.\u00a0\n- We\u2019re a certified Great Place to Work\u00ae seven years in a row.\u00a0\n\n\nAs a Guidance, Navigation and Control (GNC) Software Intern at Kepler, you will contribute to the development of software and testing infrastructure that supports the design, verification, and validation of spacecraft GNC systems. Working alongside experienced GNC and software engineers, you will help develop closed-loop hardware-in-the-loop (HIL) simulation capabilities, hardware emulators, and device drivers. You will also contribute to the integration of AI-enabled engineering workflows to improve development efficiency, testing automation, and data analysis. This role offers hands-on experience at the intersection of spacecraft dynamics, embedded software, hardware integration, and simulation.\n",
+      "level": "intern",
+      "countries": [
+        "ca"
+      ],
+      "first_seen": "2026-12-23T21:34:32.185919+00:00"
+    },
+    {
       "id": "f920a359fabba237",
       "source": "lever",
       "company": "Mirego",
@@ -187,6 +258,20 @@
       "level": "intern",
       "countries": [
         "ca"
+      ]
+    },
+    {
+      "id": "caae828e0013eea5",
+      "source": "workday",
+      "company": "Marvell (Careers 2)",
+      "title": "Machine Learning Engineer Intern, BS/MS - Summer 2027",
+      "location": "Santa Clara, CA",
+      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Machine-Learning-Engineer-Intern--BS-MS---Summer-2027_2604989",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
       ]
     },
     {
@@ -305,6 +390,20 @@
       "level": "intern",
       "countries": [
         "ca"
+      ]
+    },
+    {
+      "id": "5cf5aa12142fe834",
+      "source": "workday",
+      "company": "Lumentum",
+      "title": "Internship - Data Science & Analytics",
+      "location": "USA - CA - San Jose (Ridder)",
+      "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Data-Science---Analytics_20261771",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
       ]
     },
     {
@@ -681,7 +780,7 @@
       "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8294468",
       "posted_at": "2026-10-17T03:28:44-04:00",
       "term": null,
-      "description": "About the Role We are seeking a new PhD graduate Applied Scientist to help advance our experimentation platform and develop statistical and machine learning methods that support better decisions at scale. You will partner with data scientists, engineers, and business teams to design experiments, develop trustworthy analytical methods, and bring research into production. You\u2019re excited about this opportunity because you will\u2026 Design and analyze A/B tests and other experiments, and conduct exploratory and causal analyses. Research and develop statistical, causal inference, and machine learning methods for experimentation in high-noise environments. Contribute to the theoretical and engineering development of internal platforms for experimentation, causal inference, and adaptive learning, including reinforcement learning and multi-armed bandits. Develop and improve algorithms that support large-scale experimentation and computational workloads. Explore the use of large language models, active learning, information retrieval, and data augmentation to support hypothesis generation and experimentation workflows. Collaborate with engineers to implement, validate, and productionize analytical methods and platform capabilities. Partner with data scientists, engineers, and business partners on experimental design, interpretation of results, and adoption of experimentation tools. We\u2019re excited about you because\u2026 Minimum Qualifications PhD, or foreign equivalent, in mathematics, statistics, econometrics, computer science, or a related field, completed by the start date. Experience developing statistical models and applying them to real-world problems. Experience may be gained through academic research, internships, coursework, or other projects. Preferred Qualifications Research or practical experience in experimentation, causal inference, or adaptive learning. Experience translating research into software used by others. Ability to communicate technical concepts and findings to both technical and nontechnical audiences. Additional preferred experience includes the following. Experience may be gained concurrently through research, internships, coursework, or other projects. Statistical analysis using Python, R, MATLAB, SAS, or a similar tool. Analysis of large-scale datasets. SQL or NoSQL databases. Statistical methods such as hypothesis testing and regression. Development of APIs using gRPC or similar technologies. Programming in languages such as Python, Java, Scala, SQL, Kotlin, or Go. Compensation The successful candidate\u2019s starting pay will fall within the pay range listed below and is determined based on job-related factors including, but not limited to, skills, experience, qualifications, work location, and market conditions. Base salary is localized according to an employee\u2019s work location. Ranges are market-dependent and may be modified in the future. In addition to base salary, the compensation for this role includes opportunities for equity grants. Talk to your recruiter for more information. DoorDash cares about you and your overall well-being. That\u2019s why we offer a comprehensive benefits package to all regular employees, which includes a 401(k) plan with employer matching, 16 weeks of paid parental leave, wellness benefits, commuter benefits match, paid time off and paid sick leave in compliance with applicable laws (e.g. Colorado Healthy Families and Workplaces Act). DoorDash also offers medical, dental, and vision benefits, 11 paid holidays, disability and basic life insurance, family-forming assistance, and a mental health program, among others. To learn more about our benefits, visit our careers page here . See below for paid time off details: For salaried roles: flexible paid time off/vacation, plus 80 hours of paid sick time per year. For hourly roles: vacation accrued at about 1 hour for every 25.97 hours worked (e.g. about 6.7 hours/month if working 40 hours/week; about 3.4 hours/month if working 20 hours/week), and paid sick time accrued at 1 hour for every 30 hours worked (e.g. about 5.8 hours/month if working 40 hours/week; about 2.9 hours/month if working 20 hours/week). The national base pay range for this position within the United States, including Illinois and Colorado. $130,600 &mdash; $192,000 USD About DoorDash At DoorDash, our mission to empower local economies shapes how our team members move quickly, learn, and reiterate in order to make impactful decisions that display empathy for our range of users\u2014from Dashers to merchant partners to consumers. We are a technology and logistics company that started by enabling door-to-door delivery, and we are looking for team members who can help us go from a company that is known as the place you order food to a company that people turn to for any and all goods. DoorDash is growing rapidly and changing constantly, which gives our team members the opportunity to share their unique perspectives, solve new challenges, and own their careers. We're committed to supporting employees\u2019 happiness, healthiness, and overall well-being by providing comprehensive benefits and perks including premium healthcare, wellness expense reimbursement, paid parental leave and more. Our Commitment to Diversity and Inclusion We\u2019re committed to growing and empowering a more inclusive community within our company, industry, and cities. That\u2019s why we hire and cultivate diverse teams of people from all backgrounds, experiences, and perspectives. We believe that true innovation happens when everyone has room at the table and the tools, resources, and opportunity to excel. Statement of Non-Discrimination: In keeping with our beliefs and goals, no employee or applicant will face discrimination or harassment based on: race, color, ancestry, national origin, religion, age, gender, marital/domestic partner status, sexual orientation, gender identity or expression, disability status, or veteran status. Above and beyond discrimination and harassment based on \u201cpro",
+      "description": "About the Role We are seeking a new PhD graduate Applied Scientist to help advance our experimentation platform and develop statistical and machine learning methods that support better decisions at scale. You will partner with data scientists, engineers, and business teams to design experiments, develop trustworthy analytical methods, and bring research into production. You\u2019re excited about this opportunity because you will\u2026 Design and analyze A/B tests and other experiments, and conduct exploratory and causal analyses. Research and develop statistical, causal inference, and machine learning methods for experimentation in high-noise environments. Contribute to the theoretical and engineering development of internal platforms for experimentation, causal inference, and adaptive learning, including reinforcement learning and multi-armed bandits. Develop and improve algorithms that support large-scale experimentation and computational workloads. Explore the use of large language models, active learning, information retrieval, and data augmentation to support hypothesis generation and experimentation workflows. Collaborate with engineers to implement, validate, and productionize analytical methods and platform capabilities. Partner with data scientists, engineers, and business partners on experimental design, interpretation of results, and adoption of experimentation tools. We\u2019re excited about you because\u2026 Minimum Qualifications PhD, or foreign equivalent, in mathematics, statistics, econometrics, computer science, or a related field, completed by the start date. Experience developing statistical models and applying them to real-world problems. Experience may be gained through academic research, internships, coursework, or other projects. Preferred Qualifications Research or practical experience in experimentation, causal inference, or adaptive learning. Experience translating research into software used by others. Ability to communicate technical concepts and findings to both technical and nontechnical audiences. Additional preferred experience includes the following. Experience may be gained concurrently through research, internships, coursework, or other projects. Statistical analysis using Python, R, MATLAB, SAS, or a similar tool. Analysis of large-scale datasets. SQL or NoSQL databases. Statistical methods such as hypothesis testing and regression. Development of APIs using gRPC or similar technologies. Programming in languages such as Python, Java, Scala, SQL, Kotlin, or Go. Compensation The successful candidate\u2019s starting pay will fall within the pay range listed below and is determined based on job-related factors including, but not limited to, skills, experience, qualifications, work location, and market conditions. Base salary is localized according to an employee\u2019s work location. Ranges are market-dependent and may be modified in the future. In addition to base salary, the compensation for this role includes opportunities for equity grants. Talk to your recruiter for more information. DoorDash cares about you and your overall well-being. That\u2019s why we offer a comprehensive benefits package to all regular employees, which includes a 401(k) plan with employer matching, 16 weeks of paid parental leave, wellness benefits, commuter benefits match, paid time off and paid sick leave in compliance with applicable laws (e.g. Colorado Healthy Families and Workplaces Act). DoorDash also offers medical, dental, and vision benefits, 11 paid holidays, disability and basic life insurance, family-forming assistance, and a mental health program, among others. To learn more about our benefits, visit our careers page here . See below for paid time off details: For salaried roles: flexible paid time off/vacation, plus 80 hours of paid sick time per year. For hourly roles: vacation accrued at about 1 hour for every 25.97 hours worked (e.g. about 6.7 hours/month if working 40 hours/week; about 3.4 hours/month if working 20 hours/week), and paid sick time accrued at 1 hour for every 30 hours worked (e.g. about 5.8 hours/month if working 40 hours/week; about 2.9 hours/month if working 20 hours/week). The national base pay range for this position within the United States, including Illinois and Colorado. $136,000 &mdash; $200,000 USD About DoorDash At DoorDash, our mission to empower local economies shapes how our team members move quickly, learn, and reiterate in order to make impactful decisions that display empathy for our range of users\u2014from Dashers to merchant partners to consumers. We are a technology and logistics company that started by enabling door-to-door delivery, and we are looking for team members who can help us go from a company that is known as the place you order food to a company that people turn to for any and all goods. DoorDash is growing rapidly and changing constantly, which gives our team members the opportunity to share their unique perspectives, solve new challenges, and own their careers. We're committed to supporting employees\u2019 happiness, healthiness, and overall well-being by providing comprehensive benefits and perks including premium healthcare, wellness expense reimbursement, paid parental leave and more. Our Commitment to Diversity and Inclusion We\u2019re committed to growing and empowering a more inclusive community within our company, industry, and cities. That\u2019s why we hire and cultivate diverse teams of people from all backgrounds, experiences, and perspectives. We believe that true innovation happens when everyone has room at the table and the tools, resources, and opportunity to excel. Statement of Non-Discrimination: In keeping with our beliefs and goals, no employee or applicant will face discrimination or harassment based on: race, color, ancestry, national origin, religion, age, gender, marital/domestic partner status, sexual orientation, gender identity or expression, disability status, or veteran status. Above and beyond discrimination and harassment based on \u201cpro",
       "level": "newgrad",
       "countries": [
         "us"
@@ -742,7 +841,7 @@
       "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8273965",
       "posted_at": "2026-10-19T14:18:24-04:00",
       "term": null,
-      "description": "About the Team DoorDash is building the world\u2019s most reliable on-demand logistics engine for delivery! We\u2019re looking for experienced engineers to join our fast-growing engineering team to help us develop a 24x7 global infrastructure system that powers DoorDash\u2019s three-sided marketplace of consumers, merchants, and dashers. About the Role This intern will report into a manager on the Assignment Engine team. We believe interns are essential to our mission of attracting and retaining top talent. During the 12 week Operations Research internship, interns will be completely immersed in their teams and will have the opportunity to develop, maintain &amp; ship products. As an intern, you will directly impact our business by collaborating with your team to solve real problems for our customers. Applicants must be authorized to work in the U.S. to be considered for this position. F-1 students are eligible if they are using Curricular Practical Training (CPT). DoorDash does not support students on J-1 visas at this time. This position will be hosted in person at the DoorDash office in Sunnyvale, CA. #LI-Onsite You're excited about this opportunity because you will\u2026 Design and implement improvements to our real-time on-demand dispatching algorithm Analyze data to understand each delivery at the lowest level of detail, perform cutting-edge research, and inspire new lines of work Collaborate with engineers, data scientists, product managers, business operators, and more to develop cross-cutting and scalable solutions to guide value for our consumers, dashers, and merchants Receive actionable feedback from your mentor and team members Socialize with and learn from colleagues all across the company, through events including Lunch and Learns with executive members, game nights, movie nights, intern offsites, and more We're excited about you because\u2026&nbsp; Are a PhD student in operations research, industrial engineering, computer science or a related field graduating between Fall 2027 and Summer 2028 Have research or industry experience working on complex optimization problems through mathematical programming or metaheuristics Have strong programming fundamentals, experience in object-oriented and/or functional programming languages, and a solid understanding of algorithms Have an excitement to analyze, iterate, and contribute to our state-of-the-art real-time dispatch system Experience developing algorithms for logistics problems, especially VRP and real-time dispatching problem Experience with mathematical programming software packages like Cplex, Gurobi, Coin-OR, or Xpress Production experience with a JVM-based language (ie Java, Kotlin, Scala) Experience with software development lifecycle (writing clean code, version control, unit testing, etc) Production experience with modern web applications at scale Experience with statistical analysis and machine learning algorithms Proficient in SQL and a visualization tool (ie Tableau, Chartio, Mode) Applications for this position are accepted on an ongoing basis Compensation Actual compensation within the pay range listed below will be decided based on factors including, but not limited to, skills, prior relevant experience, and specific work location. Base salary is localized according to employee work location.&nbsp; DoorDash cares about you and your overall well-being. That\u2019s why we offer a comprehensive benefits package to all regular employees, which includes a 401(k) plan with employer matching, 16 weeks of paid parental leave, wellness benefits, commuter benefits match, paid time off and paid sick leave in compliance with applicable laws (e.g. Colorado Healthy Families and Workplaces Act). DoorDash also offers medical, dental, and vision benefits, 11 paid holidays, disability and basic life insurance, family-forming assistance, and a mental health program, among others. To learn more about our benefits, visit our careers page here . See below for paid time off details: For salaried roles: flexible paid time off/vacation, plus 80 hours of paid sick time per year. For hourly roles: vacation accrued at about 1 hour for every 25.97 hours worked (e.g. about 6.7 hours/month if working 40 hours/week; about 3.4 hours/month if working 20 hours/week), and paid sick time accrued at 1 hour for every 30 hours worked (e.g. about 5.8 hours/month if working 40 hours/week; about 2.9 hours/month if working 20 hours/week). The national base pay range for this position within the United States, including Illinois and Colorado. $130,600 &mdash; $192,000 USD About DoorDash At DoorDash, our mission to empower local economies shapes how our team members move quickly, learn, and reiterate in order to make impactful decisions that display empathy for our range of users\u2014from Dashers to merchant partners to consumers. We are a technology and logistics company that started by enabling door-to-door delivery, and we are looking for team members who can help us go from a company that is known as the place you order food to a company that people turn to for any and all goods. DoorDash is growing rapidly and changing constantly, which gives our team members the opportunity to share their unique perspectives, solve new challenges, and own their careers. We're committed to supporting employees\u2019 happiness, healthiness, and overall well-being by providing comprehensive benefits and perks including premium healthcare, wellness expense reimbursement, paid parental leave and more. Our Commitment to Diversity and Inclusion We\u2019re committed to growing and empowering a more inclusive community within our company, industry, and cities. That\u2019s why we hire and cultivate diverse teams of people from all backgrounds, experiences, and perspectives. We believe that true innovation happens when everyone has room at the table and the tools, resources, and opportunity to excel. Statement of Non-Discrimination: In keeping with our beliefs and goals, no employee or applicant will face discrimination or hara",
+      "description": "About the Team DoorDash is building the world\u2019s most reliable on-demand logistics engine for delivery! We\u2019re looking for experienced engineers to join our fast-growing engineering team to help us develop a 24x7 global infrastructure system that powers DoorDash\u2019s three-sided marketplace of consumers, merchants, and dashers. About the Role This intern will report into a manager on the Assignment Engine team. We believe interns are essential to our mission of attracting and retaining top talent. During the 12 week Operations Research internship, interns will be completely immersed in their teams and will have the opportunity to develop, maintain &amp; ship products. As an intern, you will directly impact our business by collaborating with your team to solve real problems for our customers. Applicants must be authorized to work in the U.S. to be considered for this position. F-1 students are eligible if they are using Curricular Practical Training (CPT). DoorDash does not support students on J-1 visas at this time. This position will be hosted in person at the DoorDash office in Sunnyvale, CA. #LI-Onsite You're excited about this opportunity because you will\u2026 Design and implement improvements to our real-time on-demand dispatching algorithm Analyze data to understand each delivery at the lowest level of detail, perform cutting-edge research, and inspire new lines of work Collaborate with engineers, data scientists, product managers, business operators, and more to develop cross-cutting and scalable solutions to guide value for our consumers, dashers, and merchants Receive actionable feedback from your mentor and team members Socialize with and learn from colleagues all across the company, through events including Lunch and Learns with executive members, game nights, movie nights, intern offsites, and more We're excited about you because\u2026&nbsp; Are a PhD student in operations research, industrial engineering, computer science or a related field graduating between Fall 2027 and Summer 2028 Have research or industry experience working on complex optimization problems through mathematical programming or metaheuristics Have strong programming fundamentals, experience in object-oriented and/or functional programming languages, and a solid understanding of algorithms Have an excitement to analyze, iterate, and contribute to our state-of-the-art real-time dispatch system Experience developing algorithms for logistics problems, especially VRP and real-time dispatching problem Experience with mathematical programming software packages like Cplex, Gurobi, Coin-OR, or Xpress Production experience with a JVM-based language (ie Java, Kotlin, Scala) Experience with software development lifecycle (writing clean code, version control, unit testing, etc) Production experience with modern web applications at scale Experience with statistical analysis and machine learning algorithms Proficient in SQL and a visualization tool (ie Tableau, Chartio, Mode) Applications for this position are accepted on an ongoing basis Compensation Actual compensation within the pay range listed below will be decided based on factors including, but not limited to, skills, prior relevant experience, and specific work location. Base salary is localized according to employee work location.&nbsp; DoorDash cares about you and your overall well-being. That\u2019s why we offer a comprehensive benefits package to all regular employees, which includes a 401(k) plan with employer matching, 16 weeks of paid parental leave, wellness benefits, commuter benefits match, paid time off and paid sick leave in compliance with applicable laws (e.g. Colorado Healthy Families and Workplaces Act). DoorDash also offers medical, dental, and vision benefits, 11 paid holidays, disability and basic life insurance, family-forming assistance, and a mental health program, among others. To learn more about our benefits, visit our careers page here . See below for paid time off details: For salaried roles: flexible paid time off/vacation, plus 80 hours of paid sick time per year. For hourly roles: vacation accrued at about 1 hour for every 25.97 hours worked (e.g. about 6.7 hours/month if working 40 hours/week; about 3.4 hours/month if working 20 hours/week), and paid sick time accrued at 1 hour for every 30 hours worked (e.g. about 5.8 hours/month if working 40 hours/week; about 2.9 hours/month if working 20 hours/week). The national base pay range for this position within the United States, including Illinois and Colorado. $136,000 &mdash; $200,000 USD About DoorDash At DoorDash, our mission to empower local economies shapes how our team members move quickly, learn, and reiterate in order to make impactful decisions that display empathy for our range of users\u2014from Dashers to merchant partners to consumers. We are a technology and logistics company that started by enabling door-to-door delivery, and we are looking for team members who can help us go from a company that is known as the place you order food to a company that people turn to for any and all goods. DoorDash is growing rapidly and changing constantly, which gives our team members the opportunity to share their unique perspectives, solve new challenges, and own their careers. We're committed to supporting employees\u2019 happiness, healthiness, and overall well-being by providing comprehensive benefits and perks including premium healthcare, wellness expense reimbursement, paid parental leave and more. Our Commitment to Diversity and Inclusion We\u2019re committed to growing and empowering a more inclusive community within our company, industry, and cities. That\u2019s why we hire and cultivate diverse teams of people from all backgrounds, experiences, and perspectives. We believe that true innovation happens when everyone has room at the table and the tools, resources, and opportunity to excel. Statement of Non-Discrimination: In keeping with our beliefs and goals, no employee or applicant will face discrimination or hara",
       "level": "intern",
       "countries": [
         "us"
@@ -808,34 +907,6 @@
         "us"
       ],
       "first_seen": "2026-12-16T23:03:09.413508+00:00"
-    },
-    {
-      "id": "cde20c1f5a829a5c",
-      "source": "workday",
-      "company": "Samsung",
-      "title": "ePro AI  Business & Data Analyst Intern",
-      "location": "6625 Excellence Way, Plano, TX, USA",
-      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/ePro-Business---Data-Analyst-Intern_R121996",
-      "posted_at": null,
-      "term": null,
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
-      "id": "3b41b8c2b71f4598",
-      "source": "workday",
-      "company": "Samsung",
-      "title": "Business Operations & Data Analytics Intern",
-      "location": "6555 Excellence Way, Plano, TX, USA",
-      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Business-Operations---Data-Analytics-Intern_R122135",
-      "posted_at": null,
-      "term": null,
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
     },
     {
       "id": "ea98cfb57aa15f68",
@@ -1331,6 +1402,62 @@
         "us"
       ],
       "first_seen": "2026-11-25T23:47:34.483993+00:00"
+    },
+    {
+      "id": "e894a5552953600b",
+      "source": "workday",
+      "company": "Intel",
+      "title": "Software Engineering - PhD Intern",
+      "location": "US, Oregon, Hillsboro",
+      "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Software-Engineering-PhD-Intern-New-2027_JR0287458-1",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "0b86aaf445831b9e",
+      "source": "workday",
+      "company": "Intel",
+      "title": "Compiler Engineering Graduate Intern",
+      "location": "Canada, Toronto",
+      "url": "https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
+      "id": "e5772775eabf751e",
+      "source": "workday",
+      "company": "Intel",
+      "title": "AI Data Science / Software Engineering PhD Intern New 2027",
+      "location": "US, Oregon, Hillsboro",
+      "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288136",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "392f3bef5e9fea54",
+      "source": "workday",
+      "company": "Intel",
+      "title": "AI Data Science / Software Engineering PhD Intern New 2027",
+      "location": "US, Oregon, Hillsboro",
+      "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288140",
+      "posted_at": null,
+      "term": null,
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
     },
     {
       "id": "b93de46e153f7f7a",
@@ -9383,23 +9510,6 @@
       ]
     },
     {
-      "id": "4123c61ba21e6f77",
-      "source": "simplify",
-      "company": "Highmark Health",
-      "title": "Enterprise Data Warehouse Systems Engineering Intern",
-      "location": "Pittsburgh, PA",
-      "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Enterprise-Data-Warehouse-Systems-enGen-Undergraduate-Intern_J289826",
-      "posted_at": "2026-10-26T00:00:00+00:00",
-      "term": "Summer 2027",
-      "degrees": [
-        "Bachelor's"
-      ],
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
       "id": "20668037bbd8041f",
       "source": "simplify",
       "company": "Toyota Research Institute",
@@ -13336,23 +13446,23 @@
       "first_seen": "2026-11-28T01:27:02.553346+00:00"
     },
     {
-      "id": "ae5985aee8d6bbf0",
+      "id": "eec3cf61be1a1958",
       "source": "simplify",
-      "company": "The Toro Company",
-      "title": "Data Science Intern",
-      "location": "Bloomington, MN",
-      "url": "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Data-Science-Intern---The-Toro-Company_JR17932",
-      "posted_at": "2026-11-23T00:00:00+00:00",
-      "term": "Summer 2027",
+      "company": "State Street",
+      "title": "Data Engineering & Product Intern",
+      "location": "Quincy, MA",
+      "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801276",
+      "posted_at": "2026-11-18T00:00:00+00:00",
+      "term": "Winter 2027; Summer 2027",
       "degrees": [
         "Bachelor's",
-        "Master's"
+        "Master's",
+        "PhD"
       ],
       "level": "intern",
       "countries": [
         "us"
-      ],
-      "first_seen": "2026-11-28T01:27:02.553346+00:00"
+      ]
     },
     {
       "id": "01761552e44b8f4b",
@@ -17652,6 +17762,23 @@
         "us"
       ],
       "first_seen": "2026-12-17T05:42:45.992423+00:00"
+    },
+    {
+      "id": "b807f4c34bccda29",
+      "source": "simplify",
+      "company": "University of Phoenix",
+      "title": "Data Engineer Intern",
+      "location": "Remote in USA",
+      "url": "https://uop.avature.net/careers/JobDetail/26122",
+      "posted_at": "2026-12-17T00:03:45+00:00",
+      "term": "Summer 2027",
+      "degrees": [
+        "Bachelor's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
     },
     {
       "id": "5e49800a932fbed5",
@@ -23790,22 +23917,60 @@
       "first_seen": "2026-12-31T12:12:23.942238+00:00"
     },
     {
-      "id": "3ffe858a1dff8a7d",
-      "source": "simplify-newgrad",
-      "company": "NVIDIA",
-      "title": "Systems Software Engineer New Grad",
-      "location": "Hillsboro, OR",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-OR-Hillsboro/Systems-Software-Engineer---New-College-Grad-2026_JR2017083",
-      "posted_at": "2026-05-12T01:08:45+00:00",
-      "term": null,
+      "id": "e98c59fc240489c7",
+      "source": "simplify",
+      "company": "Shamrock Trading",
+      "title": "Analytics Engineer Intern",
+      "location": "Overland Park, KS",
+      "url": "https://jobs.dayforcehcm.com/en-US/shamrocktc/CANDIDATEPORTAL/jobs/4664",
+      "posted_at": "2026-12-31T07:00:00+00:00",
+      "term": "Summer 2027",
       "degrees": [
-        "Master's",
-        "PhD"
+        "Bachelor's"
       ],
-      "level": "newgrad",
+      "level": "intern",
       "countries": [
         "us"
-      ]
+      ],
+      "first_seen": "2026-12-31T20:56:03.829640+00:00"
+    },
+    {
+      "id": "d74a83ca9917ab2e",
+      "source": "simplify",
+      "company": "CNH Industrial",
+      "title": "Firmware Software Intern",
+      "location": "Oak Brook, IL",
+      "url": "https://join.cnh.com/job/Oak-Brook-Firmware-Software-Intern-IL-60521/1375614455/?ats=successfactors",
+      "posted_at": "2026-12-31T16:17:47+00:00",
+      "term": "Summer 2027",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-31T20:56:03.829640+00:00"
+    },
+    {
+      "id": "85a66395d0205b0f",
+      "source": "simplify",
+      "company": "Empower",
+      "title": "Data Scientist Intern",
+      "location": "Greenwood Village, CO",
+      "url": "https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444",
+      "posted_at": "2026-12-31T00:00:00+00:00",
+      "term": "Summer 2027",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-31T20:56:03.829640+00:00"
     },
     {
       "id": "b42b69eaaf03b588",
@@ -26006,24 +26171,6 @@
       ]
     },
     {
-      "id": "914cef5b581db74f",
-      "source": "simplify-newgrad",
-      "company": "Adobe",
-      "title": "Software Engineer New Grad",
-      "location": "Seattle, WA; SF; Austin, TX; San Jose, CA; NYC; Lehi, UT",
-      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Software-Engineer_R172083",
-      "posted_at": "2026-09-24T00:00:00+00:00",
-      "term": null,
-      "degrees": [
-        "Bachelor's",
-        "Master's"
-      ],
-      "level": "newgrad",
-      "countries": [
-        "us"
-      ]
-    },
-    {
       "id": "3835f61156154ee3",
       "source": "simplify-newgrad",
       "company": "Quora",
@@ -26836,23 +26983,6 @@
       "location": "Austin, TX",
       "url": "https://job-boards.greenhouse.io/quantiq/jobs/4280650009",
       "posted_at": "2026-06-11T21:26:30+00:00",
-      "term": null,
-      "degrees": [
-        "Bachelor's"
-      ],
-      "level": "newgrad",
-      "countries": [
-        "us"
-      ]
-    },
-    {
-      "id": "ab219b19405d9ee0",
-      "source": "simplify-newgrad",
-      "company": "Morningstar",
-      "title": "Associate Software Engineer - Central Tech AI",
-      "location": "Chicago, IL",
-      "url": "https://morningstar.wd5.myworkdayjobs.com/Morningstar/job/Chicago/Associate-Software-Engineer--Central-Tech-AI-_REQ-059108",
-      "posted_at": "2026-10-29T00:00:00+00:00",
       "term": null,
       "degrees": [
         "Bachelor's"
@@ -27897,40 +28027,6 @@
         "us"
       ],
       "first_seen": "2026-11-26T10:48:23.452225+00:00"
-    },
-    {
-      "id": "40d7055d5d2a074e",
-      "source": "simplify-newgrad",
-      "company": "Ciena",
-      "title": "Embedded Software Developer New Grad",
-      "location": "Ottawa, ON, Canada",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147",
-      "posted_at": "2026-11-24T00:00:00+00:00",
-      "term": null,
-      "degrees": [
-        "Bachelor's"
-      ],
-      "level": "newgrad",
-      "countries": [
-        "ca"
-      ]
-    },
-    {
-      "id": "7a375f2e0af81509",
-      "source": "simplify-newgrad",
-      "company": "Ciena",
-      "title": "Embedded Software Engineer New Grad",
-      "location": "Ottawa, ON, Canada",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R032175",
-      "posted_at": "2026-11-24T00:00:00+00:00",
-      "term": null,
-      "degrees": [
-        "Bachelor's"
-      ],
-      "level": "newgrad",
-      "countries": [
-        "ca"
-      ]
     },
     {
       "id": "d04f864da772ae21",
@@ -29093,22 +29189,6 @@
       "first_seen": "2026-12-16T15:20:32.925967+00:00"
     },
     {
-      "id": "bba61c6d1cf9852e",
-      "source": "simplify-newgrad",
-      "company": "Red Hawk Technologies",
-      "title": "AI Engineer Entry Level",
-      "location": "Remote in USA",
-      "url": "https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level",
-      "posted_at": "2026-12-16T23:21:45+00:00",
-      "term": null,
-      "degrees": null,
-      "level": "newgrad",
-      "countries": [
-        "us"
-      ],
-      "first_seen": "2026-12-17T05:42:45.992423+00:00"
-    },
-    {
       "id": "ac5e3aafcdf5bf91",
       "source": "simplify-newgrad",
       "company": "Northrop Grumman",
@@ -29509,24 +29589,6 @@
         "us"
       ],
       "first_seen": "2026-12-24T00:14:30.261620+00:00"
-    },
-    {
-      "id": "9f63d98ae7e1447e",
-      "source": "simplify-newgrad",
-      "company": "United Mailing Services",
-      "title": "Entry-Level Data Analyst",
-      "location": "Brookfield, WI",
-      "url": "https://unitedmailingservices.bamboohr.com/careers/48/",
-      "posted_at": "2026-12-24T02:38:18+00:00",
-      "term": null,
-      "degrees": [
-        "Bachelor's"
-      ],
-      "level": "newgrad",
-      "countries": [
-        "us"
-      ],
-      "first_seen": "2026-12-24T08:46:15.234169+00:00"
     },
     {
       "id": "1d65bf3fec032dc8",
@@ -30160,6 +30222,61 @@
         "us"
       ],
       "first_seen": "2026-12-31T12:12:23.942238+00:00"
+    },
+    {
+      "id": "ecbfd0c0de03515e",
+      "source": "simplify-newgrad",
+      "company": "Agiliti",
+      "title": "Associate Software Engineer",
+      "location": "Eden Prairie, MN",
+      "url": "https://agiliti.wd5.myworkdayjobs.com/careers/job/Minneapolis---Corporate/Associate-Software-Engineer_JR45226-1",
+      "posted_at": "2026-12-30T00:00:00+00:00",
+      "term": null,
+      "degrees": [
+        "Bachelor's"
+      ],
+      "level": "newgrad",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-31T20:56:03.829640+00:00"
+    },
+    {
+      "id": "3dc62bd9db268095",
+      "source": "simplify-newgrad",
+      "company": "Manulife Financial",
+      "title": "Associate Data Scientist",
+      "location": "Boston, MA; Toronto, ON, Canada",
+      "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Boston-Massachusetts/Associate-Data-Scientist_JR26110981-2",
+      "posted_at": "2026-12-31T00:00:00+00:00",
+      "term": null,
+      "degrees": [
+        "Bachelor's",
+        "Master's",
+        "PhD"
+      ],
+      "level": "newgrad",
+      "countries": [
+        "ca",
+        "us"
+      ],
+      "first_seen": "2026-12-31T20:56:03.829640+00:00"
+    },
+    {
+      "id": "70a22b8bb476e512",
+      "source": "simplify-newgrad",
+      "company": "Red Hawk Technologies",
+      "title": "Entry Level AI Engineer",
+      "location": "Cincinnati, OH",
+      "url": "https://redhawktechnologies.applytojob.com/apply/E2isXl5Fee/Entry-Level-AI-Engineer",
+      "posted_at": "2026-12-31T16:00:01+00:00",
+      "term": null,
+      "degrees": null,
+      "level": "newgrad",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2026-12-31T20:56:03.829640+00:00"
     }
   ]
 }
