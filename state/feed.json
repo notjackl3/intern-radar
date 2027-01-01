@@ -1,52 +1,114 @@
 {
-  "generated_at": "2027-01-01T12:41:49.541743+00:00",
-  "open_count": 1684,
-  "new_count": 3,
+  "generated_at": "2027-01-01T21:19:35.997205+00:00",
+  "open_count": 1688,
+  "new_count": 1,
   "tier": "full",
   "jobs": [
     {
-      "id": "e79d4366e9aeb7de",
-      "source": "workday",
-      "company": "CIBC (Campus)",
-      "title": "2027 Summer Intern  Data Science and Reporting",
-      "location": "Chicago, IL",
-      "url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-Summer-Intern--Data-Science-and-Reporting_2620124",
-      "posted_at": null,
+      "id": "cbd8111076986ef7",
+      "source": "greenhouse",
+      "company": "Tenstorrent",
+      "title": "AI Software Intern (Canada)",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5259347007",
+      "posted_at": "2026-10-08T03:48:27-04:00",
       "term": null,
+      "description": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and semiconductors. Our diverse team of technologists have developed a high performance RISC-V CPU from scratch, and share a passion for AI and a deep desire to build the best AI platform possible. We value collaboration, curiosity, and a commitment to solving hard problems. We are growing our team and looking for contributors of all seniorities. Overview: This is the team that makes \"it runs on Tenstorrent hardware\" actually true for real models, at real scale, and builds the infrastructure that keeps the rest of engineering moving fast. Location: This role is on-site in Toronto, ON. What you might work on: This posting spans multiple teams within Kernels, Models, Inference, Scaleout &amp; our Runtime teams. One application, one recruiter screen,&nbsp; then we match you to the specific team and location that fits best. Teams include: Kernels: Develops high performance kernels on Tenstorrent hardware Models: Optimizes ML models (LLMs, vision models, video and image generation, and other architectures) for our hardware Inference Server: development and serving-side optimization Runtime: Builds the software engine that manages memory, task scheduling, and code execution on hardware while an application is actively running. Scale Out: communication and coordination between devices in a distributed AI system. Compiler &amp; Infra: Create tools that optimize AI models into high-performance programs on Tenstorrent hardware, covering memory planning, profiling, debug, and emulation. &nbsp; Who You Are Currently pursuing a BS, MS, or PhD in Comp Sci, Comp Eng, Physics/Math or a related field. Coursework or projects any of the following: parallel processing, machine learning or&nbsp; distributed systems. A high comfort level as an end user of AI and agentic flows. &nbsp; What We Need Experience with model quantization, kernel fusion, or other optimization techniques; or low level high performance programming. Hands on experience working with Pytorch, experimenting with and deploying models, for inference or training. Experience with C/C++ or kernel development in languages like CUDA, or Python and at least one ML framework (PyTorch, TensorFlow, JAX).&nbsp; Knowledge of RTL, HDL is nice to have on certain teams. &nbsp; What You Will Learn How models get adapted to run well on specialized hardware How to write high performance code that can get the most out of the underlying hardware Production ML serving infrastructure at scale How infrastructure choices affect the velocity of an entire engineering org &nbsp; Tenstorrent offers a highly competitive compensation package and benefits, and we are an equal opportunity employer. This offer of employment is contingent upon the applicant being eligible to access U.S. export-controlled technology. Due to U.S. export laws, including those codified in the U.S. Export Administration Regulations (EAR), the Company is required to ensure compliance with these laws when transferring technology to nationals of certain countries (such as EAR Country Groups D:1, E1, and E2). These requirements apply to persons located in the U.S. and all countries outside the U.S. As the position offered will have direct and/or indirect access to information, systems, or technologies subject to these laws, the offer may be contingent upon your citizenship/permanent residency status or ability to obtain prior license approval from the U.S. Commerce Department or applicable federal agency. If employment is not possible due to U.S. export laws, any offer of employment will be rescinded.",
+      "level": "intern",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
+      "id": "b5e1a85bb3d0bf5b",
+      "source": "greenhouse",
+      "company": "Tenstorrent",
+      "title": "AI Software Intern - Cloud, Infrastructure & Data Centre Deployment (Canada)",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256579007",
+      "posted_at": "2026-10-06T03:13:05-04:00",
+      "term": null,
+      "description": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and semiconductors. Our diverse team of technologists have developed a high performance RISC-V CPU from scratch, and share a passion for AI and a deep desire to build the best AI platform possible. We value collaboration, curiosity, and a commitment to solving hard problems. We are growing our team and looking for contributors of all seniorities. Overview: This team keeps Tenstorrent's AI systems running in production at scale \u2014 bringing compute clusters online, building the pipelines that ship our software, and getting models serving reliably on our hardware. What you might work on: This posting spans multiple teams within Software: Cloud computing, Infrastructure/DevOps &amp; Data Centre (DC) Deployment. One application, one recruiter screen \u2014 then we match you to the specific team (below) and location that fits best. DC Deployment: Automate cluster setup and health checks using Ansible/AWX, and troubleshoot server, Linux, and network issues. Infrastructure: Build CI/CD pipelines, containerized test environments, Kubernetes deployments and release automation for multi-host execution. &nbsp; Who You Are Currently pursuing a BS, MS, or PhD in Computer Science, Computer Engineering, or a related field. Interested in understanding how servers, networks, operating systems, and distributed systems come together in large-scale environments. Excited about building custom tools, programs, and new infrastructure solutions, rather than relying only on off-the-shelf systems. &nbsp; What We Need Comfortable working with Linux and interested in infrastructure, networking, automation, and distributed systems. Able to write useful applications, services, automation or tooling in Python, Bash, or another programming language. Familiar with infrastructure automation concepts and tools such as Ansible, or interested in developing deeper experience with them. Have a basic understanding of CI/CD pipelines and software deployment workflows. &nbsp; What You Will Learn How a new data center becomes a production-ready AI compute environment. How infrastructure automation is designed, tested, and operated across large fleets of physical systems. How continuous integration uses real accelerator hardware to validate changes across platforms and configurations. How containers, build artifacts, packages, releases, and installation workflows turn source code into usable software. &nbsp; Tenstorrent offers a highly competitive compensation package and benefits, and we are an equal opportunity employer. This offer of employment is contingent upon the applicant being eligible to access U.S. export-controlled technology. Due to U.S. export laws, including those codified in the U.S. Export Administration Regulations (EAR), the Company is required to ensure compliance with these laws when transferring technology to nationals of certain countries (such as EAR Country Groups D:1, E1, and E2). These requirements apply to persons located in the U.S. and all countries outside the U.S. As the position offered will have direct and/or indirect access to information, systems, or technologies subject to these laws, the offer may be contingent upon your citizenship/permanent residency status or ability to obtain prior license approval from the U.S. Commerce Department or applicable federal agency. If employment is not possible due to U.S. export laws, any offer of employment will be rescinded.",
+      "level": "intern",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
+      "id": "8d7087341f7afd7d",
+      "source": "greenhouse",
+      "company": "Tenstorrent",
+      "title": "AI Software Intern - Cloud, Infrastructure & Data Centre Deployment (USA)",
+      "location": "Austin, Texas, United States; Santa Clara, California, United States",
+      "url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256686007",
+      "posted_at": "2026-10-07T03:18:59-04:00",
+      "term": null,
+      "description": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and semiconductors. Our diverse team of technologists have developed a high performance RISC-V CPU from scratch, and share a passion for AI and a deep desire to build the best AI platform possible. We value collaboration, curiosity, and a commitment to solving hard problems. We are growing our team and looking for contributors of all seniorities. Overview: This team keeps Tenstorrent's AI systems running in production at scale \u2014 bringing compute clusters online, building the pipelines that ship our software, and getting models serving reliably on our hardware. What you might work on: This posting spans multiple teams within Software: Cloud computing, Infrastructure/DevOps &amp; Data Centre (DC) Deployment. One application, one recruiter screen \u2014 then we match you to the specific team (below) and location that fits best. Cloud and data infrastructure: Develop&nbsp; the ML &amp; cloud infrastructure that gets AI workloads running on hardware at scale. DC Deployment: Automate cluster setup and health checks using Ansible/AWX, and troubleshoot server, Linux, and network issues. Infrastructure: Build CI/CD pipelines, containerized test environments, Kubernetes deployments and release automation for multi-host execution. This role is &nbsp; on-site, based out of Austin or Santa Clara.&nbsp; Who You Are Currently pursuing a BS, MS, or PhD in Computer Science, Computer Engineering, or a related field. Interested in understanding how servers, networks, operating systems, and distributed systems come together in large-scale environments. Excited about building custom tools, programs, and new infrastructure solutions, rather than relying only on off-the-shelf systems. What We Need Comfortable working with Linux and interested in infrastructure, networking, automation, and distributed systems. Able to write useful applications, services, automation or tooling in Python, Bash, or another programming language. Familiar with infrastructure automation concepts and tools such as Ansible, or interested in developing deeper experience with them. Have a basic understanding of CI/CD pipelines and software deployment workflows. What You Will Learn How a new data center becomes a production-ready AI compute environment. How infrastructure automation is designed, tested, and operated across large fleets of physical systems. How continuous integration uses real accelerator hardware to validate changes across platforms and configurations. How containers, build artifacts, packages, releases, and installation workflows turn source code into usable software. &nbsp; USA Hiring Timelines This internship opportunity is available throughout our 3 terms with the following corresponding recruitment cycles: Winter Term: Jan\u2013Apr work term, Sept\u2013Dec recruit. Summer Term: May\u2013Aug work term, Oct\u2013Apr recruit. Fall Term: Sept\u2013Dec work term, Jan\u2013Aug recruit. Please note these timelines are for reference only. Actual timelines may vary. &nbsp; Compensation for all interns at Tenstorrent ranges from $50/hr - $70/hr including base and variable compensation targets. Experience, skills, education, background and location all impact the actual offer made. Tenstorrent offers a highly competitive compensation package and benefits, and we are an equal opportunity employer. This offer of employment is contingent upon the applicant being eligible to access U.S. export-controlled technology. Due to U.S. export laws, including those codified in the U.S. Export Administration Regulations (EAR), the Company is required to ensure compliance with these laws when transferring technology to nationals of certain countries (such as EAR Country Groups D:1, E1, and E2). These requirements apply to persons located in the U.S. and all countries outside the U.S. As the position offered will have direct and/or indirect access to information, systems, or technologies subject to these laws, the offer may be contingent upon your citizenship/permanent residency status or ability to obtain prior license approval from the U.S. Commerce Department or applicable federal agency. If employment is not possible due to U.S. export laws, any offer of employment will be rescinded.",
       "level": "intern",
       "countries": [
         "us"
       ]
     },
     {
-      "id": "b72a336dac787a68",
-      "source": "workday",
-      "company": "TD Bank",
-      "title": "Associate Software Engineer - Software Asset Management",
-      "location": "Toronto, Ontario",
-      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Associate-Software-Engineer---Software-Asset-Management_R_1517154",
-      "posted_at": null,
+      "id": "75d5828309eb846b",
+      "source": "greenhouse",
+      "company": "Tenstorrent",
+      "title": "AI Software Intern (USA)",
+      "location": "Austin, Texas, United States; Santa Clara, California, United States",
+      "url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5258901007",
+      "posted_at": "2026-10-07T03:13:47-04:00",
       "term": null,
-      "level": "newgrad",
+      "description": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and semiconductors. Our diverse team of technologists have developed a high performance RISC-V CPU from scratch, and share a passion for AI and a deep desire to build the best AI platform possible. We value collaboration, curiosity, and a commitment to solving hard problems. We are growing our team and looking for contributors of all seniorities. Overview: This is the team that makes \"it runs on Tenstorrent hardware\" actually true for real models, at real scale, and builds the infrastructure that keeps the rest of engineering moving fast.&nbsp; This role is on-site based out of Austin, TX or Santa Clara, CA.&nbsp; &nbsp; What you might work on: This posting spans multiple teams within Kernels, Models, Inference, Scaleout &amp; our Runtime teams. One application, one recruiter screen,&nbsp; then we match you to the specific team and location that fits best. Teams include: Kernels: Develops high performance kernels on Tenstorrent hardware Models: Optimizes ML models (LLMs, vision models, video and image generation, and other architectures) for our hardware Inference Server: development and serving-side optimization Runtime: Builds the software engine that manages memory, task scheduling, and code execution on hardware while an application is actively running. Scale Out: communication and coordination between devices in a distributed AI system. Compiler &amp; Infra: Create tools that optimize AI models into high-performance programs on Tenstorrent hardware, covering memory planning, profiling, debug, and emulation. &nbsp; Who You Are Currently pursuing a BS, MS, or PhD in Comp Sci, Comp Eng, Physics/Math or a related field. Coursework or projects any of the following: parallel processing, machine learning or&nbsp; distributed systems. A high comfort level as an end user of AI and agentic flows. &nbsp; What We Need Experience with model quantization, kernel fusion, or other optimization techniques; or low level high performance programming. Hands on experience working with Pytorch, experimenting with and deploying models, for inference or training. Experience with C/C++ or kernel development in languages like CUDA, or Python and at least one ML framework (PyTorch, TensorFlow, JAX).&nbsp; Knowledge of RTL, HDL is nice to have on certain teams. What You Will Learn How models get adapted to run well on specialized hardware How to write high performance code that can get the most out of the underlying hardware Production ML serving infrastructure at scale How infrastructure choices affect the velocity of an entire engineering org &nbsp; USA Hiring Timelines This internship opportunity is available throughout our 3 terms with the following corresponding recruitment cycles: Winter Term: Jan\u2013Apr work term, Sept\u2013Dec recruit. Summer Term: May\u2013Aug work term, Oct\u2013Apr recruit. Fall Term: Sept\u2013Dec work term, Jan\u2013Aug recruit. Please note these timelines are for reference only. Actual timelines may vary. &nbsp; Compensation for all interns at Tenstorrent ranges from $50/hr - $70/hr including base and variable compensation targets. Experience, skills, education, background and location all impact the actual offer made. Tenstorrent offers a highly competitive compensation package and benefits, and we are an equal opportunity employer. This offer of employment is contingent upon the applicant being eligible to access U.S. export-controlled technology. Due to U.S. export laws, including those codified in the U.S. Export Administration Regulations (EAR), the Company is required to ensure compliance with these laws when transferring technology to nationals of certain countries (such as EAR Country Groups D:1, E1, and E2). These requirements apply to persons located in the U.S. and all countries outside the U.S. As the position offered will have direct and/or indirect access to information, systems, or technologies subject to these laws, the offer may be contingent upon your citizenship/permanent residency status or ability to obtain prior license approval from the U.S. Commerce Department or applicable federal agency. If employment is not possible due to U.S. export laws, any offer of employment will be rescinded.",
+      "level": "intern",
       "countries": [
-        "ca"
+        "us"
       ]
     },
     {
-      "id": "0837525a856f0467",
-      "source": "lever",
-      "company": "Kepler Communications",
-      "title": "Guidance, Navigation and Control (GNC) Software Intern (May 2027) (8 months)",
-      "location": "Toronto, Ontario",
-      "url": "https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307",
-      "posted_at": "2026-12-23T19:58:24.097000+00:00",
+      "id": "a175f4a97e8a32a8",
+      "source": "greenhouse",
+      "company": "Tenstorrent",
+      "title": "Business Operations & Program Management Intern",
+      "location": "Austin, Texas, United States; Santa Clara, California, United States; Toronto, Ontario, Canada",
+      "url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5271796007",
+      "posted_at": "2026-10-26T11:19:21-04:00",
       "term": null,
-      "description": "At Kepler Communications, we're not just imagining the future of on-demand space connectivity - we're leading it!\n\u00a0\nOur mission is to provide real-time on-orbit connectivity for critical missions, enabling a new era of data-driven intelligence and innovation. With 33 satellites launched to date, Kepler operates the first commercial optical data relay constellation, enabling real-time, continuous space communications while supporting advanced on-orbit compute and hosted payload capabilities.\u00a0\n\u00a0\nIndustry-leading technology is only part of the story. What sets Kepler apart is our team: bold thinkers, skilled builders, and passionate problem-solvers who thrive on pushing the boundaries of\u00a0what\u2019s\u00a0possible in space. We believe great ideas come from diverse perspectives, and\u00a0we\u2019re\u00a0committed to creating an environment where you can grow, lead, and make a global impact.\u00a0\n\u00a0\nIf\u00a0you\u2019re\u00a0ready to reach higher, move faster, and do work that shapes the future space economy - this is your launchpad. Come build the future with Kepler!\u00a0\n\u00a0\n\u00a0\n\u00a0\nWhat We Offer: \n- Build and operate real satellites!\u00a0\n- Get hands-on with cutting-edge space technology and real-world engineering challenges.\u00a0\n- Dedicated mentorship to support your learning and growth.\u00a0\n- Fun and collaborative work environment where you'll learn quickly and feel supported.\u00a0\n- Team-building events and opportunities to connect across the company.\u00a0\n- Fully stocked Toronto office kitchen with snacks, drinks, games, and top-notch kitchen appliances.\u00a0\n- Frequent in-office and company-wide events to stay connected and engaged.\u00a0\n- Make a direct impact on Kepler's growth and success.\u00a0\n- We\u2019re a certified Great Place to Work\u00ae seven years in a row.\u00a0\n\n\nAs a Guidance, Navigation and Control (GNC) Software Intern at Kepler, you will contribute to the development of software and testing infrastructure that supports the design, verification, and validation of spacecraft GNC systems. Working alongside experienced GNC and software engineers, you will help develop closed-loop hardware-in-the-loop (HIL) simulation capabilities, hardware emulators, and device drivers. You will also contribute to the integration of AI-enabled engineering workflows to improve development efficiency, testing automation, and data analysis. This role offers hands-on experience at the intersection of spacecraft dynamics, embedded software, hardware integration, and simulation.\n",
+      "description": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and semiconductors. Our diverse team of technologists have developed a high performance RISC-V CPU from scratch, and share a passion for AI and a deep desire to build the best AI platform possible. We value collaboration, curiosity, and a commitment to solving hard problems. We are growing our team and looking for contributors of all seniorities. Building breakthrough technology requires strong teams and operations behind it. Our Business Operations and Program Management teams work across Tenstorrent to solve complex business challenges, improve how we operate, and help teams execute and scale. &nbsp; What You Might Work On: This posting spans multiple teams across Tenstorrent\u2019s business operations functions. We make the process simple for you \u2014 one application, one recruiter screen \u2014 then match you to the specific team and opportunity that best fits your interests and experience. Human Resources: Support people programs and operations across the employee lifecycle, including AI &amp; systems, employee experience, organizational initiatives, and process improvement. Finance: Support financial planning, reporting, budgeting, analysis, and projects that help teams understand business performance and make informed decisions. Supply Chain: Support planning, sourcing, supplier coordination, logistics, and operational processes that help move products from development through production and delivery. Strategic Operations: Support high-impact cross-functional initiatives through research, analysis, project management, process improvement, and coordination across teams. Program Management: Drive cross-functional planning, tracking, risk management, and execution across technical and operational teams to ensure initiatives deliver on schedule and strategic goals. IT : Support IT infrastructure, systems administration, technical support, security, and process improvements that enable reliable, secure, and efficient operations across the organization. Locations: Santa Clara, CA \u00b7 Toronto,ON &nbsp; Who You Are Currently pursuing a BS or MS in Business, Finance, Economics, Human Resources, Supply Chain, Operations, Engineering, or a related field. Strong analytical, organizational, and problem-solving skills. Strong communicator who can work effectively across different teams and stakeholders. Comfortable working in a fast-paced environment with evolving priorities. Interested in understanding how different business functions work together to help a technology company scale. What We Need Ability to take ambiguous business or operational problems and turn them into clear, actionable next steps. Strong attention to detail with the ability to manage multiple priorities and follow through on deliverables. Comfort working with data, spreadsheets, reporting, and/or project-management tools. Ability to communicate information, progress, risks, and recommendations clearly. Collaborative mindset and willingness to work across functions. What You Will Learn How business functions support the development and growth of a deep-tech company. How teams use data and operational insights to make decisions and improve processes. How cross-functional programs and projects move from planning through execution. How HR, Finance, Supply Chain, Strategic Operations, Engineering, and Product collaborate across the organization. How scalable processes are built in a rapidly growing company. &nbsp; USA Hiring Timelines This internship opportunity is available throughout our 3 terms with the following corresponding recruitment cycles: Winter Term: Jan\u2013Apr work term, Sept\u2013Dec recruit. Summer Term: May\u2013Aug work term, Oct\u2013Apr recruit. Fall Term: Sept\u2013Dec work term, Jan\u2013Aug recruit. Please note these timelines are for reference only. Actual timelines may vary. &nbsp; Compensation for all interns at Tenstorrent ranges from $24/hr - $70/hr including base and variable compensation targets. Experience, skills, education, background and location all impact the actual offer made. Tenstorrent offers a highly competitive compensation package and benefits, and we are an equal opportunity employer. This offer of employment is contingent upon the applicant being eligible to access U.S. export-controlled technology. Due to U.S. export laws, including those codified in the U.S. Export Administration Regulations (EAR), the Company is required to ensure compliance with these laws when transferring technology to nationals of certain countries (such as EAR Country Groups D:1, E1, and E2). These requirements apply to persons located in the U.S. and all countries outside the U.S. As the position offered will have direct and/or indirect access to information, systems, or technologies subject to these laws, the offer may be contingent upon your citizenship/permanent residency status or ability to obtain prior license approval from the U.S. Commerce Department or applicable federal agency. If employment is not possible due to U.S. export laws, any offer of employment will be rescinded.",
+      "level": "intern",
+      "countries": [
+        "ca",
+        "us"
+      ]
+    },
+    {
+      "id": "40e71288435c3046",
+      "source": "greenhouse",
+      "company": "Tenstorrent",
+      "title": "Intern, RISC-V CPU (USA)",
+      "location": "Austin, Texas, United States; Boston, Massachusetts, United States; Fort Collins, Colorado, United States; Santa Clara, California, United States",
+      "url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256699007",
+      "posted_at": "2026-10-07T03:16:42-04:00",
+      "term": null,
+      "description": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and semiconductors. Our diverse team of technologists have developed a high performance RISC-V CPU from scratch, and share a passion for AI and a deep desire to build the best AI platform possible. We value collaboration, curiosity, and a commitment to solving hard problems. We are growing our team and looking for contributors of all seniorities. Overview: Our team developed a high performance RISC-V CPU from scratch, and share a passion for AI and a deep desire to build the best compute platform possible. What you might work on: This posting spans multiple roles within the RISC-V team. One application, one recruiter screen -&nbsp; then we match you to the specific team and location that fits best. What each sub-team does: RTL Design: Implement and debug CPU-block RTL and contribute to microarchitecture and RTL infrastructure. Final years of bachelors or later Implementation Engineer: Translate CPU microarchitecture into a synthesizable, performant design. Work with the RTL team to drive performance, power and area improvements. Design Verification: Verify high-performance, out-of-order RISC-V CPUs across ISA and microarchitecture features. Formal Verification: Develop assertions and formal-analysis flows to identify corner-case hardware issues. Austin-only role. Core Performance Verification: Validate CPU performance through workload bring-up, simulation, emulation, and bottleneck analysis. Design Verification Software &amp; Infrastructure: Build scalable software, automation, CI/CD, and test infrastructure for CPU verification. Platform Software: Develop low-level software, firmware, testing, and automation for high-performance RISC-V CPUs. This role is onsite, based out of Austin, TX or Boston, MA or Fort Collins, CO or Santa Clara, CA. &nbsp; Who You Are Currently pursuing a BS, MS, or PhD in EE, ECE, CS, CE or related field Strong academic performance with hands-on related coursework, project or work experience. Interest in RISC-V, CPU architecture, AI/ML hardware, verification, performance, or low-level software. Strong debugging, analytical, communication, and collaboration skills. Ability to learn new tools and work in an on-site engineering environment Interest or exposure with AI tools to accelerate development and workflows. What We Need Strong foundational exposure to one or more of the following key areas: HDLs (such as SystemVerilog), computer architecture, or RTL design and debugging concepts. Programming or scripting skills in Assembly, C/C++, Python, or Perl. Design verification, formal analysis, simulation, testbenches, or coverage analysis. CPU microarchitecture, out-of-order pipelines, memory systems, or performance modeling. Familiarity with Linux, Git, CI/CD pipelines, firmware, or low-level system software. What You Will Learn Hands-on experience with modern, out-of-order RISC-V CPU microarchitecture design and implementation. Advanced design verification methodologies, including formal analysis, simulation, and testbench development. Low-level platform software, firmware, and system-level initialization for high-performance processors. Performance analysis, bottleneck identification, and optimization techniques on custom silicon environments. &nbsp; USA Hiring Timelines This internship opportunity is available throughout our 3 terms with the following corresponding recruitment cycles: Winter Term: Jan\u2013Apr work term, Sept\u2013Dec recruit. Summer Term: May\u2013Aug work term, Oct\u2013Apr recruit. Fall Term: Sept\u2013Dec work term, Jan\u2013Aug recruit. Please note these timelines are for reference only. Actual timelines may vary. &nbsp; Compensation for all interns at Tenstorrent ranges from $50/hr - $70/hr including base and variable compensation targets. Experience, skills, education, background and location all impact the actual offer made. Tenstorrent offers a highly competitive compensation package and benefits, and we are an equal opportunity employer. This offer of employment is contingent upon the applicant being eligible to access U.S. export-controlled technology. Due to U.S. export laws, including those codified in the U.S. Export Administration Regulations (EAR), the Company is required to ensure compliance with these laws when transferring technology to nationals of certain countries (such as EAR Country Groups D:1, E1, and E2). These requirements apply to persons located in the U.S. and all countries outside the U.S. As the position offered will have direct and/or indirect access to information, systems, or technologies subject to these laws, the offer may be contingent upon your citizenship/permanent residency status or ability to obtain prior license approval from the U.S. Commerce Department or applicable federal agency. If employment is not possible due to U.S. export laws, any offer of employment will be rescinded.",
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "id": "258e58f074757ac5",
+      "source": "greenhouse",
+      "company": "Brave",
+      "title": "Software Development Intern - Waterloo University - Web3 Core",
+      "location": "Canada",
+      "url": "https://job-boards.greenhouse.io/brave/jobs/8412532",
+      "posted_at": "2026-11-23T16:31:25-05:00",
+      "term": null,
+      "description": "Software Development Intern - Waterloo University - Web3 Core Engineer Remote - Winter Session About Brave Brave is on a mission to protect the human right to privacy online. We\u2019ve built a free web browser that blocks creepy ads and trackers by default, a private search engine with a truly independent index, private AI assistant, latest privacy and security features, and a private ad network (opt-in!) that directly rewards you for your attention. Already over 120+ million people regularly use Brave for a faster, more private web. Millions more switch every month. The internet is a sea of ads, hackers, and echo chambers. Big Tech makes huge profits off our data, and tells us what\u2019s true and what\u2019s not. Brave is fighting back. Join us! Brave is hiring one Backend Software Engineering intern this winter from Waterloo University to work on our Wallet Product Backend Developer&nbsp; Your responsibilities: Work closely with the backend team to understand intricacies and help iterate on components used to build our wallet libraries. Integrate new features in brave-core that help our front-end team connect prototypes to live data. Be up-to-date with upcoming protocol upgrades, BIPs, EIPs, etc. Be involved in investigating bugs around blockchain edge cases. Requirements Some courses completed in application development. Strong interest in C++ development and some skills required. Some JavaScript / TypeScript development skills are a plus. Some understanding of blockchain protocols (Bitcoin, Ethereum, Solana, etc.) and the DeFi ecosystem are a plus. Familiarity with cryptocurrency wallet stack (mechanics, UX, etc.). Working at Brave - What we offer Ability to work remotely at an exciting and well-funded international startup headquartered in San Francisco Cutting-edge technology, allowing you to work with state-of-the-art tools and software solutions Competitive compensation of $6000.00 Canadian dollars per month for 4 months Great international exposure and team atmosphere www.brave.com",
       "level": "intern",
       "countries": [
         "ca"
-      ],
-      "first_seen": "2026-12-23T21:34:32.185919+00:00"
+      ]
     },
     {
       "id": "566e155720b1ff72",
@@ -78,6 +140,22 @@
         "ca"
       ],
       "first_seen": "2026-11-19T18:38:02.707087+00:00"
+    },
+    {
+      "id": "0837525a856f0467",
+      "source": "lever",
+      "company": "Kepler Communications",
+      "title": "Guidance, Navigation and Control (GNC) Software Intern (May 2027) (8 months)",
+      "location": "Toronto, Ontario",
+      "url": "https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307",
+      "posted_at": "2026-12-23T19:58:24.097000+00:00",
+      "term": null,
+      "description": "At Kepler Communications, we're not just imagining the future of on-demand space connectivity - we're leading it!\n\u00a0\nOur mission is to provide real-time on-orbit connectivity for critical missions, enabling a new era of data-driven intelligence and innovation. With 33 satellites launched to date, Kepler operates the first commercial optical data relay constellation, enabling real-time, continuous space communications while supporting advanced on-orbit compute and hosted payload capabilities.\u00a0\n\u00a0\nIndustry-leading technology is only part of the story. What sets Kepler apart is our team: bold thinkers, skilled builders, and passionate problem-solvers who thrive on pushing the boundaries of\u00a0what\u2019s\u00a0possible in space. We believe great ideas come from diverse perspectives, and\u00a0we\u2019re\u00a0committed to creating an environment where you can grow, lead, and make a global impact.\u00a0\n\u00a0\nIf\u00a0you\u2019re\u00a0ready to reach higher, move faster, and do work that shapes the future space economy - this is your launchpad. Come build the future with Kepler!\u00a0\n\u00a0\n\u00a0\n\u00a0\nWhat We Offer: \n- Build and operate real satellites!\u00a0\n- Get hands-on with cutting-edge space technology and real-world engineering challenges.\u00a0\n- Dedicated mentorship to support your learning and growth.\u00a0\n- Fun and collaborative work environment where you'll learn quickly and feel supported.\u00a0\n- Team-building events and opportunities to connect across the company.\u00a0\n- Fully stocked Toronto office kitchen with snacks, drinks, games, and top-notch kitchen appliances.\u00a0\n- Frequent in-office and company-wide events to stay connected and engaged.\u00a0\n- Make a direct impact on Kepler's growth and success.\u00a0\n- We\u2019re a certified Great Place to Work\u00ae seven years in a row.\u00a0\n\n\nAs a Guidance, Navigation and Control (GNC) Software Intern at Kepler, you will contribute to the development of software and testing infrastructure that supports the design, verification, and validation of spacecraft GNC systems. Working alongside experienced GNC and software engineers, you will help develop closed-loop hardware-in-the-loop (HIL) simulation capabilities, hardware emulators, and device drivers. You will also contribute to the integration of AI-enabled engineering workflows to improve development efficiency, testing automation, and data analysis. This role offers hands-on experience at the intersection of spacecraft dynamics, embedded software, hardware integration, and simulation.\n",
+      "level": "intern",
+      "countries": [
+        "ca"
+      ],
+      "first_seen": "2026-12-23T21:34:32.185919+00:00"
     },
     {
       "id": "f920a359fabba237",
@@ -221,20 +299,6 @@
       "title": "Intern, Data Scientist - Summer 2027",
       "location": "Toronto, ON",
       "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Scientist---Summer-2027_R1002165-1",
-      "posted_at": null,
-      "term": null,
-      "level": "intern",
-      "countries": [
-        "ca"
-      ]
-    },
-    {
-      "id": "c5f31bbedec8ac9f",
-      "source": "workday",
-      "company": "Bank of Montreal (Privileged)",
-      "title": "Junior Software Developer, Summer 2027 (Co-op/Internship) - 8 Months",
-      "location": "Toronto, ON, CAN",
-      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565",
       "posted_at": null,
       "term": null,
       "level": "intern",
@@ -455,48 +519,6 @@
       ]
     },
     {
-      "id": "4b418cc4324dbe40",
-      "source": "workday",
-      "company": "Cadence (University)",
-      "title": "Software Engineering Intern - Circuit Simulation infrastructure",
-      "location": "SAN JOSE",
-      "url": "https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/SAN-JOSE/Software-Engineering-Intern---Circuit-Simulation-infrastructure_R57254",
-      "posted_at": null,
-      "term": null,
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
-      "id": "f19447dc587a2f62",
-      "source": "workday",
-      "company": "Adobe",
-      "title": "2027 Intern - GTM AI Engineer Intern",
-      "location": "San Jose",
-      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509",
-      "posted_at": null,
-      "term": null,
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
-      "id": "ebb4205472c18bbe",
-      "source": "workday",
-      "company": "Adobe",
-      "title": "2027 Intern - Security Engineer",
-      "location": "San Jose",
-      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Security-Engineer_R173001",
-      "posted_at": null,
-      "term": null,
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
       "id": "4a3a7f899f6be1d4",
       "source": "greenhouse",
       "company": "Stripe",
@@ -529,6 +551,21 @@
       "first_seen": "2026-12-23T18:59:16.657232+00:00"
     },
     {
+      "id": "81e3f8381890ee78",
+      "source": "greenhouse",
+      "company": "Datadog",
+      "title": "Research Science Intern (PhD)",
+      "location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
+      "url": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657",
+      "posted_at": "2026-09-15T13:30:59-04:00",
+      "term": null,
+      "description": "Datadog AI Research \u2014 Scholars Program with Carnegie Mellon University Datadog AI Research (DAIR) is partnering with Carnegie Mellon University to support a small number of PhD students working on open research problems grounded by ongoing efforts at Datadog/DAIR.&nbsp; You will frame a problem, run your own experiments, and write up what you find, with compute and data at a scale most academic labs cannot provide.&nbsp; You will collaborate with colleagues working on the same questions. &nbsp; The Lab And The Research: DAIR is an industrial research lab motivated by practical challenges in observability and software operation: detecting and diagnosing failures, understanding complex production environments, and helping engineers operate software more effectively. The lab focuses on creating specialized foundation models, post-training and evaluating AI agents, and building frontier-scale machine learning systems. By combining fundamental research with Datadog's large-scale, real-world data and infrastructure, the lab develops new AI capabilities and translates them into practical systems with meaningful impact. Internship projects are shaped with your DAIR mentor and your CMU faculty advisor. You do not need prior experience with observability, monitoring, or infrastructure. &nbsp; What You'll Do: Own a research project end to end: framing the question, running the experiments, writing it up Work directly with a DAIR mentor engaged in the same problem, and stay connected to your advisor and lab Publish, and use the work toward your dissertation See research reach production, when it works &nbsp; Who You Are: Currently enrolled in a PhD program at Carnegie Mellon in machine learning, computer science, statistics, or a related field Depth in at least one area relevant to the research above Comfort running real experiments \u2014 training models, working with GPUs, reading and reimplementing recent papers Evidence you can do research: conference or workshop papers, preprints, open-source contributions, or a lab project you can discuss in depth Research taste. You can explain why a problem matters and what would change if it were solved. Honest empiricism. You report the ablation that didn't work. Support from your faculty advisor. &nbsp; Not Required: A long publication record. How you think matters more than how much you've published. Observability, monitoring, or SRE background. A perfect match to the areas above. &nbsp; Datadog values people from all walks of life. We know not everyone will meet all the above qualifications on day one. That\u2019s okay. If you\u2019re passionate about technology and want to grow your experience, we encourage you to apply. &nbsp; This job is available in various departments within our company; to conform to US export control regulations, some of these roles may require candidates to be eligible for any required authorizations from the US government. &nbsp; If possible, please apply using your personal email address instead of your university email address. &nbsp; Students can sign up for a free Datadog Pro account to learn more about our platform and products. #LI-Hybrid Datadog offers a competitive salary for this role and may include additional compensation elements. Actual compensation is based on factors such as the candidate's skills, qualifications, and experience. In addition, Datadog offers a wide range of best in class, comprehensive and inclusive employee benefits for this role including healthcare, paid time off, and benefits related to traveling and relocation, if eligible.&nbsp; The reasonably estimated yearly salary for this role at Datadog is: $110,000 &mdash; $140,000 USD About Datadog:&nbsp; Datadog is the leading observability and security platform for the AI era, providing businesses with unified visibility across the technology stack to manage complexity at scale. It brings applications, infrastructure, data, models, and security into one place, using AI to detect and resolve issues before they impact customers. Trusted globally by Fortune 500 companies and high-growth AI leaders, Datadog enables businesses to move faster with clarity and confidence. Learn more about #DatadogLife on Instagram , LinkedIn, and Datadog Learning Center. Equal Opportunity at Datadog: Datadog is proud to offer equal employment opportunity to everyone regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity, veteran status, and other characteristics protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. Here are our Candidate Legal Notices for your reference.&nbsp; Datadog endeavors to make our Careers Page accessible to all users. If you would like to contact us regarding the accessibility of our website or need assistance completing the application process, please complete this form . This form is for accommodation requests only and cannot be used to inquire about the status of applications.&nbsp; Privacy and AI Guidelines: Any information you submit to Datadog as part of your application will be processed in accordance with Datadog\u2019s&nbsp; Applicant and Candidate Privacy Notice . For information on our AI policy, please visit Interviewing at Datadog AI Guidelines .",
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
+    },
+    {
       "id": "ee5c2bcc4a6ee04c",
       "source": "greenhouse",
       "company": "Datadog",
@@ -543,21 +580,6 @@
         "us"
       ],
       "first_seen": "2026-12-01T03:03:30.215080+00:00"
-    },
-    {
-      "id": "81e3f8381890ee78",
-      "source": "greenhouse",
-      "company": "Datadog",
-      "title": "Research Science Intern (PhD)",
-      "location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
-      "url": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657",
-      "posted_at": "2026-09-15T13:30:59-04:00",
-      "term": null,
-      "description": "Datadog AI Research \u2014 Scholars Program with Carnegie Mellon University Datadog AI Research (DAIR) is partnering with Carnegie Mellon University to support a small number of PhD students working on open research problems grounded by ongoing efforts at Datadog/DAIR.&nbsp; You will frame a problem, run your own experiments, and write up what you find, with compute and data at a scale most academic labs cannot provide.&nbsp; You will collaborate with colleagues working on the same questions. &nbsp; The Lab And The Research: DAIR is an industrial research lab motivated by practical challenges in observability and software operation: detecting and diagnosing failures, understanding complex production environments, and helping engineers operate software more effectively. The lab focuses on creating specialized foundation models, post-training and evaluating AI agents, and building frontier-scale machine learning systems. By combining fundamental research with Datadog's large-scale, real-world data and infrastructure, the lab develops new AI capabilities and translates them into practical systems with meaningful impact. Internship projects are shaped with your DAIR mentor and your CMU faculty advisor. You do not need prior experience with observability, monitoring, or infrastructure. &nbsp; What You'll Do: Own a research project end to end: framing the question, running the experiments, writing it up Work directly with a DAIR mentor engaged in the same problem, and stay connected to your advisor and lab Publish, and use the work toward your dissertation See research reach production, when it works &nbsp; Who You Are: Currently enrolled in a PhD program at Carnegie Mellon in machine learning, computer science, statistics, or a related field Depth in at least one area relevant to the research above Comfort running real experiments \u2014 training models, working with GPUs, reading and reimplementing recent papers Evidence you can do research: conference or workshop papers, preprints, open-source contributions, or a lab project you can discuss in depth Research taste. You can explain why a problem matters and what would change if it were solved. Honest empiricism. You report the ablation that didn't work. Support from your faculty advisor. &nbsp; Not Required: A long publication record. How you think matters more than how much you've published. Observability, monitoring, or SRE background. A perfect match to the areas above. &nbsp; Datadog values people from all walks of life. We know not everyone will meet all the above qualifications on day one. That\u2019s okay. If you\u2019re passionate about technology and want to grow your experience, we encourage you to apply. &nbsp; This job is available in various departments within our company; to conform to US export control regulations, some of these roles may require candidates to be eligible for any required authorizations from the US government. &nbsp; If possible, please apply using your personal email address instead of your university email address. &nbsp; Students can sign up for a free Datadog Pro account to learn more about our platform and products. #LI-Hybrid Datadog offers a competitive salary for this role and may include additional compensation elements. Actual compensation is based on factors such as the candidate's skills, qualifications, and experience. In addition, Datadog offers a wide range of best in class, comprehensive and inclusive employee benefits for this role including healthcare, paid time off, and benefits related to traveling and relocation, if eligible.&nbsp; The reasonably estimated yearly salary for this role at Datadog is: $110,000 &mdash; $140,000 USD About Datadog:&nbsp; Datadog is the leading observability and security platform for the AI era, providing businesses with unified visibility across the technology stack to manage complexity at scale. It brings applications, infrastructure, data, models, and security into one place, using AI to detect and resolve issues before they impact customers. Trusted globally by Fortune 500 companies and high-growth AI leaders, Datadog enables businesses to move faster with clarity and confidence. Learn more about #DatadogLife on Instagram , LinkedIn, and Datadog Learning Center. Equal Opportunity at Datadog: Datadog is proud to offer equal employment opportunity to everyone regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity, veteran status, and other characteristics protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. Here are our Candidate Legal Notices for your reference.&nbsp; Datadog endeavors to make our Careers Page accessible to all users. If you would like to contact us regarding the accessibility of our website or need assistance completing the application process, please complete this form . This form is for accommodation requests only and cannot be used to inquire about the status of applications.&nbsp; Privacy and AI Guidelines: Any information you submit to Datadog as part of your application will be processed in accordance with Datadog\u2019s&nbsp; Applicant and Candidate Privacy Notice . For information on our AI policy, please visit Interviewing at Datadog AI Guidelines .",
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
     },
     {
       "id": "17fc78fb1fa7c12d",
@@ -879,21 +901,6 @@
       "first_seen": "2026-12-11T01:29:06.350658+00:00"
     },
     {
-      "id": "a50e68bbe93733d3",
-      "source": "greenhouse",
-      "company": "Samsara",
-      "title": "Software Engineer II",
-      "location": "Remote - US",
-      "url": "https://www.samsara.com/company/careers/roles/8223645?gh_jid=8223645",
-      "posted_at": "2026-10-02T13:38:10-04:00",
-      "term": null,
-      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations\u2122 Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing \u2014 and we are excited to help digitally transform their operations at scale. Working at Samsara means you\u2019ll help define the future of physical operations and be on a team that\u2019s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you\u2019ll have the autonomy and support to make an impact as we build for the long term. Software Engineer II Samsara's Mission Improve the safety, efficiency, and sustainability of the operations that power the global economy. Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations\u2122 Cloud, a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing, and we are excited to help digitally transform their operations at scale. Working at Samsara means you'll help define the future of physical operations and be on a team that's shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you'll have the autonomy and support to make an impact as we build for the long term. About the role: The Safety Engineering - Triage &amp; Insights Team owns and builds the systems and customer-facing products across web, mobile, and API surfaces that help fleets identify unsafe driving behaviors and recognize positive driving habits. We ingest sensor and media data, detect risky behaviors, and serve as the source of truth for safety events, from automations and the safety inbox to reports, safety scores, and driver coaching. We are building the next generation of safety products to be AI-native. Our team is developing LLM-powered workflows, agentic systems, and conversational experiences that help customers move from manual incident review and reactive coaching toward proactive, intelligent, and self-serve safety operations. That includes AI-driven driver experiences that go beyond static reports into live, two-way interaction, and agent-assisted tools that let safety managers shape the way they triage and act on their data. As a Software Engineer II on this team, you will own customer-facing features from concept to production. You will partner closely with Product, Design, and ML and AI engineering teams to evolve our products, refine workflows based on customer input, and deliver scalable, AI-powered solutions that make the world's operations safer, smarter, and more efficient. This is a remote position open to candidates residing in the US and Canada. You should apply if: You want to impact the industries that run our world: The software, firmware, and hardware you build will result in real-world impact, helping to keep the lights on, get food into grocery stores, and most importantly, ensure workers return home safely. You want to build for scale: With over 2.3 million IoT devices deployed to our global customers, you will work on a range of new and mature technologies driving scalable innovation for customers across industries driving the world's physical operations. You are a life-long learner: We have ambitious goals. Every Samsarian has a growth mindset as we work with a wide range of technologies, challenges, and customers that push us to learn on the go. You believe customers are more than a number: Samsara engineers enjoy a rare closeness to the end user, and you will have the opportunity to participate in customer interviews, collaborate with customer success and product managers, and use metrics to ensure our work is translating into better customer outcomes. You are a team player: Working on our Samsara Engineering teams requires a mix of independent effort and collaboration. Motivated by our mission, we're all racing toward our connected operations vision, and we intend to win together. In this role, you will: Own customer-facing features and platform capabilities end to end, from design and implementation through rollout and follow-through in production, including taking AI prototypes to production at scale. Architect, build, test, and deliver full-stack products across reliable services, APIs, and web and mobile experiences, using technologies such as Golang, GraphQL, TypeScript, React, React Native, and MySQL. Previous experience with these technologies is not required. Build AI-native product experiences: integrate LLMs into safety workflows, develop agent tooling and retrieval-augmented generation (RAG), and design the interactions between AI agents and the product UI. Design and run evaluations and build human-in-the-loop feedback loops that continuously improve the accuracy, precision, and reliability of the insights we deliver. Use AI coding tools and agents in your own workflow to plan, build, and ship faster, and help shape how our team develops software in an AI-assisted world. Make thoughtful technical tradeoffs across speed, maintainability, scalability, cost, and customer impact",
-      "level": "intern",
-      "countries": [
-        "us"
-      ]
-    },
-    {
       "id": "959c0af4cdca927a",
       "source": "greenhouse",
       "company": "Samsara",
@@ -908,6 +915,21 @@
         "ca"
       ],
       "first_seen": "2026-11-24T02:13:56.227676+00:00"
+    },
+    {
+      "id": "a50e68bbe93733d3",
+      "source": "greenhouse",
+      "company": "Samsara",
+      "title": "Software Engineer II",
+      "location": "Remote - US",
+      "url": "https://www.samsara.com/company/careers/roles/8223645?gh_jid=8223645",
+      "posted_at": "2026-10-02T13:38:10-04:00",
+      "term": null,
+      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations\u2122 Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing \u2014 and we are excited to help digitally transform their operations at scale. Working at Samsara means you\u2019ll help define the future of physical operations and be on a team that\u2019s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you\u2019ll have the autonomy and support to make an impact as we build for the long term. Software Engineer II Samsara's Mission Improve the safety, efficiency, and sustainability of the operations that power the global economy. Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations\u2122 Cloud, a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing, and we are excited to help digitally transform their operations at scale. Working at Samsara means you'll help define the future of physical operations and be on a team that's shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you'll have the autonomy and support to make an impact as we build for the long term. About the role: The Safety Engineering - Triage &amp; Insights Team owns and builds the systems and customer-facing products across web, mobile, and API surfaces that help fleets identify unsafe driving behaviors and recognize positive driving habits. We ingest sensor and media data, detect risky behaviors, and serve as the source of truth for safety events, from automations and the safety inbox to reports, safety scores, and driver coaching. We are building the next generation of safety products to be AI-native. Our team is developing LLM-powered workflows, agentic systems, and conversational experiences that help customers move from manual incident review and reactive coaching toward proactive, intelligent, and self-serve safety operations. That includes AI-driven driver experiences that go beyond static reports into live, two-way interaction, and agent-assisted tools that let safety managers shape the way they triage and act on their data. As a Software Engineer II on this team, you will own customer-facing features from concept to production. You will partner closely with Product, Design, and ML and AI engineering teams to evolve our products, refine workflows based on customer input, and deliver scalable, AI-powered solutions that make the world's operations safer, smarter, and more efficient. This is a remote position open to candidates residing in the US and Canada. You should apply if: You want to impact the industries that run our world: The software, firmware, and hardware you build will result in real-world impact, helping to keep the lights on, get food into grocery stores, and most importantly, ensure workers return home safely. You want to build for scale: With over 2.3 million IoT devices deployed to our global customers, you will work on a range of new and mature technologies driving scalable innovation for customers across industries driving the world's physical operations. You are a life-long learner: We have ambitious goals. Every Samsarian has a growth mindset as we work with a wide range of technologies, challenges, and customers that push us to learn on the go. You believe customers are more than a number: Samsara engineers enjoy a rare closeness to the end user, and you will have the opportunity to participate in customer interviews, collaborate with customer success and product managers, and use metrics to ensure our work is translating into better customer outcomes. You are a team player: Working on our Samsara Engineering teams requires a mix of independent effort and collaboration. Motivated by our mission, we're all racing toward our connected operations vision, and we intend to win together. In this role, you will: Own customer-facing features and platform capabilities end to end, from design and implementation through rollout and follow-through in production, including taking AI prototypes to production at scale. Architect, build, test, and deliver full-stack products across reliable services, APIs, and web and mobile experiences, using technologies such as Golang, GraphQL, TypeScript, React, React Native, and MySQL. Previous experience with these technologies is not required. Build AI-native product experiences: integrate LLMs into safety workflows, develop agent tooling and retrieval-augmented generation (RAG), and design the interactions between AI agents and the product UI. Design and run evaluations and build human-in-the-loop feedback loops that continuously improve the accuracy, precision, and reliability of the insights we deliver. Use AI coding tools and agents in your own workflow to plan, build, and ship faster, and help shape how our team develops software in an AI-assisted world. Make thoughtful technical tradeoffs across speed, maintainability, scalability, cost, and customer impact",
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
     },
     {
       "id": "371590f9f4ee5171",
@@ -1082,21 +1104,6 @@
       "first_seen": "2026-11-16T13:06:25.965995+00:00"
     },
     {
-      "id": "5b454c67e3a2c4ef",
-      "source": "greenhouse",
-      "company": "Affirm",
-      "title": "Software Engineer II, Fullstack (Capital Orchestration)",
-      "location": "Remote Canada",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/7749753003",
-      "posted_at": "2026-06-02T17:43:02-04:00",
-      "term": null,
-      "description": "At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. Affirm is reinventing credit to make it more honest and friendly, giving consumers the flexibility to buy now and pay later without any hidden fees or compounding interest. We are looking for a passionate engineer to join our Capital Orchestration team, which is responsible for providing liquidity to Affirm by enabling the sale and collateralization of Affirm loan assets. To achieve this, our team develops a robust and extensible platform for on-demand transactions with low operational risk that scales to billions of dollars of collateral movement each month. In simpler terms, we help ensure Affirm has enough money to originate loans, pay merchants, and continue to grow. What You'll Do Affirm-wide: With the support of your team\u2019s tech lead and manager, you will break down larger projects into individual tasks, deliver them in multiple phases, and collaborate with others to ensure timely delivery of your work. You will support your peers and stakeholders in the product development lifecycle by collaborating with product management, design &amp; analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs. You will support the operations and availability of your team\u2019s artifacts by creating and monitoring metrics, escalating when needed, and supporting \u201ckeep the lights on\u201d &amp; on-call efforts. You will contribute to a sense of community on your team by engaging in growth and development activities such as participation in the interview process. &nbsp; Team-specific: Build a foundational platform enabling us to reconcile each transaction across systems, partners, and cash movements. Build and integrate data pipelines from a variety of products and systems. Build intuitive and thoughtful user experiences to streamline the workflows of our business counterparts. Develop a deep understanding of the capital systems which power and fund Affirm. Partner with engineers on the team to help improve designs, code quality, and testing. Collaborate with product managers and business counterparts to design best-in-class systems and processes. Partner with other engineering teams who provide infrastructure, build financial products, and perform financial transactions at Affirm. What We Look For Affirm-wide: You have a total of 1.5+ years of experience as a software engineer. You have mastered taking a simple problem or business scenario into a solution that interacts with multiple software components, and executing on it by writing clear, easily understood, well tested and extensible code. You are comfortable navigating a large code base, debugging others' code, and providing feedback to other engineers through code reviews. Your experience demonstrates that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your stakeholders. You have strong verbal and written communication skills that support effective collaboration with our global engineering team. This position requires either equivalent practical experience or a Bachelor\u2019s degree in a related field. &nbsp; Team-specific: Someone who is proactive, organized, curious, and a self-starter. Fluency in full stack web development, back end development, event processing, or batch processing. Experience in designing, building, launching, and maintaining products at scale. Strong cross-team communication and collaboration skills. Proficiency with agentic coding. Knowledge of Python, JavaScript/React, Airflow, Spark, Horizon Portal, and SQL is a plus. Base Pay Grade - L Equity Grade - Canada 5 Employees new to Affirm typically come in at the start of the pay range. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills. Base pay is part of a total compensation package that may include monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents). In addition, the employees may be eligible for equity rewards offered by Affirm Holdings, Inc. (parent company). CAN base pay range per year: $128,000 - $183,000 $CAD. This remote role is open only to candidates residing in Alberta, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Nova Scotia, Ontario, Prince Edward Island, or Saskatchewan. #LI-Remote Remote-first with flexibility built in Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience. Benefits designed for you Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights: Health coverage at no cost: We cover 100% of premiums for employees and their dependents. Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you. Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to. Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount. We\u2019re committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we\u2019re happy to help. For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law. By clicking \"Submit Application,\" you acknowledge that you have read Affirm's&nbsp; Global Candidate Priva",
-      "level": "intern",
-      "countries": [
-        "ca"
-      ]
-    },
-    {
       "id": "951f23a32bce8e59",
       "source": "greenhouse",
       "company": "Affirm",
@@ -1109,6 +1116,21 @@
       "level": "intern",
       "countries": [
         "us"
+      ]
+    },
+    {
+      "id": "5b454c67e3a2c4ef",
+      "source": "greenhouse",
+      "company": "Affirm",
+      "title": "Software Engineer II, Fullstack (Capital Orchestration)",
+      "location": "Remote Canada",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7749753003",
+      "posted_at": "2026-06-02T17:43:02-04:00",
+      "term": null,
+      "description": "At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. Affirm is reinventing credit to make it more honest and friendly, giving consumers the flexibility to buy now and pay later without any hidden fees or compounding interest. We are looking for a passionate engineer to join our Capital Orchestration team, which is responsible for providing liquidity to Affirm by enabling the sale and collateralization of Affirm loan assets. To achieve this, our team develops a robust and extensible platform for on-demand transactions with low operational risk that scales to billions of dollars of collateral movement each month. In simpler terms, we help ensure Affirm has enough money to originate loans, pay merchants, and continue to grow. What You'll Do Affirm-wide: With the support of your team\u2019s tech lead and manager, you will break down larger projects into individual tasks, deliver them in multiple phases, and collaborate with others to ensure timely delivery of your work. You will support your peers and stakeholders in the product development lifecycle by collaborating with product management, design &amp; analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs. You will support the operations and availability of your team\u2019s artifacts by creating and monitoring metrics, escalating when needed, and supporting \u201ckeep the lights on\u201d &amp; on-call efforts. You will contribute to a sense of community on your team by engaging in growth and development activities such as participation in the interview process. &nbsp; Team-specific: Build a foundational platform enabling us to reconcile each transaction across systems, partners, and cash movements. Build and integrate data pipelines from a variety of products and systems. Build intuitive and thoughtful user experiences to streamline the workflows of our business counterparts. Develop a deep understanding of the capital systems which power and fund Affirm. Partner with engineers on the team to help improve designs, code quality, and testing. Collaborate with product managers and business counterparts to design best-in-class systems and processes. Partner with other engineering teams who provide infrastructure, build financial products, and perform financial transactions at Affirm. What We Look For Affirm-wide: You have a total of 1.5+ years of experience as a software engineer. You have mastered taking a simple problem or business scenario into a solution that interacts with multiple software components, and executing on it by writing clear, easily understood, well tested and extensible code. You are comfortable navigating a large code base, debugging others' code, and providing feedback to other engineers through code reviews. Your experience demonstrates that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your stakeholders. You have strong verbal and written communication skills that support effective collaboration with our global engineering team. This position requires either equivalent practical experience or a Bachelor\u2019s degree in a related field. &nbsp; Team-specific: Someone who is proactive, organized, curious, and a self-starter. Fluency in full stack web development, back end development, event processing, or batch processing. Experience in designing, building, launching, and maintaining products at scale. Strong cross-team communication and collaboration skills. Proficiency with agentic coding. Knowledge of Python, JavaScript/React, Airflow, Spark, Horizon Portal, and SQL is a plus. Base Pay Grade - L Equity Grade - Canada 5 Employees new to Affirm typically come in at the start of the pay range. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills. Base pay is part of a total compensation package that may include monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents). In addition, the employees may be eligible for equity rewards offered by Affirm Holdings, Inc. (parent company). CAN base pay range per year: $128,000 - $183,000 $CAD. This remote role is open only to candidates residing in Alberta, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Nova Scotia, Ontario, Prince Edward Island, or Saskatchewan. #LI-Remote Remote-first with flexibility built in Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience. Benefits designed for you Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights: Health coverage at no cost: We cover 100% of premiums for employees and their dependents. Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you. Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to. Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount. We\u2019re committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we\u2019re happy to help. For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law. By clicking \"Submit Application,\" you acknowledge that you have read Affirm's&nbsp; Global Candidate Priva",
+      "level": "intern",
+      "countries": [
+        "ca"
       ]
     },
     {
@@ -17730,6 +17752,21 @@
       "first_seen": "2026-12-17T12:54:17.213832+00:00"
     },
     {
+      "id": "53d48367b51e47a9",
+      "source": "simplify",
+      "company": "Bank of Montreal",
+      "title": "Junior Software Developer Co-op Intern",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565",
+      "posted_at": "2026-11-30T00:00:00+00:00",
+      "term": "Summer 2027",
+      "degrees": null,
+      "level": "intern",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
       "id": "ed2fbb9446f6c25f",
       "source": "simplify",
       "company": "Beta Technologies",
@@ -19952,6 +19989,24 @@
         "us"
       ],
       "first_seen": "2026-12-24T00:14:30.261620+00:00"
+    },
+    {
+      "id": "78f87b6600258b49",
+      "source": "simplify",
+      "company": "Adobe",
+      "title": "GTM AI Engineer Intern",
+      "location": "San Jose, CA",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509",
+      "posted_at": "2026-12-23T00:00:00+00:00",
+      "term": "Summer 2027",
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "level": "intern",
+      "countries": [
+        "us"
+      ]
     },
     {
       "id": "47c5ee84ab810a2e",
@@ -29654,6 +29709,25 @@
         "us"
       ],
       "first_seen": "2027-01-01T12:41:49.538323+00:00"
+    },
+    {
+      "id": "e471f473f5069ae4",
+      "source": "simplify-newgrad",
+      "company": "NXP Semiconductors",
+      "title": "Entry Level Product/Test Engineer",
+      "location": "Austin, TX",
+      "url": "https://nxp.myworkdayjobs.com/careers/job/Austin-Oakhill-Office/Entry-Level-Product-Test-Engineer_R-10067659",
+      "posted_at": "2026-12-09T00:00:00+00:00",
+      "term": null,
+      "degrees": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "level": "newgrad",
+      "countries": [
+        "us"
+      ],
+      "first_seen": "2027-01-01T21:19:35.993536+00:00"
     }
   ]
 }
